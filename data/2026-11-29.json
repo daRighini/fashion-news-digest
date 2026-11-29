@@ -5,7 +5,7 @@
  "sources_checked": [
   "x.com (signed in: Explore trending (Italy, no fashion trends); searches 'fashion since:2026-11-28 min_faves:2000', AI fashion, virtual try-on, AI model fashion, red carpet, outfit, Cyber Monday fashion, Shein/Zara/H&M, luxury houses, 'fashion week', Shopify/Adobe Black Friday)",
   "tiktok.com (signed in: searches fashion news, red carpet outfit, AI fashion; nothing fresh in window with meaningful reach)",
-  "TikTok Creator Search Insights: unavailable (search shows only tutorials and an AI summary); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)",
+  "TikTok Creator Search Insights: unavailable (app-only: on desktop web, search shows only tutorials; mobile-web /inspiration redirects to /csi, which bounces to the home feed); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)",
   "theinterline.com (no new post since 27 Nov)",
   "businessoffashion.com (headlines; paywalled)",
   "vogue.com / Vogue Business (celebrity style, Vogue Business index)",
@@ -22,7 +22,7 @@
   "i10x.ai, ecommerceparadise.com (Shopify figures, checked against Tobi Lutke's and Harley Finkelstein's X posts)",
   "bossip.com, talkingwithtami.com (Soul Train Awards: taped 5 Nov, aired 27 Nov; little fashion news, left out)",
   "Not reached: fashionunited (listing pages rendered empty), highsnobiety.com (homepage showed only an app banner), The Verge",
-  "Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject"
+  "Images: only apparel images are stored or linked (no photos of identifiable people). Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject"
  ],
  "tiktok_search_insights": {
   "source": "TikTok Studio Inspiration > Trending > Beauty & Style, all regions (trending posts; Creator Search Insights keywords not reachable)",
@@ -81,21 +81,11 @@
    "source_urls": [
     "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
    ],
-   "image": {
-    "preview_path": null,
-    "drive_url": null,
-    "drive_file_id": null,
-    "original_url": "https://www.cmswire.com/-/media/8045765d653e45a99c96c0992fa2eae3.ashx",
-    "width": 640,
-    "height": 480,
-    "bytes": 17900,
-    "image_link": "https://www.cmswire.com/-/media/8045765d653e45a99c96c0992fa2eae3.ashx",
-    "note": "Generic stock photo of a toy robot; the file could not be moved into the workspace, link kept only"
-   },
+   "image": null,
    "published_at": "2026-11-28",
    "verified": true,
    "is_update": true,
-   "note": "Update to the 28 Nov lead item (preliminary $13B+): final figure plus the AI conversion data."
+   "note": "Update to the 28 Nov lead item (preliminary $13B+): final figure plus the AI conversion data. Lead image is a generic stock photo (no apparel); not linked."
   },
   {
    "id": "2026-11-29-shopify-black-friday-7-6b-agent-sales",

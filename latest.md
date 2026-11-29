@@ -16,13 +16,11 @@ Adobe Analytics' final figures, released Saturday, put US online spending on Bla
 
 **Why it matters for On-Model/PiktID:** AI assistants now send the most purchase-ready shoppers to the product page; that is where image accuracy and completeness decide the sale, and where retailers will look to cut returns.
 
-Image (link only, not stored): [www.cmswire.com](https://www.cmswire.com/-/media/8045765d653e45a99c96c0992fa2eae3.ashx)
-
 Sources: [www.cmswire.com](https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/)
 
 Influence score: 9/10 · Engagement seen: none visible · Published: 2026-11-28 · **Update**
 
-_Note: Update to the 28 Nov lead item (preliminary $13B+): final figure plus the AI conversion data._
+_Note: Update to the 28 Nov lead item (preliminary $13B+): final figure plus the AI conversion data. Lead image is a generic stock photo (no apparel); not linked._
 
 ### 2. Shopify merchants hit a record $7.6B on Black Friday; sales sourced by AI agents on Shop ran about 3.3x last year
 
@@ -132,7 +130,7 @@ _Note: Published 27 Nov evening (AFP via FashionNetwork), not in earlier digests
 
 ## TikTok search insights
 
-Creator Search Insights itself was not reachable (searching for it on TikTok web shows only tutorial videos and an AI summary). As a stand-in, TikTok Studio > Inspiration > Trending > Beauty & Style (all regions) showed these trending posts; these are posts, not search keywords, and no content-gap data was available.
+Creator Search Insights itself was not reachable: it lives in the TikTok mobile app, and the web version (desktop or mobile) redirects to the home feed. As a stand-in, TikTok Studio > Inspiration > Trending > Beauty & Style (all regions) showed these trending posts; these are posts, not search keywords, and no content-gap data was available.
 
 - Textile recycling factory video (#OldClothes #TextileRecycling): 1.8M views, 58K likes
 - Victorian fashion history, hand-sewn garments (#fashionhistory #historicalcostume): 1.1M views, 161K likes
@@ -146,7 +144,7 @@ Gap On-Model content could fill: 'how it's made' process videos (textile recycli
 
 - x.com (signed in: Explore trending (Italy, no fashion trends); searches 'fashion since:2026-11-28 min_faves:2000', AI fashion, virtual try-on, AI model fashion, red carpet, outfit, Cyber Monday fashion, Shein/Zara/H&M, luxury houses, 'fashion week', Shopify/Adobe Black Friday)
 - tiktok.com (signed in: searches fashion news, red carpet outfit, AI fashion; nothing fresh in window with meaningful reach)
-- TikTok Creator Search Insights: unavailable (search shows only tutorials and an AI summary); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)
+- TikTok Creator Search Insights: unavailable (app-only: on desktop web, search shows only tutorials; mobile-web /inspiration redirects to /csi, which bounces to the home feed); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)
 - theinterline.com (no new post since 27 Nov)
 - businessoffashion.com (headlines; paywalled)
 - vogue.com / Vogue Business (celebrity style, Vogue Business index)
@@ -163,7 +161,7 @@ Gap On-Model content could fill: 'how it's made' process videos (textile recycli
 - i10x.ai, ecommerceparadise.com (Shopify figures, checked against Tobi Lutke's and Harley Finkelstein's X posts)
 - bossip.com, talkingwithtami.com (Soul Train Awards: taped 5 Nov, aired 27 Nov; little fashion news, left out)
 - Not reached: fashionunited (listing pages rendered empty), highsnobiety.com (homepage showed only an app banner), The Verge
-- Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject
+- Images: only apparel images are stored or linked (no photos of identifiable people). Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject
 - Left out: Vogue Business 'The Year Fashion Fakes Became Too Real' (24 Nov, before window), FashionNetwork on Dior's AI-interpolated animated campaign (18 Nov), Palace Beijing flagship and Iris van Herpen Design Miami sculpture (27 Nov, minor), Emma Watson Prada Beauty repost on X (156K views, but the campaign dates from 2022), Soul Train Awards (aired 27 Nov; little fashion news).
 
 ## Possible LinkedIn angles
