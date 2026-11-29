@@ -1,158 +1,173 @@
-# Fashion news digest – 28 November 2026
+# Fashion news digest – 29 November 2026
 
-_X and TikTok checked signed in; little fresh fashion news there on a US holiday night. TikTok Creator Search Insights not reachable. 9 items (no padding), 1 image preview; no Drive uploads tonight._
+_X and TikTok checked signed in; a quiet Saturday night with little fresh fashion news on either. TikTok Creator Search Insights not reachable (TikTok Studio Inspiration trends used instead). 9 items (no padding), 1 image saved (repo preview + Drive)._
 
 ## Top of the night
 
-1. US Black Friday heads for a record $13B+ online (Adobe), with full malls but no stampedes.
-2. Bain: AI agents completed just 0.4% of global e-commerce transactions over Black Friday; shoppers use AI to search, not to pay.
-3. The Interline on SSENSE: generative product imagery fails when it's a cost cut, works when it's a QA'd workflow.
+1. Adobe's final Black Friday: $13.1B online, and AI-referred shoppers converted 68% better than other traffic (38% last year).
+2. Shopify merchants did a record $7.6B on Black Friday; agent-sourced sales on Shop ran about 3.3x last year.
+3. Retail Dive: only 30-50%+ discounts pulled crowds; social drove 7% of US online orders and AI-chatbot referrals rose 110%.
 
 ## Fashion tech & AI
 
-### 2. Bain: AI shopping agents handled just 0.4% of global e-commerce transactions over Black Friday
+### 1. Adobe's final Black Friday count: $13.1B online, and shoppers sent by AI tools converted 68% better than everyone else
 
-Purchases completed by AI agents made up only 0.4% of global online transactions (0.2% by value), Bain & Company said on 27 November, as reported by Seoul Economic Daily. More shoppers use AI to search (54% of US adults, up from 47%, in a Morning Consult survey for Visa), but only 23% trust it to buy and pay. Visa's test of 22 assistants found 42.8% failed, most often by buying something that did not match the request, and half of 200 big retail sites checked by Human Forward block agents such as ChatGPT, Gemini and Meta's Muse.
+Adobe Analytics' final figures, released Saturday, put US online spending on Black Friday at a record $13.1B, up 11.1% and above its $12.9B forecast. Clicks from AI chat services and AI browsers to US retail sites doubled (+100%), and those visits converted 68% better than non-AI traffic such as social and paid search, against 38% a year ago. AI-referred visitors also generated 126% more revenue per visit, spent 84% more time on site, viewed 43% more pages and were 61% more likely to add to cart. CMSWire notes AI traffic growth is normalising (it rose 805% on Black Friday 2025 from a small base) and that much of the supporting research comes from vendors selling AI products.
 
-**Why it matters for On-Model/PiktID:** Agents are a discovery channel, not yet a checkout: the shopper still lands on the product page, and agents that pick the wrong item show why precise, accurate product imagery and attributes matter.
+**Why it matters for On-Model/PiktID:** AI assistants now send the most purchase-ready shoppers to the product page; that is where image accuracy and completeness decide the sale, and where retailers will look to cut returns.
 
-Sources: [en.sedaily.com](https://en.sedaily.com/world/2026/11/28/ai-shopping-agents-account-for-just-04-percent-of-sales-on)
+Image (link only, not stored): [www.cmswire.com](https://www.cmswire.com/-/media/8045765d653e45a99c96c0992fa2eae3.ashx)
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-11-28
+Sources: [www.cmswire.com](https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/)
 
-_Note: Lead image is a Reuters photo of shoppers; not stored._
+Influence score: 9/10 · Engagement seen: none visible · Published: 2026-11-28 · **Update**
 
-### 3. The Interline on SSENSE: generative product imagery breaks the e-commerce promise when it's run as a cost cut
+_Note: Update to the 28 Nov lead item (preliminary $13B+): final figure plus the AI conversion data._
 
-The Interline's weekly analysis uses the SSENSE case (designers Reese Cooper, Gerrit Jacob and Sage Toda-Nation flagged listing images that changed details, seams and silhouettes after SSENSE closed its studio) to argue the problem is strategy, not the technology. It notes SSENSE's 'virtual try-on' label really meant synthetic on-model photography, and that large retailers already use generated images successfully, with many UK shoppers seeing them without noticing. Its conclusion: workable generative image pipelines still need art direction, review and QA, and savings come from reusable workflows rather than from cutting people, citing Zalando and Photoroom as examples.
+### 2. Shopify merchants hit a record $7.6B on Black Friday; sales sourced by AI agents on Shop ran about 3.3x last year
 
-**Why it matters for On-Model/PiktID:** This is the clearest industry framing yet of On-Model's pitch: garment fidelity and QA, not just cheaper images; useful for outreach to retailers worried about the SSENSE backlash.
+Shopify CEO Tobi Lutke and president Harley Finkelstein both posted on X on Saturday that merchants sold $7.6B on Black Friday, peaking at $6.8M per minute at 12:01 p.m. ET. Against the $6.2B Shopify reported for 2025, that is roughly 23% growth (the outlets' calculation, about double the wider US online market measured by Adobe). On CNBC on Friday, Finkelstein said agent-sourced sales on Shop were up about 3.3x year over year and called this the first Black Friday where AI agents played a real role; Shopify gave no dollar base for that figure, and its holiday data are unaudited.
 
-Sources: [www.theinterline.com](https://www.theinterline.com/2026/11/27/ssense-ai-product-imagery/)
+**Why it matters for On-Model/PiktID:** Independent brands on Shopify are the core of On-Model's market; agent-sourced orders growing 3x means their catalogues and images are being read by machines as well as people.
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-11-27 · **Update**
+Sources: [x.com](https://x.com/tobi/status/2126679131991789975) · [x.com](https://x.com/harleyf/status/2126696480992022918) · [i10x.ai](https://i10x.ai/news/shopify-black-friday-2026-ai-agent-sales-3-3x-amazon-agent-terms) · [ecommerceparadise.com](https://ecommerceparadise.com/shopify-merchants-black-friday-sales/)
 
-_Note: Update to the SSENSE story covered 22 and 25 Nov. Header image shows models; not stored._
+Influence score: 8/10 · Engagement seen: x tobi views: 560,101; x tobi likes: 3,651; x tobi reposts: 346; x tobi replies: 217 · Published: 2026-11-28
+
+_Note: The 3.3x agent figure comes from Finkelstein's CNBC interview as reported by i10x and Ecommerce Paradise; the CNBC clip itself was not opened. i10x lead image is AI-generated; not stored._
+
+### 6. Big-and-tall retailer DXL plugs its catalogue into Meta's Muse agent via Commercetools
+
+Sourcing Journal's GenAI column reports that Destination XL Group, the largest US big-and-tall menswear specialist (nearly 300 stores, $435M annual sales), is connecting its catalogue to Meta's Muse shopping agent through Commercetools. DXL's SVP of technology says customers are already asking AI where to find clothes that fit. The column also notes Muse launched in the UK with M&S, Debenhams, JD Sports and Asos after passing 10M US downloads in 40 days, while a Salesforce survey found half of UK shoppers don't want an agent buying for them.
+
+**Why it matters for On-Model/PiktID:** Fit-driven categories such as big-and-tall are where shoppers lean on AI first; agents can only recommend what the catalogue data and images describe.
+
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-inmobi-genai-centric-dxl-1239463408/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-27
+
+_Note: Published 27 Nov 13:00 UTC, before this window, but not in earlier digests. Muse UK launch was mentioned in passing on 28 Nov; DXL is new. Image is a Getty photo; not checked, not stored._
 
 ## E-commerce & retail business
 
-### 1. US Black Friday heads for a record $13B+ online as malls report full car parks but no stampedes
+### 3. Retail Dive's Black Friday verdict: only 30-50%+ discounts drew crowds, Macy's stood out, and social media drove 7% of US online orders
 
-Adobe Analytics counted $9.7B in US online spending by 6:30 p.m. ET on Black Friday, up 12.8% on last year, and now expects a record $13.0-13.4B for the day, above its $12.9B forecast; Thanksgiving Day itself hit $7.1B (+10.4%). Salesforce puts US online sales at $5.9B for the first half of the day and forecasts $18.7B (+4%) on its own method. In stores, WWD heard of full parking lots and lines at Hollister, Abercrombie & Fitch, Skims, Aritzia, Ugg, Nike and The North Face, with Macy's discounting 40-70% and executives still tracking to mid-single-digit holiday growth. In the UK, Drapers reports more fashion brands opting out: 35% of small businesses are skipping Black Friday this year versus 22% in 2025 (MoneySuperMarket).
+Retail Dive's annual winners-and-losers round-up says shoppers spent but only for deep markdowns: a Kearney partner said brands not at 30-50% off from the start got no traffic, and many held out for 60% or better. Macy's and Bloomingdale's were busy on 70% doorbusters while a suburban Neiman Marcus looked nearly empty and off-pricers did not compete. Salesforce data cited in the piece show social media drove 7% of US online orders (up more than 80%) and sixfold more orders globally, while traffic from clicking an AI chatbot's product recommendation rose 110%. Macy's postponed 100th Thanksgiving parade went ahead on Saturday.
 
-**Why it matters for On-Model/PiktID:** Record online volume at heavy discounts means PDP content has to be ready for peak traffic without extra shoot budget; the next test is Cyber Monday, projected at $15.1B.
+**Why it matters for On-Model/PiktID:** Discount-led peaks squeeze margins, so brands will push harder to cut content costs per SKU; social and AI referrals both land shoppers straight on product images.
 
-Sources: [nglobenews.com](https://nglobenews.com/en/article/us-black-friday-online-sales-13-billion-adobe-2026-11-27) · [wwd.com](https://wwd.com/business-news/retail/black-friday-turnout-picks-up-as-the-day-progresses-1239467491/) · [www.drapersonline.com](https://www.drapersonline.com/news/the-fashion-retailers-rethinking-black-friday)
-
-Influence score: 8/10 · Engagement seen: x trending: 'Black Friday' in X Explore trending (Italy) · Published: 2026-11-27
-
-_Note: Adobe/Salesforce figures are preliminary, reported via N Global News; WWD store photo shows shoppers, not stored._
-
-### 4. Zara, H&M, M&S and others moved about $254M of orders out of Bangladesh in early November, mostly to India
-
-Three Bangladeshi factory owners told Reuters that brands including Zara, H&M, Marks & Spencer and Celio diverted around $254M of orders between 1 and 18 November, close to a tenth of monthly volume, as wage protests disrupted output. The BGMEA puts production losses above $400M; Vietnam, Cambodia and Indonesia are also gaining. Indian textile stocks rallied on the report, with Gokaldas Exports up as much as 11%. Inditex declined to comment; M&S, H&M and Celio did not respond.
-
-Sources: [www.investing.com](https://www.investing.com/news/stock-market-news/exclusiveglobal-fashion-brands-shift-orders-from-bangladesh-to-india-amid-unrest-5053435) · [www.businessoffashion.com](https://www.businessoffashion.com/news/global-markets/global-brands-shift-250-million-in-orders-from-bangladesh-amid-unrest/)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-11-27 · **Update**
-
-_Note: Update to the Bangladesh wage story (25-26 Nov). Images show workers; not stored._
-
-### 9. France's Bill No. 2824 would curb model debt to agencies and force action on harassment
-
-A cross-party bill tabled in May by MPs Erwan Balanant and Sandrine Rousseau, still awaiting a parliamentary slot, would bring modelling agencies under labour-code limits on deductions from pay, targeting the practice of advancing travel, housing and portfolio costs and then recovering them from earnings (FashionNetwork). It would also require agencies to open internal investigations into harassment claims and, with the model's consent, file complaints. It follows Kering and LVMH's updated model charter.
-
-**Why it matters for On-Model/PiktID:** Tighter rules and costs around human model shoots are part of the backdrop to brands weighing AI and licensed digital models; worth tracking, not overselling.
-
-Sources: [uk.fashionnetwork.com](https://uk.fashionnetwork.com/news/Bill-no-2824-the-legislation-that-could-upend-france-s-modelling-industry,1888767.html)
-
-Influence score: 4/10 · Engagement seen: none visible · Published: 2026-11-27
-
-_Note: Header image not checked; not stored._
-
-## Brands, launches & deals
-
-### 5. Zara x kolor 'World Uniform' capsule lands 3 December, with kolor's first kidswear
-
-Zara has teamed up with Tokyo label kolor, now led by creative director Taro Horiuchi, on a women's, men's and children's capsule called 'World Uniform', on sale from 3 December online and in selected stores, plus concept spaces in Milan and New York. The pieces rework uniforms, workwear and tailoring: a beige-and-khaki hybrid trench, a leather-look military jacket patched with pinstripe, an offset-collar black and purple cardigan and paint-splattered double-knee work pants. Fashion Press's post on X drew about 765K views; X's auto-translation rendered the brand as 'KHAITE'.
-
-**Why it matters for On-Model/PiktID:** Zara's designer-collab cadence (Galliano, Chavarria, now kolor) needs consistent on-model content across markets on launch day, including kidswear.
-
-Sources: [uk.fashionnetwork.com](https://uk.fashionnetwork.com/news/Zara-joins-forces-with-japanese-brand-kolor-for-new-collection,1888850.html) · [www.fashion-press.net](https://www.fashion-press.net/news/153981) · [www.vogue.com](https://www.vogue.com/article/the-scoop-with-kolors-taro-horiuchi-on-his-zara-collab) · [x.com](https://x.com/fashionpressnet/status/2126269827807588697)
-
-Influence score: 7/10 · Engagement seen: X views: 765,867, X likes: 6,792, X reposts: 990, X bookmarks: 1,807 · Published: 2026-11-27
-
-_Note: Campaign images show models; not stored._
-
-### 6. Puig buys 75% of Parfums de Marly and Initio owner Artessence for about €1.2B
-
-Puig will acquire 75% of Paris-based Artessence Group from Advent International and founder Julien Sprecher, valuing the whole company at about $1.9B enterprise value; Sprecher keeps 25%, with options that let Puig reach 100% over time. Artessence expects $420-440M revenue and $180-190M EBITDA this financial year. The niche brands join Byredo and Penhaligon's in Puig's artistic-fragrance portfolio; closing is expected in Q2 2027.
-
-![puig-artessence-parfums-de-marly](images/2026/11-28/puig-artessence-parfums-de-marly.jpg)
-
-Full resolution: not uploaded to Drive tonight; original: [media.fashionnetwork.com](https://media.fashionnetwork.com/m/06db/1000/db41/3d83/7584/ab9f/f6a5/12e5/ae02/6738/6738.jpg) (502×502 preview from browser capture)
-
-Sources: [uk.fashionnetwork.com](https://uk.fashionnetwork.com/news/Puig-acquires-75-of-artessence-for-1-2-billion-euros,1889018.html) · [www.businessoffashion.com](https://www.businessoffashion.com/articles/beauty/puig-agrees-to-acquire-parfums-de-marly-and-initio-parfums-prives-for-12-billion/) · [wwd.com](https://wwd.com/beauty-industry-news/fragrance/puig-acquire-75-percent-parfums-de-marly-initio-1-2-billion-1239467775/)
+Sources: [www.retaildive.com](https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/)
 
 Influence score: 7/10 · Engagement seen: none visible · Published: 2026-11-28
 
+_Note: Lead image is a Getty photo of shoppers; not stored._
+
+### 8. Amazon is selling pre-owned Hermès Birkins and Kellys at 20% off for Black Friday, via Rebag
+
+WWD's shopping desk highlights that Amazon's Luxury Stores section lists pre-loved Hermès Birkin and Kelly bags, authenticated by resale platform Rebag, with 20% off pre-loved designer bags over the Black Friday weekend and up to 25% off Hermès small leather goods. Anyone can buy in-stock bags directly, with no boutique purchase history needed; Prime members see the lowest prices. The article carries affiliate links.
+
+**Why it matters for On-Model/PiktID:** Luxury resale on mass marketplaces depends on trustworthy, consistent photos of one-off items, a growing product-imagery use case.
+
+Sources: [wwd.com](https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145/)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-28
+
+_Note: Lead image is a Getty street-style photo whose caption names the person carrying the bag; uploaded to Drive by mistake, then trashed, and not kept in the repo._
+
+## Brands, launches & deals
+
+### 4. David Koma leaves Blumarine after two years; no Milan runway show in February
+
+WWD reports Blumarine and creative director David Koma have mutually agreed to end their collaboration. His pre-fall and fall 2027 collections, to be presented together in January, will be his last, so the brand will skip Milan Fashion Week in February. Koma, appointed in July 2024 to succeed Walter Chiapponi, will focus on his own label; no successor was named. Blumarine is controlled by Marco Marchi's Exelite group.
+
+Sources: [wwd.com](https://wwd.com/fashion-news/designer-luxury/blumarine-david-koma-creative-director-designer-exit-brand-1239395298/) · [uk.fashionnetwork.com](https://uk.fashionnetwork.com/news/Blumarine-and-david-koma-go-their-separate-ways,1889044.html)
+
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-11-28
+
+_Note: Lead image is a runway photo with a model; not stored._
+
+### 5. Nike and Undercover revive Gyakusou after five years, with an Alphafly 4 SP and winter running capsule
+
+Jun Takahashi's Undercover and Nike unveiled a Holiday 2026 Gyakusou collection, the running line's first release since 2021, in tonal whites and earthy greens. It includes an Alphafly 4 SP ($275) and Vomero Plus SP ($185), plus AeroLoft down jackets, vests, tights and accessories priced in Japan from about ¥19,360 to ¥52,030. It drops on 3 December at Undercover, Dover Street Market London and Nike Shanghai locations, then globally on 11 December via Nike.com and SNKRS.
+
+**Why it matters for On-Model/PiktID:** A drop running from 3 to 11 December across many retailers needs consistent on-figure footwear and apparel imagery fast, which is the kind of launch content On-Model produces.
+
+![Nike and Undercover revive Gyakusou after five years, with an Alphafly 4 SP and winter running capsule](images/2026/11-29/nike-undercover-gyakusou-return.jpg)
+
+[Full resolution](https://drive.google.com/file/d/1074CMsPGDmu-rZ5aBUluKXM743g_uvU1/view?usp=drivesdk) · image source: [image-cdn.hypb.st](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fnike-undercover-gyakusou-collab-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop) (internal reference only)
+
+Sources: [hypebeast.com](https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info) · [www.businessoffashion.com](https://www.businessoffashion.com/news/sports/nike-gyakusou-jun-takahashi-undercover/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-28
+
+_Note: Image: Alphafly 4 SP close-up via Hypebeast (Nike/Undercover campaign image, no face shown); internal reference only._
+
 ## Celebrity & red carpet
 
-### 8. Jennifer Lopez's CBS Thanksgiving special turns into a showgirl wardrobe parade
+### 9. Meghan Markle's chocolate shearling coat puts Mackage at the centre of winter's big outerwear trend
 
-For 'The JLo Show: Live in Las Vegas' on CBS, stylists Rob Zangardi and Mariel Haenn dressed Lopez in looks by Charbel Zoé, The Blonds and Victoria's Secret's Adam Selman (WWD). She opened in Charbel Zoé cobalt blue: a sheer, crystal-embellished high-neck gown with a feathered bolero, then a beaded mesh cut-out bodysuit with a cancan skirt and pale-blue tulle petticoat, fishnets and crystal lace-up boots. Later came a blush feather-trimmed robe over lingerie-style pieces, a custom fuchsia-purple illusion-neck gown by The Blonds with embellished opera gloves and an Atelier Biser boa, and an early-2000s callback in a cropped jacket and fringed low-rise mini.
+In a holiday video for her brand As Ever, the Duchess of Sussex wore Mackage's Ali coat in chocolate-brown shearling with a dramatic collar and a slim leather belt, over Reformation's ivory satin Lydia skirt and Neous's black square-toe Nervia boots. Vogue reads it as the season's shearling-coat fixation reaching her, after her move to England, with Nour Hammour, Arma and By Malene Birger named as other labels behind the trend.
 
-Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/jennifer-lopez-thanksgiving-special-outfits-2026-1239467554/)
+**Why it matters for On-Model/PiktID:** Named, shoppable celebrity looks drive searches for the exact items; brands need on-model images of those pieces live quickly.
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-27
+Sources: [www.vogue.com](https://www.vogue.com/article/even-meghan-markle-winters-hottest-coat-trend-2026-11-28)
 
-_Note: Celebrity item: outfit described in words, no image stored._
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-28
+
+_Note: Celebrity photo; described in words only, not stored._
 
 ## Social trends (X/TikTok)
 
-### 7. Netflix's 'The Body' keeps Y2K costume talk going on X, with designer moodboards passing 95K views
+### 7. Germany and Austria call for TikTok's European business to be put under European ownership
 
-A fan post sharing costume designer Mirren Gordon-Crozier's character moodboards (via i-D) for Elise, Anya and Lisbeth gathered about 6.9K likes and 95K views on X within hours. Set in 2004, the hit Netflix series dresses its cheer squad in rhinestones, velour tracksuits, fur-trimmed leather and pedal pushers; Gordon-Crozier told Dazed she built a separate board per character, drawing on early-2000s Blumarine, Marc Jacobs and Chloé. Vogue Business is also running a piece on the show and the teen-drama fashion machine.
+Germany's culture and media minister Wolfram Weimer and Austria's digital state secretary Alexander Proell said in a joint statement on Thursday that TikTok's European operations, including its recommendation algorithms and data access, should come under European ownership and control. They plan to seek EU support at the 2 December telecoms council in Brussels. TikTok called the proposal unfounded, citing EU law, its €12B Project Clover data programme and its Irish and UK-registered European entities. The EU provisionally found TikTok in breach of the DSA on 6 November.
 
-**Why it matters for On-Model/PiktID:** Screen-driven Y2K demand is a quick-turn merchandising cue; brands chasing it need fast styled imagery for revived silhouettes.
+**Why it matters for On-Model/PiktID:** TikTok is a major discovery and shopping channel for fashion in Europe; any ownership fight adds uncertainty for brands planning TikTok Shop and creator budgets.
 
-Sources: [x.com](https://x.com/saintdemie/status/2126383627990917124) · [www.dazeddigital.com](https://www.dazeddigital.com/fashion/article/71388/1/the-body-netflix-costume-design-mirren-gordon-crozier-interview-y2k-fashion) · [www.vogue.com](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine)
+Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Austria-germany-demand-that-tiktok-s-european-business-be-placed-in-european-hands,1888912.html)
 
-Influence score: 6/10 · Engagement seen: X views: 95,241, X likes: 6,966, X reposts: 891, X bookmarks: 1,111 · Published: 2026-11-27
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-27
 
-_Note: Images show actors; not stored. The show's #1 Netflix ranking was reported by Dazed on 19 Nov._
+_Note: Published 27 Nov evening (AFP via FashionNetwork), not in earlier digests._
 
 ## TikTok search insights
 
-- TikTok Creator Search Insights: unavailable. On the web, searching for it returns an AI summary and tutorial videos, not the tool (no 'View' entry), so no trending keywords or content-gap searches tonight.
-- Content-gap line: none to report without the tool's data.
+Creator Search Insights itself was not reachable (searching for it on TikTok web shows only tutorial videos and an AI summary). As a stand-in, TikTok Studio > Inspiration > Trending > Beauty & Style (all regions) showed these trending posts; these are posts, not search keywords, and no content-gap data was available.
+
+- Textile recycling factory video (#OldClothes #TextileRecycling): 1.8M views, 58K likes
+- Victorian fashion history, hand-sewn garments (#fashionhistory #historicalcostume): 1.1M views, 161K likes
+- Travis Scott x GTA 6 Air Force 1 (#travisscott #af1): 691K views, 71K likes
+- Watch concept 'Miscut Dial' (#watchtok #luxurywatches): 1.5M views, 176K likes
+- Wearable art: sequin 'rainbow stag beetle' skirt (#handembroidery #beadwork): 606K views, 82K likes
+
+Gap On-Model content could fill: 'how it's made' process videos (textile recycling, hand-sewing) are pulling millions of views in Beauty & Style; a behind-the-scenes clip of a flat-lay becoming an on-model image fits that format.
 
 ## Sources checked
 
-- x.com (signed in: Explore trending (Italy); searches 'fashion since:2026-11-27 min_faves:2000' (Top), AI fashion / virtual try-on / AI model / fashion tech (Top), 'Valentino' trend (not fashion: MotoGP))
-- tiktok.com (signed in: search 'zara khaite/kolor'; nothing new in window with meaningful reach)
-- TikTok Creator Search Insights: unavailable (searching it on web shows only an AI summary and tutorial videos, not the tool)
-- theinterline.com (weekly analysis 27 Nov)
+- x.com (signed in: Explore trending (Italy, no fashion trends); searches 'fashion since:2026-11-28 min_faves:2000', AI fashion, virtual try-on, AI model fashion, red carpet, outfit, Cyber Monday fashion, Shein/Zara/H&M, luxury houses, 'fashion week', Shopify/Adobe Black Friday)
+- tiktok.com (signed in: searches fashion news, red carpet outfit, AI fashion; nothing fresh in window with meaningful reach)
+- TikTok Creator Search Insights: unavailable (search shows only tutorials and an AI summary); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)
+- theinterline.com (no new post since 27 Nov)
 - businessoffashion.com (headlines; paywalled)
-- vogue.com / Vogue Business (headlines; paywalled)
-- wwd.com
-- uk.fashionnetwork.com
-- drapersonline.com
-- retaildive.com (nothing new in window)
-- retailtechinnovationhub.com (nothing fashion-specific new)
+- vogue.com / Vogue Business (celebrity style, Vogue Business index)
+- wwd.com / Sourcing Journal
+- uk.fashionnetwork.com / ww.fashionnetwork.com
+- drapersonline.com (nothing new in window)
+- just-style.com (nothing new in window)
+- retaildive.com
+- modernretail.co (nothing new in window)
+- techcrunch.com (commerce: nothing new in window)
 - hypebeast.com
-- fashion-press.net
-- dazeddigital.com
-- en.sedaily.com
-- nglobenews.com
-- investing.com (Reuters)
-- WebSearch (Just Style, Sourcing Journal, TechCrunch, The Verge, AI fashion funding: nothing new in window)
-- Not reached: highsnobiety.com, modernretail.co (time)
-- Google Drive: folder reachable; no uploads tonight (original image files could not be moved from the browser into the workspace)
-- Left out: Y-3 x Jeff Hamilton Kimi Antonelli jacket (26 Nov, before window), Etsy AI-terms exodus (18 Nov), Artiso and Fermat funding (early/mid Nov), Burberry V&A tree (24 Nov), Meta Muse at Sainsbury's (grocery), Moncler x Rick Owens (covered 27 Nov).
+- retailtechinnovationhub.com (28 Nov MRI/Adobe UK story returned 404)
+- cmswire.com (Adobe final Black Friday figures)
+- i10x.ai, ecommerceparadise.com (Shopify figures, checked against Tobi Lutke's and Harley Finkelstein's X posts)
+- bossip.com, talkingwithtami.com (Soul Train Awards: taped 5 Nov, aired 27 Nov; little fashion news, left out)
+- Not reached: fashionunited (listing pages rendered empty), highsnobiety.com (homepage showed only an app banner), The Verge
+- Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject
+- Left out: Vogue Business 'The Year Fashion Fakes Became Too Real' (24 Nov, before window), FashionNetwork on Dior's AI-interpolated animated campaign (18 Nov), Palace Beijing flagship and Iris van Herpen Design Miami sculpture (27 Nov, minor), Emma Watson Prada Beauty repost on X (156K views, but the campaign dates from 2022), Soul Train Awards (aired 27 Nov; little fashion news).
 
 ## Possible LinkedIn angles
 
-- 0.4%: AI agents' share of Black Friday transactions (Bain). AI finds the product; the product page, and its images, still close the sale.
-- The Interline on SSENSE: the problem isn't generative imagery, it's treating it as a cost cut. Fidelity and QA are the product.
-- Zara x kolor drops 3 Dec across markets and kidswear. Designer collabs live or die on launch-day content consistency.
+- AI-referred shoppers converted 68% better on Black Friday (Adobe). They arrive ready to buy, so the product page has to be right the first time.
+- Shopify: agent-sourced sales up 3.3x. Your next customer may be an agent reading your catalogue; is your imagery machine-legible and accurate?
+- Deep discounts won Black Friday (Retail Dive). When margins shrink, content cost per SKU is one of the few levers left.
