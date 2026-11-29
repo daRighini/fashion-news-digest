@@ -83,3 +83,7 @@ When an item has an image, `image` is:
 ```
 
 Engagement fields hold only numbers actually seen on the source; missing ones are left out.
+
+## TikTok Creator Search Insights screenshots (`csi/`)
+
+Creator Search Insights isn't available in the desktop browser account the digest uses, so Davide can drop screenshots from the TikTok app into `csi/` named `YYYY-MM-DD-<tab>.jpg` (e.g. `2026-11-29-content-gap.jpg`). The nightly run reads screenshots from the last 2 days into `tiktok_search_insights` (content gaps and trending searches, with the popularity figure and change shown), citing the file as the source.

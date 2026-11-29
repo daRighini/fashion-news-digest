@@ -130,21 +130,38 @@ _Note: Published 27 Nov evening (AFP via FashionNetwork), not in earlier digests
 
 ## TikTok search insights
 
-Creator Search Insights itself was not reachable: it lives in the TikTok mobile app, and the web version (desktop or mobile) redirects to the home feed. As a stand-in, TikTok Studio > Inspiration > Trending > Beauty & Style (all regions) showed these trending posts; these are posts, not search keywords, and no content-gap data was available.
+From Creator Search Insights in the TikTok app (Suggested tab; screenshots shared by Davide at 11:35, saved in csi/). Figures are the popularity number next to the flame icon and the change shown in blue; TikTok doesn't label the time period on these screens. The desktop browser account still doesn't show the tool.
 
-- Textile recycling factory video (#OldClothes #TextileRecycling): 1.8M views, 58K likes
-- Victorian fashion history, hand-sewn garments (#fashionhistory #historicalcostume): 1.1M views, 161K likes
-- Travis Scott x GTA 6 Air Force 1 (#travisscott #af1): 691K views, 71K likes
-- Watch concept 'Miscut Dial' (#watchtok #luxurywatches): 1.5M views, 176K likes
-- Wearable art: sequin 'rainbow stag beetle' skirt (#handembroidery #beadwork): 606K views, 82K likes
+**Content gaps** (searched often, little content):
 
-Gap On-Model content could fill: 'how it's made' process videos (textile recycling, hand-sewing) are pulling millions of views in Beauty & Style; a behind-the-scenes clip of a flat-lay becoming an on-model image fits that format.
+- girlfashion: 279K, +360%
+- ootd outfits for women: 148K
+- my fall outfits: 116K
+- Outfitd: 85.3K
+- today's outfit of the day: 84.9K, +1,000%+
+- FashionAndStyle: 65.1K, +76.4%
+- Man fashion: 43.1K, +1,000%+
+- FashionOutfits: 42.5K, +1,000%+
+
+**Trending searches** (All):
+
+- fashion style outfits: 68.5K, +1,000%+
+- Clothings: 99K, +1,000%+
+- outfits inspo autumn: 92.1K, +1,000%+
+- fashion videos: 294K, +179.7%
+- Outfit.: 1.7K, +468.2%
+- beautyproducts: 283K, +40%
+- Fashion!: 599, 'Easy to create'
+
+Stand-in also checked (TikTok Studio Inspiration > Trending > Beauty & Style, posts not keywords): Textile recycling factory video (#OldClothes #TextileRecycling) (1.8M views, 58K likes); Victorian fashion history, hand-sewn garments (#fashionhistory #historicalcostume) (1.1M views, 161K likes); Travis Scott x GTA 6 Air Force 1 (#travisscott #af1) (691K views, 71K likes).
+
+Gap On-Model content could fill: outfit-of-the-day searches ('ootd outfits for women', 'today's outfit of the day', 'my fall outfits', 'Man fashion') are content gaps. One garment shown in several AI-generated autumn looks on different models, men's included, answers them directly.
 
 ## Sources checked
 
 - x.com (signed in: Explore trending (Italy, no fashion trends); searches 'fashion since:2026-11-28 min_faves:2000', AI fashion, virtual try-on, AI model fashion, red carpet, outfit, Cyber Monday fashion, Shein/Zara/H&M, luxury houses, 'fashion week', Shopify/Adobe Black Friday)
 - tiktok.com (signed in: searches fashion news, red carpet outfit, AI fashion; nothing fresh in window with meaningful reach)
-- TikTok Creator Search Insights: unavailable (app-only: on desktop web, search shows only tutorials; mobile-web /inspiration redirects to /csi, which bounces to the home feed); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)
+- TikTok Creator Search Insights: read from Davide's app screenshots (29 Nov 11:35, csi/); not shown on desktop for the browser account (no 'View' banner in search, not in sidebar/More menu, not in TikTok Studio Analytics or Inspiration); TikTok Studio Inspiration > Trending > Beauty & Style also read
 - theinterline.com (no new post since 27 Nov)
 - businessoffashion.com (headlines; paywalled)
 - vogue.com / Vogue Business (celebrity style, Vogue Business index)

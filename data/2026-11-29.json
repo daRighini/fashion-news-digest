@@ -5,7 +5,7 @@
  "sources_checked": [
   "x.com (signed in: Explore trending (Italy, no fashion trends); searches 'fashion since:2026-11-28 min_faves:2000', AI fashion, virtual try-on, AI model fashion, red carpet, outfit, Cyber Monday fashion, Shein/Zara/H&M, luxury houses, 'fashion week', Shopify/Adobe Black Friday)",
   "tiktok.com (signed in: searches fashion news, red carpet outfit, AI fashion; nothing fresh in window with meaningful reach)",
-  "TikTok Creator Search Insights: unavailable (app-only: on desktop web, search shows only tutorials; mobile-web /inspiration redirects to /csi, which bounces to the home feed); TikTok Studio > Inspiration > Trending > Beauty & Style read instead (trending posts, not search keywords)",
+  "TikTok Creator Search Insights: read from Davide's app screenshots (29 Nov 11:35, csi/); not shown on desktop for the browser account (no 'View' banner in search, not in sidebar/More menu, not in TikTok Studio Analytics or Inspiration); TikTok Studio Inspiration > Trending > Beauty & Style also read",
   "theinterline.com (no new post since 27 Nov)",
   "businessoffashion.com (headlines; paywalled)",
   "vogue.com / Vogue Business (celebrity style, Vogue Business index)",
@@ -25,35 +25,103 @@
   "Images: only apparel images are stored or linked (no photos of identifiable people). Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject"
  ],
  "tiktok_search_insights": {
-  "source": "TikTok Studio Inspiration > Trending > Beauty & Style, all regions (trending posts; Creator Search Insights keywords not reachable)",
+  "source": "TikTok app > Creator Search Insights > Suggested (screenshots shared by Davide, 29 Nov 2026 11:35; csi/2026-11-29-all.jpg, csi/2026-11-29-content-gap.jpg). Metric = popularity figure shown next to the flame icon, plus change shown in blue.",
   "trending_keywords": [
    {
+    "keyword": "fashion style outfits",
+    "category": "Suggested > All",
+    "metric": "68.5K, +1,000%+"
+   },
+   {
+    "keyword": "Clothings",
+    "category": "Suggested > All",
+    "metric": "99K, +1,000%+"
+   },
+   {
+    "keyword": "outfits inspo autumn",
+    "category": "Suggested > All",
+    "metric": "92.1K, +1,000%+"
+   },
+   {
+    "keyword": "fashion videos",
+    "category": "Suggested > All",
+    "metric": "294K, +179.7%"
+   },
+   {
+    "keyword": "Outfit.",
+    "category": "Suggested > All",
+    "metric": "1.7K, +468.2%"
+   },
+   {
+    "keyword": "beautyproducts",
+    "category": "Suggested > All (beauty-adjacent)",
+    "metric": "283K, +40%"
+   },
+   {
+    "keyword": "Fashion!",
+    "category": "Suggested > All",
+    "metric": "599, 'Easy to create'"
+   }
+  ],
+  "content_gaps": [
+   {
+    "keyword": "girlfashion",
+    "category": "Suggested > Content gap",
+    "metric": "279K, +360%"
+   },
+   {
+    "keyword": "ootd outfits for women",
+    "category": "Suggested > Content gap",
+    "metric": "148K"
+   },
+   {
+    "keyword": "my fall outfits",
+    "category": "Suggested > Content gap",
+    "metric": "116K"
+   },
+   {
+    "keyword": "Outfitd",
+    "category": "Suggested > Content gap",
+    "metric": "85.3K"
+   },
+   {
+    "keyword": "today's outfit of the day",
+    "category": "Suggested > Content gap",
+    "metric": "84.9K, +1,000%+"
+   },
+   {
+    "keyword": "FashionAndStyle",
+    "category": "Suggested > Content gap",
+    "metric": "65.1K, +76.4%"
+   },
+   {
+    "keyword": "Man fashion",
+    "category": "Suggested > Content gap",
+    "metric": "43.1K, +1,000%+"
+   },
+   {
+    "keyword": "FashionOutfits",
+    "category": "Suggested > Content gap",
+    "metric": "42.5K, +1,000%+"
+   }
+  ],
+  "stand_in_trending_posts": [
+   {
     "keyword": "Textile recycling factory video (#OldClothes #TextileRecycling)",
-    "category": "Beauty & Style (trending post)",
+    "category": "TikTok Studio Inspiration > Trending > Beauty & Style",
     "metric": "1.8M views, 58K likes"
    },
    {
     "keyword": "Victorian fashion history, hand-sewn garments (#fashionhistory #historicalcostume)",
-    "category": "Beauty & Style (trending post)",
+    "category": "TikTok Studio Inspiration > Trending > Beauty & Style",
     "metric": "1.1M views, 161K likes"
    },
    {
     "keyword": "Travis Scott x GTA 6 Air Force 1 (#travisscott #af1)",
-    "category": "Beauty & Style (trending post)",
+    "category": "TikTok Studio Inspiration > Trending > Beauty & Style",
     "metric": "691K views, 71K likes"
-   },
-   {
-    "keyword": "Watch concept 'Miscut Dial' (#watchtok #luxurywatches)",
-    "category": "Beauty & Style (trending post)",
-    "metric": "1.5M views, 176K likes"
-   },
-   {
-    "keyword": "Wearable art: sequin 'rainbow stag beetle' skirt (#handembroidery #beadwork)",
-    "category": "Beauty & Style (trending post)",
-    "metric": "606K views, 82K likes"
    }
-  ],
-  "content_gaps": []
+  ]
  },
  "items": [
   {
