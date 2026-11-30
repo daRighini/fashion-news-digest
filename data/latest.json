@@ -1,473 +1,471 @@
 {
- "date": "2026-11-29",
- "generated_at": "2026-11-29T04:05:00+01:00",
- "drive_day_folder_url": "https://drive.google.com/drive/folders/1LnJuZo1zDXGm9q-fdmxILeNduiEYCMwm",
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T04:05:00+01:00",
+ "drive_day_folder_url": null,
  "sources_checked": [
-  "x.com (signed in: Explore trending (Italy, no fashion trends); searches 'fashion since:2026-11-28 min_faves:2000', AI fashion, virtual try-on, AI model fashion, red carpet, outfit, Cyber Monday fashion, Shein/Zara/H&M, luxury houses, 'fashion week', Shopify/Adobe Black Friday)",
-  "tiktok.com (signed in: searches fashion news, red carpet outfit, AI fashion; nothing fresh in window with meaningful reach)",
-  "TikTok Creator Search Insights: read from Davide's app screenshots (29 Nov 11:35, csi/); not shown on desktop for the browser account (no 'View' banner in search, not in sidebar/More menu, not in TikTok Studio Analytics or Inspiration); TikTok Studio Inspiration > Trending > Beauty & Style also read",
+  "x.com (signed in: searches 'fashion since:2026-11-29 min_faves:2000', AI fashion / virtual try-on / AI model, Cyber Monday fashion, red carpet outfit, Chanel/Dior/Gucci/LV/Prada, Shein/Zara/H&M/Nike/Adidas, GTA 6 Lucia outfits; little fresh fashion news with reach beyond GTA 6)",
+  "tiktok.com (signed in: searches fashion news, fashion awards 2026, red carpet outfit, AI fashion; For You feed)",
+  "TikTok Creator Search Insights: not available on desktop for the browser account (search shows only TikTok's AI summary, no 'View' banner; not in sidebar/More; TikTok Studio Inspiration has only Trending / Recommended / My inspiration). Stand-in used: TikTok Studio > Inspiration > Trending > Beauty & Style (all regions)",
   "theinterline.com (no new post since 27 Nov)",
-  "businessoffashion.com (headlines; paywalled)",
-  "vogue.com / Vogue Business (celebrity style, Vogue Business index)",
-  "wwd.com / Sourcing Journal",
-  "uk.fashionnetwork.com / ww.fashionnetwork.com",
-  "drapersonline.com (nothing new in window)",
-  "just-style.com (nothing new in window)",
-  "retaildive.com",
-  "modernretail.co (nothing new in window)",
-  "techcrunch.com (commerce: nothing new in window)",
-  "hypebeast.com",
-  "retailtechinnovationhub.com (28 Nov MRI/Adobe UK story returned 404)",
-  "cmswire.com (Adobe final Black Friday figures)",
-  "i10x.ai, ecommerceparadise.com (Shopify figures, checked against Tobi Lutke's and Harley Finkelstein's X posts)",
-  "bossip.com, talkingwithtami.com (Soul Train Awards: taped 5 Nov, aired 27 Nov; little fashion news, left out)",
-  "Not reached: fashionunited (listing pages rendered empty), highsnobiety.com (homepage showed only an app banner), The Verge",
-  "Images: only apparel images are stored or linked (no photos of identifiable people). Google Drive: 1 image uploaded to 2026/11-29; a second (Amazon Birkin) uploaded then trashed because its embedded caption names the street-style subject"
+  "businessoffashion.com (headlines; paywalled; Dutch Meta-glasses story link returned 404)",
+  "voguebusiness.com / vogue.com (celebrity style)",
+  "wwd.com (Black Friday weekend wrap) / Sourcing Journal",
+  "ww.fashionnetwork.com (Bloomberg and Reuters wires)",
+  "fashionunited (news listing rendered empty; nominees article read)",
+  "retaildive.com, modernretail.co, just-style.com, drapersonline.com (nothing new in window)",
+  "techcrunch.com commerce (nothing new in window), hypebeast.com (minor drops only)",
+  "cnn.com (Mastercard SpendingPulse, Salesforce), thebostonreport.com (Adobe Cyber Monday detail), fashiontimes.co.uk, thetab.com (GTA 6), ents24.com (Fashion Awards date)",
+  "Not reached: highsnobiety.com (homepage showed only an app banner), The Verge",
+  "Images: none stored tonight (no apparel-only images among the selected stories); 3 link-only runway/shopper images; Drive folder reachable, no upload needed",
+  "Left out: McQueen and Victoria Beckham Pre-Fall 2027 (27 Nov, before window), Gucci Cruise 2028 in Shanghai (announced 16 Nov), Ortega's Lisbon building (27 Nov), Mercy Eke flagship opening on X (485K views, local celebrity retail), Meta AI glasses Dutch court bid (date unclear)."
  ],
  "tiktok_search_insights": {
-  "source": "TikTok app > Creator Search Insights > Suggested (screenshots shared by Davide, 29 Nov 2026 11:35; csi/2026-11-29-all.jpg, csi/2026-11-29-content-gap.jpg). Metric = popularity figure shown next to the flame icon, plus change shown in blue.",
+  "source": "TikTok Studio > Inspiration > Trending > Beauty & Style, all regions (checked 30 Nov 2026 ~03:45 CET). Trending posts (TikTok Studio Inspiration), not search keywords; metric = views / likes shown.",
   "trending_keywords": [
    {
-    "keyword": "fashion style outfits",
-    "category": "Suggested > All",
-    "metric": "68.5K, +1,000%+"
+    "keyword": "Victorian fashion history: split drawers (Q&A reply)",
+    "category": "Beauty & Style (fashion history)",
+    "metric": "2.7M views / 189K likes (rank 1)",
+    "source": "TikTok Studio Inspiration trending post"
    },
    {
-    "keyword": "Clothings",
-    "category": "Suggested > All",
-    "metric": "99K, +1,000%+"
+    "keyword": "Textile recycling: old clothes to new products (factory process)",
+    "category": "Beauty & Style (textiles)",
+    "metric": "1.9M views / 60K likes (rank 5)",
+    "source": "TikTok Studio Inspiration trending post"
    },
    {
-    "keyword": "outfits inspo autumn",
-    "category": "Suggested > All",
-    "metric": "92.1K, +1,000%+"
+    "keyword": "Victorian fashion history: hand-sewn historical costume",
+    "category": "Beauty & Style (fashion history)",
+    "metric": "1.2M views / 165K likes (rank 6)",
+    "source": "TikTok Studio Inspiration trending post"
    },
    {
-    "keyword": "fashion videos",
-    "category": "Suggested > All",
-    "metric": "294K, +179.7%"
+    "keyword": "Concept luxury watch ('miscut dial')",
+    "category": "Beauty & Style (accessories)",
+    "metric": "1.5M views / 181K likes (rank 7)",
+    "source": "TikTok Studio Inspiration trending post"
    },
    {
-    "keyword": "Outfit.",
-    "category": "Suggested > All",
-    "metric": "1.7K, +468.2%"
+    "keyword": "Wearable art: sequin stag-beetle skirt (embroidery)",
+    "category": "Beauty & Style (DIY fashion)",
+    "metric": "642K views / 86K likes",
+    "source": "TikTok Studio Inspiration trending post"
    },
    {
-    "keyword": "beautyproducts",
-    "category": "Suggested > All (beauty-adjacent)",
-    "metric": "283K, +40%"
-   },
-   {
-    "keyword": "Fashion!",
-    "category": "Suggested > All",
-    "metric": "599, 'Easy to create'"
+    "keyword": "Crochet bag from leftover yarn",
+    "category": "Beauty & Style (DIY accessories)",
+    "metric": "471K views / 30K likes",
+    "source": "TikTok Studio Inspiration trending post"
    }
   ],
-  "content_gaps": [
-   {
-    "keyword": "girlfashion",
-    "category": "Suggested > Content gap",
-    "metric": "279K, +360%"
-   },
-   {
-    "keyword": "ootd outfits for women",
-    "category": "Suggested > Content gap",
-    "metric": "148K"
-   },
-   {
-    "keyword": "my fall outfits",
-    "category": "Suggested > Content gap",
-    "metric": "116K"
-   },
-   {
-    "keyword": "Outfitd",
-    "category": "Suggested > Content gap",
-    "metric": "85.3K"
-   },
-   {
-    "keyword": "today's outfit of the day",
-    "category": "Suggested > Content gap",
-    "metric": "84.9K, +1,000%+"
-   },
-   {
-    "keyword": "FashionAndStyle",
-    "category": "Suggested > Content gap",
-    "metric": "65.1K, +76.4%"
-   },
-   {
-    "keyword": "Man fashion",
-    "category": "Suggested > Content gap",
-    "metric": "43.1K, +1,000%+"
-   },
-   {
-    "keyword": "FashionOutfits",
-    "category": "Suggested > Content gap",
-    "metric": "42.5K, +1,000%+"
-   }
-  ],
-  "stand_in_trending_posts": [
-   {
-    "keyword": "Textile recycling factory video (#OldClothes #TextileRecycling)",
-    "category": "TikTok Studio Inspiration > Trending > Beauty & Style",
-    "metric": "1.8M views, 58K likes"
-   },
-   {
-    "keyword": "Victorian fashion history, hand-sewn garments (#fashionhistory #historicalcostume)",
-    "category": "TikTok Studio Inspiration > Trending > Beauty & Style",
-    "metric": "1.1M views, 161K likes"
-   },
-   {
-    "keyword": "Travis Scott x GTA 6 Air Force 1 (#travisscott #af1)",
-    "category": "TikTok Studio Inspiration > Trending > Beauty & Style",
-    "metric": "691K views, 71K likes"
-   }
-  ]
+  "content_gaps": []
  },
  "items": [
   {
-   "id": "2026-11-29-adobe-black-friday-ai-traffic-converts-68-better",
+   "id": "2026-11-30-adobe-cyber-monday-15bn-forecast-ai-traffic",
    "rank": 1,
    "category": "Fashion tech & AI",
-   "headline": "Adobe's final Black Friday count: $13.1B online, and shoppers sent by AI tools converted 68% better than everyone else",
-   "summary": "Adobe Analytics' final figures, released Saturday, put US online spending on Black Friday at a record $13.1B, up 11.1% and above its $12.9B forecast. Clicks from AI chat services and AI browsers to US retail sites doubled (+100%), and those visits converted 68% better than non-AI traffic such as social and paid search, against 38% a year ago. AI-referred visitors also generated 126% more revenue per visit, spent 84% more time on site, viewed 43% more pages and were 61% more likely to add to cart. CMSWire notes AI traffic growth is normalising (it rose 805% on Black Friday 2025 from a small base) and that much of the supporting research comes from vendors selling AI products.",
-   "why_it_matters": "AI assistants now send the most purchase-ready shoppers to the product page; that is where image accuracy and completeness decide the sale, and where retailers will look to cut returns.",
-   "influence_score": 9,
+   "headline": "Adobe expects a record $15.1B online on Cyber Monday, with traffic from AI assistants to retail sites forecast up 88%",
+   "summary": "Adobe Analytics projects US shoppers will spend $15.1B online today (30 Nov), up 6.2% on last year's $14.25B, which would be the first single day above $15B in its data. WWD's Sunday weekend wrap confirms the forecast alongside Black Friday's final $13.1B. Adobe also expects traffic to retail sites from AI chat tools and AI browsers to rise 88% year on year, and buy-now-pay-later to cover about $1.09B of the day's spend. Across the five days from Thanksgiving to Cyber Monday it forecasts $47.5B, up 7.4%.",
+   "why_it_matters": "Cyber Monday is the peak day for AI-referred traffic landing directly on product pages; image quality there is what converts a pre-researched shopper.",
+   "influence_score": 8,
    "engagement": {},
    "entities": {
     "brands": [],
     "people": [],
     "companies": [
-     "Adobe",
+     "Adobe"
+    ],
+    "events": [
+     "Cyber Monday 2026",
+     "Black Friday 2026"
+    ]
+   },
+   "source_urls": [
+    "https://wwd.com/business-news/retail/black-friday-weekend-transactions-traffic-holiday-1239468163/",
+    "https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion"
+   ],
+   "image": null,
+   "published_at": "2026-11-29",
+   "verified": true,
+   "is_update": true,
+   "note": "Follows the 28-29 Nov Adobe Black Friday items; new: the Cyber Monday forecast. The 88% AI-traffic and BNPL figures come from The Boston Report (an AI-written outlet citing Adobe); the $15.1B / +6.2% headline is confirmed by WWD."
+  },
+  {
+   "id": "2026-11-30-salesforce-ai-agent-shoppers-spend-48-pct-more",
+   "rank": 2,
+   "category": "Fashion tech & AI",
+   "headline": "Salesforce: Black Friday shoppers who used an AI agent spent 48% more per order, as global online sales neared $83B",
+   "summary": "CNN's Sunday Black Friday round-up cites Salesforce data putting global online spending on Black Friday at nearly $83B. Shoppers who used an AI agent spent $209 per order on average, 48% more than those who didn't. The same piece notes Meta's Muse shopping agent passed 10 million US downloads in its first 40 days and that Amazon has rolled out Alexa for Shopping, as the big platforms compete for agent-led purchases.",
+   "why_it_matters": "Agent-assisted baskets are bigger, and an agent can only recommend what it can read: complete, accurate product imagery and data become a sales input.",
+   "influence_score": 7,
+   "engagement": {},
+   "entities": {
+    "brands": [],
+    "people": [],
+    "companies": [
      "Salesforce",
+     "Meta",
      "Amazon",
-     "Walmart"
+     "Shopify",
+     "Mastercard"
     ],
     "events": [
      "Black Friday 2026"
     ]
    },
    "source_urls": [
-    "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+    "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase"
    ],
    "image": null,
-   "published_at": "2026-11-28",
+   "published_at": "2026-11-29",
    "verified": true,
-   "is_update": true,
-   "note": "Update to the 28 Nov lead item (preliminary $13B+): final figure plus the AI conversion data. Lead image is a generic stock photo (no apparel); not linked."
+   "is_update": false
   },
   {
-   "id": "2026-11-29-shopify-black-friday-7-6b-agent-sales",
-   "rank": 2,
-   "category": "Fashion tech & AI",
-   "headline": "Shopify merchants hit a record $7.6B on Black Friday; sales sourced by AI agents on Shop ran about 3.3x last year",
-   "summary": "Shopify CEO Tobi Lutke and president Harley Finkelstein both posted on X on Saturday that merchants sold $7.6B on Black Friday, peaking at $6.8M per minute at 12:01 p.m. ET. Against the $6.2B Shopify reported for 2025, that is roughly 23% growth (the outlets' calculation, about double the wider US online market measured by Adobe). On CNBC on Friday, Finkelstein said agent-sourced sales on Shop were up about 3.3x year over year and called this the first Black Friday where AI agents played a real role; Shopify gave no dollar base for that figure, and its holiday data are unaudited.",
-   "why_it_matters": "Independent brands on Shopify are the core of On-Model's market; agent-sourced orders growing 3x means their catalogues and images are being read by machines as well as people.",
-   "influence_score": 8,
-   "engagement": {
-    "x_tobi_views": 560101,
-    "x_tobi_likes": 3651,
-    "x_tobi_reposts": 346,
-    "x_tobi_replies": 217
-   },
-   "entities": {
-    "brands": [
-     "Shopify"
-    ],
-    "people": [
-     "Tobi Lutke",
-     "Harley Finkelstein"
-    ],
-    "companies": [
-     "Shopify",
-     "CNBC"
-    ],
-    "events": [
-     "Black Friday 2026",
-     "BFCM 2026"
-    ]
-   },
-   "source_urls": [
-    "https://x.com/tobi/status/2126679131991789975",
-    "https://x.com/harleyf/status/2126696480992022918",
-    "https://i10x.ai/news/shopify-black-friday-2026-ai-agent-sales-3-3x-amazon-agent-terms",
-    "https://ecommerceparadise.com/shopify-merchants-black-friday-sales/"
-   ],
-   "image": null,
-   "published_at": "2026-11-28",
-   "verified": true,
-   "is_update": false,
-   "note": "The 3.3x agent figure comes from Finkelstein's CNBC interview as reported by i10x and Ecommerce Paradise; the CNBC clip itself was not opened. i10x lead image is AI-generated; not stored."
-  },
-  {
-   "id": "2026-11-29-retail-dive-black-friday-winners-losers",
+   "id": "2026-11-30-black-friday-weekend-apparel-up-promotions-win",
    "rank": 3,
    "category": "E-commerce & retail business",
-   "headline": "Retail Dive's Black Friday verdict: only 30-50%+ discounts drew crowds, Macy's stood out, and social media drove 7% of US online orders",
-   "summary": "Retail Dive's annual winners-and-losers round-up says shoppers spent but only for deep markdowns: a Kearney partner said brands not at 30-50% off from the start got no traffic, and many held out for 60% or better. Macy's and Bloomingdale's were busy on 70% doorbusters while a suburban Neiman Marcus looked nearly empty and off-pricers did not compete. Salesforce data cited in the piece show social media drove 7% of US online orders (up more than 80%) and sixfold more orders globally, while traffic from clicking an AI chatbot's product recommendation rose 110%. Macy's postponed 100th Thanksgiving parade went ahead on Saturday.",
-   "why_it_matters": "Discount-led peaks squeeze margins, so brands will push harder to cut content costs per SKU; social and AI referrals both land shoppers straight on product images.",
+   "headline": "Black Friday weekend: US apparel spending up 4.4% and promotional chains won, even as store traffic slipped",
+   "summary": "Mastercard SpendingPulse put total US retail spending on Black Friday up nearly 6% (not inflation-adjusted), with apparel up 4.4%, jewellery up 4.6% and in-store spending up 3.8%, its best since 2022 (CNN). WWD's weekend wrap reports RetailNext store traffic down 2.9% on Black Friday but up 1.6% on Saturday; mall operators CBL and Tanger said promotional apparel (Old Navy, Victoria's Secret, American Eagle/Aerie, Macy's) led, and Westfield Garden State Plaza saw Gen Z shoppers drive brands like Edikted and Aritzia. Executives said shoppers arrived well researched, often using AI to find the best deals, and that the NRF's 4.2% holiday growth forecast looks achievable.",
+   "why_it_matters": "Shoppers arriving pre-researched by AI and buying on promotion put more weight on accurate product imagery and less on in-store discovery.",
    "influence_score": 7,
    "engagement": {},
    "entities": {
     "brands": [
+     "Old Navy",
+     "Victoria's Secret",
+     "American Eagle",
+     "Aerie",
      "Macy's",
-     "Bloomingdale's",
+     "Aritzia",
+     "Edikted",
+     "Ralph Lauren",
+     "Lululemon",
      "Neiman Marcus",
-     "Nordstrom",
-     "Target",
-     "T.J. Maxx",
-     "Burlington"
+     "Nordstrom"
     ],
-    "people": [
-     "Michael Brown",
-     "Chris Ventry",
-     "Brad Jashinsky",
-     "Caila Schwartz"
-    ],
+    "people": [],
     "companies": [
-     "Kearney",
-     "Ankura",
-     "Gartner",
-     "Salesforce",
-     "Adobe"
+     "Mastercard",
+     "RetailNext",
+     "PassBy",
+     "CBL Properties",
+     "Tanger",
+     "NRF"
     ],
     "events": [
-     "Black Friday 2026",
-     "Macy's Thanksgiving Day Parade"
+     "Black Friday 2026"
     ]
    },
    "source_urls": [
-    "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/"
+    "https://wwd.com/business-news/retail/black-friday-weekend-transactions-traffic-holiday-1239468163/",
+    "https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase"
    ],
    "image": null,
-   "published_at": "2026-11-28",
+   "published_at": "2026-11-29",
    "verified": true,
-   "is_update": false,
-   "note": "Lead image is a Getty photo of shoppers; not stored."
+   "is_update": true,
+   "note": "Update to 28-29 Nov Black Friday coverage: first category-level (apparel) spending figures and the weekend traffic picture. WWD's lead gallery shows shoppers; not linked."
   },
   {
-   "id": "2026-11-29-blumarine-david-koma-exit",
+   "id": "2026-11-30-fashion-awards-2026-tonight-royal-albert-hall",
    "rank": 4,
+   "category": "Celebrity & red carpet",
+   "headline": "The Fashion Awards 2026 take place tonight at the Royal Albert Hall, hosted by Ncuti Gatwa",
+   "summary": "The British Fashion Council's Fashion Awards are on Monday 30 November at London's Royal Albert Hall, with actor Ncuti Gatwa as host. Designer of the Year nominees are Anthony Vaccarello (Saint Laurent), Ashley and Mary-Kate Olsen (The Row), Haider Ackermann (Tom Ford), Matthieu Blazy (Chanel), Michael Rider (Celine) and Sarah Burton (Givenchy). Sarah Burton and Simone Rocha both hold double nominations; the Vanguard shortlist is Conner Ives, Ellie Misner, Steve O Smith and Tolu Coker. Expect red-carpet coverage to dominate fashion feeds on Tuesday.",
+   "why_it_matters": "",
+   "influence_score": 7,
+   "engagement": {
+    "tiktok @thefashionawards (Gatwa host announcement)": "posted 3 days ago; views not captured"
+   },
+   "entities": {
+    "brands": [
+     "Saint Laurent",
+     "The Row",
+     "Tom Ford",
+     "Chanel",
+     "Celine",
+     "Givenchy",
+     "Bottega Veneta",
+     "Uniqlo",
+     "Simone Rocha",
+     "Erdem"
+    ],
+    "people": [
+     "Ncuti Gatwa",
+     "Anthony Vaccarello",
+     "Ashley Olsen",
+     "Mary-Kate Olsen",
+     "Haider Ackermann",
+     "Matthieu Blazy",
+     "Michael Rider",
+     "Sarah Burton",
+     "Simone Rocha",
+     "Laura Weir"
+    ],
+    "companies": [
+     "British Fashion Council"
+    ],
+    "events": [
+     "The Fashion Awards 2026"
+    ]
+   },
+   "source_urls": [
+    "https://ww.fashionnetwork.com/news/Ncuti-gatwa-to-host-bfc-s-fashion-awards-next-week,1888899.html",
+    "https://fashionunited.uk/news/fashion/bfc-announces-fashion-awards-2026-nominees/2026091690370",
+    "https://www.ents24.com/london-events/royal-albert-hall/the-fashion-awards-2026/7468872",
+    "https://www.tiktok.com/@thefashionawards/video/7712418584030350614"
+   ],
+   "image": null,
+   "published_at": "2026-11-27",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-11-30-louis-vuitton-china-chief-change",
+   "rank": 5,
    "category": "Brands, launches & deals",
-   "headline": "David Koma leaves Blumarine after two years; no Milan runway show in February",
-   "summary": "WWD reports Blumarine and creative director David Koma have mutually agreed to end their collaboration. His pre-fall and fall 2027 collections, to be presented together in January, will be his last, so the brand will skip Milan Fashion Week in February. Koma, appointed in July 2024 to succeed Walter Chiapponi, will focus on his own label; no successor was named. Blumarine is controlled by Marco Marchi's Exelite group.",
+   "headline": "Louis Vuitton prepares to replace its China chief after a steep sales slide (Bloomberg)",
+   "summary": "Bloomberg reports Louis Vuitton is set to part ways with Daniel DiCicco, its president and CEO for mainland China, less than two years after he joined from Apple, where he led global retail. People familiar cited LVMH's dissatisfaction with the brand's performance and DiCicco's personal preferences; LVMH may find him a role in Japan. LV's Q3 saw Asia-Pacific excluding Japan fall 5%, worsened by a nationalist backlash after it won a trademark case against tea chain Molly Tea. LVMH declined to comment.",
    "why_it_matters": "",
    "influence_score": 7,
    "engagement": {},
    "entities": {
     "brands": [
-     "Blumarine",
-     "David Koma",
-     "Ugg"
+     "Louis Vuitton"
     ],
     "people": [
-     "David Koma",
-     "Marco Marchi",
-     "Walter Chiapponi"
+     "Daniel DiCicco"
     ],
     "companies": [
-     "Exelite"
-    ],
-    "events": [
-     "Milan Fashion Week"
-    ]
-   },
-   "source_urls": [
-    "https://wwd.com/fashion-news/designer-luxury/blumarine-david-koma-creative-director-designer-exit-brand-1239395298/",
-    "https://uk.fashionnetwork.com/news/Blumarine-and-david-koma-go-their-separate-ways,1889044.html"
-   ],
-   "image": null,
-   "published_at": "2026-11-28",
-   "verified": true,
-   "is_update": false,
-   "note": "Lead image is a runway photo with a model; not stored."
-  },
-  {
-   "id": "2026-11-29-nike-undercover-gyakusou-return",
-   "rank": 5,
-   "category": "Brands, launches & deals",
-   "headline": "Nike and Undercover revive Gyakusou after five years, with an Alphafly 4 SP and winter running capsule",
-   "summary": "Jun Takahashi's Undercover and Nike unveiled a Holiday 2026 Gyakusou collection, the running line's first release since 2021, in tonal whites and earthy greens. It includes an Alphafly 4 SP ($275) and Vomero Plus SP ($185), plus AeroLoft down jackets, vests, tights and accessories priced in Japan from about ¥19,360 to ¥52,030. It drops on 3 December at Undercover, Dover Street Market London and Nike Shanghai locations, then globally on 11 December via Nike.com and SNKRS.",
-   "why_it_matters": "A drop running from 3 to 11 December across many retailers needs consistent on-figure footwear and apparel imagery fast, which is the kind of launch content On-Model produces.",
-   "influence_score": 6,
-   "engagement": {},
-   "entities": {
-    "brands": [
-     "Nike",
-     "Undercover",
-     "Gyakusou",
-     "Dover Street Market"
-    ],
-    "people": [
-     "Jun Takahashi"
-    ],
-    "companies": [
-     "Nike"
-    ],
-    "events": [
-     "Shanghai Marathon Expo"
-    ]
-   },
-   "source_urls": [
-    "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info",
-    "https://www.businessoffashion.com/news/sports/nike-gyakusou-jun-takahashi-undercover/"
-   ],
-   "image": {
-    "preview_path": "images/2026/11-29/nike-undercover-gyakusou-return.jpg",
-    "drive_url": "https://drive.google.com/file/d/1074CMsPGDmu-rZ5aBUluKXM743g_uvU1/view?usp=drivesdk",
-    "drive_file_id": "1074CMsPGDmu-rZ5aBUluKXM743g_uvU1",
-    "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fnike-undercover-gyakusou-collab-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-    "width": 1000,
-    "height": 500,
-    "bytes": 104000
-   },
-   "published_at": "2026-11-28",
-   "verified": true,
-   "is_update": false,
-   "note": "Image: Alphafly 4 SP close-up via Hypebeast (Nike/Undercover campaign image, no face shown); internal reference only."
-  },
-  {
-   "id": "2026-11-29-dxl-meta-muse-commercetools",
-   "rank": 6,
-   "category": "Fashion tech & AI",
-   "headline": "Big-and-tall retailer DXL plugs its catalogue into Meta's Muse agent via Commercetools",
-   "summary": "Sourcing Journal's GenAI column reports that Destination XL Group, the largest US big-and-tall menswear specialist (nearly 300 stores, $435M annual sales), is connecting its catalogue to Meta's Muse shopping agent through Commercetools. DXL's SVP of technology says customers are already asking AI where to find clothes that fit. The column also notes Muse launched in the UK with M&S, Debenhams, JD Sports and Asos after passing 10M US downloads in 40 days, while a Salesforce survey found half of UK shoppers don't want an agent buying for them.",
-   "why_it_matters": "Fit-driven categories such as big-and-tall are where shoppers lean on AI first; agents can only recommend what the catalogue data and images describe.",
-   "influence_score": 6,
-   "engagement": {},
-   "entities": {
-    "brands": [
-     "DXL",
-     "Marks & Spencer",
-     "Debenhams",
-     "JD Sports",
-     "Asos"
-    ],
-    "people": [
-     "Dave Potter",
-     "Shruti Dube"
-    ],
-    "companies": [
-     "Destination XL Group",
-     "Meta",
-     "Commercetools",
-     "Salesforce",
-     "Relex Solutions"
+     "LVMH",
+     "Apple",
+     "Molly Tea"
     ],
     "events": []
    },
    "source_urls": [
-    "https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-inmobi-genai-centric-dxl-1239463408/"
+    "https://ww.fashionnetwork.com/news/Louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge,1889129.html"
    ],
-   "image": null,
-   "published_at": "2026-11-27",
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://media.fashionnetwork.com/cdn-cgi/image/fit=contain,width=1000,height=1000,format=auto/m/f7a3/8419/0cba/79e8/24d2/db8f/c4c9/a9e1/4d5f/e9b7/e9b7.jpg",
+    "image_link": "https://media.fashionnetwork.com/cdn-cgi/image/fit=contain,width=1000,height=1000,format=auto/m/f7a3/8419/0cba/79e8/24d2/db8f/c4c9/a9e1/4d5f/e9b7/e9b7.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null
+   },
+   "published_at": "2026-11-30",
    "verified": true,
    "is_update": false,
-   "note": "Published 27 Nov 13:00 UTC, before this window, but not in earlier digests. Muse UK launch was mentioned in passing on 28 Nov; DXL is new. Image is a Getty photo; not checked, not stored."
+   "note": "Unconfirmed by LVMH (Bloomberg, anonymous sources). Image link: Louis Vuitton SS27 runway look (recognisable model), link only."
   },
   {
-   "id": "2026-11-29-germany-austria-tiktok-european-ownership",
-   "rank": 7,
-   "category": "Social trends (X/TikTok)",
-   "headline": "Germany and Austria call for TikTok's European business to be put under European ownership",
-   "summary": "Germany's culture and media minister Wolfram Weimer and Austria's digital state secretary Alexander Proell said in a joint statement on Thursday that TikTok's European operations, including its recommendation algorithms and data access, should come under European ownership and control. They plan to seek EU support at the 2 December telecoms council in Brussels. TikTok called the proposal unfounded, citing EU law, its €12B Project Clover data programme and its Irish and UK-registered European entities. The EU provisionally found TikTok in breach of the DSA on 6 November.",
-   "why_it_matters": "TikTok is a major discovery and shopping channel for fashion in Europe; any ownership fight adds uncertainty for brands planning TikTok Shop and creator budgets.",
+   "id": "2026-11-30-armani-stake-loreal-essilorluxottica-heirs",
+   "rank": 6,
+   "category": "Brands, launches & deals",
+   "headline": "Armani's first 15% stake sale takes shape: L'Oréal ~10%, EssilorLuxottica 2-3%, and heirs may take the rest (Reuters)",
+   "summary": "Reuters reports that heirs of Giorgio Armani (niece Silvana Armani, nephew Andrea Camerana and long-time partner Leo Dell'Orco) are considering buying 2-3% of the 15% stake the founder's will requires to be sold 12-18 months after his death. L'Oréal, which holds the Armani beauty licence to 2050, is in talks for about 10%, and EssilorLuxottica for 2-3%. LVMH is not currently in the process, and no agreement has been reached. Splitting the stake would keep the family's options open for a later listing.",
+   "why_it_matters": "",
    "influence_score": 6,
    "engagement": {},
    "entities": {
     "brands": [
-     "TikTok"
+     "Giorgio Armani"
     ],
     "people": [
-     "Wolfram Weimer",
-     "Alexander Proell"
+     "Silvana Armani",
+     "Andrea Camerana",
+     "Leo Dell'Orco"
     ],
     "companies": [
-     "TikTok",
-     "ByteDance"
+     "L'Oréal",
+     "EssilorLuxottica",
+     "LVMH"
     ],
-    "events": [
-     "EU Transport, Telecommunications and Energy Council, 2 Dec"
-    ]
+    "events": []
    },
    "source_urls": [
-    "https://ww.fashionnetwork.com/news/Austria-germany-demand-that-tiktok-s-european-business-be-placed-in-european-hands,1888912.html"
+    "https://ww.fashionnetwork.com/news/Armani-heirs-consider-buying-small-slice-of-fashion-house-in-stake-sale-report,1888985.html"
    ],
-   "image": null,
-   "published_at": "2026-11-27",
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://media.fashionnetwork.com/cdn-cgi/image/fit=contain,width=1000,height=1000,format=auto/m/540f/807f/7c89/21b0/453c/014b/c1c8/a329/57b9/ff84/ff84.jpg",
+    "image_link": "https://media.fashionnetwork.com/cdn-cgi/image/fit=contain,width=1000,height=1000,format=auto/m/540f/807f/7c89/21b0/453c/014b/c1c8/a329/57b9/ff84/ff84.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null
+   },
+   "published_at": "2026-11-29",
    "verified": true,
    "is_update": false,
-   "note": "Published 27 Nov evening (AFP via FashionNetwork), not in earlier digests."
+   "note": "Negotiations ongoing (Reuters, anonymous sources). Image link: Giorgio Armani SS27 runway look (recognisable model), link only."
   },
   {
-   "id": "2026-11-29-amazon-preloved-birkin-black-friday",
-   "rank": 8,
-   "category": "E-commerce & retail business",
-   "headline": "Amazon is selling pre-owned Hermès Birkins and Kellys at 20% off for Black Friday, via Rebag",
-   "summary": "WWD's shopping desk highlights that Amazon's Luxury Stores section lists pre-loved Hermès Birkin and Kelly bags, authenticated by resale platform Rebag, with 20% off pre-loved designer bags over the Black Friday weekend and up to 25% off Hermès small leather goods. Anyone can buy in-stock bags directly, with no boutique purchase history needed; Prime members see the lowest prices. The article carries affiliate links.",
-   "why_it_matters": "Luxury resale on mass marketplaces depends on trustworthy, consistent photos of one-off items, a growing product-imagery use case.",
-   "influence_score": 5,
-   "engagement": {},
+   "id": "2026-11-30-gta6-vice-city-fashion-shopping-guide",
+   "rank": 7,
+   "category": "Social trends (X/TikTok)",
+   "headline": "GTA 6 players turn Vice City into a fashion shopping map, and recreate designer looks for Lucia",
+   "summary": "A post by @KeisukeIshikawa sharing a fan-made map of every clothing store and boutique in GTA 6's Vice City drew about 1.38M views and 16K likes in under a day. Fashion Times (29 Nov) reports players cataloguing outfits and the shops that sell each piece, with Lucia's Y2K wardrobe the main draw; The Tab lists in-game nods to the Dior by John Galliano newspaper dress and Roberto Cavalli ocelot boots. A fan post crediting Helmut Lang, Isabel Marant and Bottega Veneta lookalikes on Lucia passed 720K views via a quote-post.",
+   "why_it_matters": "Players are browsing, comparing and styling garments in a virtual store; a reminder that digital product presentation shapes taste well beyond the PDP.",
+   "influence_score": 6,
+   "engagement": {
+    "x KeisukeIshikawa views": 1382811,
+    "x KeisukeIshikawa likes": 16179,
+    "x KeisukeIshikawa reposts": 747,
+    "x KeisukeIshikawa bookmarks": 17185,
+    "x cornski quote (Lucia designer looks) views": 720452,
+    "x cornski quote likes": 15711
+   },
    "entities": {
     "brands": [
-     "Hermès",
-     "Birkin",
-     "Kelly",
-     "Chanel",
-     "Louis Vuitton",
-     "Saint Laurent",
-     "Van Cleef & Arpels"
+     "Dior",
+     "Roberto Cavalli",
+     "Helmut Lang",
+     "Isabel Marant",
+     "Bottega Veneta"
     ],
     "people": [],
     "companies": [
-     "Amazon",
-     "Rebag"
+     "Rockstar Games"
     ],
     "events": [
-     "Black Friday 2026"
+     "Grand Theft Auto VI launch"
     ]
    },
    "source_urls": [
-    "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145/"
+    "https://x.com/KeisukeIshikawa/status/2126909669306159415",
+    "https://x.com/cornski/status/2127125766248828933",
+    "https://www.fashiontimes.co.uk/gta-6-jason-lucia-virtual-fashion-outfits-1768723",
+    "https://thetab.com/2026/11/24/most-iconic-outfits-you-can-buy-for-lucia-in-gta-6-from-dior-newspaper-dress-to-cavalli-boots"
    ],
    "image": null,
-   "published_at": "2026-11-28",
+   "published_at": "2026-11-29",
    "verified": true,
    "is_update": false,
-   "note": "Lead image is a Getty street-style photo whose caption names the person carrying the bag; uploaded to Drive by mistake, then trashed, and not kept in the repo."
+   "note": "Designer references are fan identifications of in-game lookalikes, not licensed brand items. No image: game art of a character."
   },
   {
-   "id": "2026-11-29-meghan-markle-mackage-shearling",
-   "rank": 9,
+   "id": "2026-11-30-fashion-trust-arabia-awards-2026-doha",
+   "rank": 8,
    "category": "Celebrity & red carpet",
-   "headline": "Meghan Markle's chocolate shearling coat puts Mackage at the centre of winter's big outerwear trend",
-   "summary": "In a holiday video for her brand As Ever, the Duchess of Sussex wore Mackage's Ali coat in chocolate-brown shearling with a dramatic collar and a slim leather belt, over Reformation's ivory satin Lydia skirt and Neous's black square-toe Nervia boots. Vogue reads it as the season's shearling-coat fixation reaching her, after her move to England, with Nour Hammour, Arma and By Malene Birger named as other labels behind the trend.",
-   "why_it_matters": "Named, shoppable celebrity looks drive searches for the exact items; brands need on-model images of those pieces live quickly.",
+   "headline": "Fashion Trust Arabia Awards in Doha honour Dries Van Noten and Christian Louboutin",
+   "summary": "The eighth Fashion Trust Arabia Awards took place at Doha's Museum of Islamic Art, hosted by Venus Williams, with 21 MENA finalists judged by a jury including Pierpaolo Piccioli, Willy Chavarria, Maximilian Davis, Carine Roitfeld, Amina Muaddi and Zuhair Murad. Dries Van Noten received the Lifetime Achievement Award and Christian Louboutin the Icon Award. Vogue's red-carpet gallery features guests including Salma Hayek, Lily James, John Legend and Sabrina Elba.",
+   "why_it_matters": "",
    "influence_score": 5,
    "engagement": {},
    "entities": {
     "brands": [
-     "Mackage",
-     "Reformation",
-     "Neous",
-     "As Ever",
-     "Nour Hammour",
-     "Arma",
-     "By Malene Birger"
+     "Christian Louboutin",
+     "Dries Van Noten"
     ],
     "people": [
-     "Meghan Markle"
+     "Dries Van Noten",
+     "Christian Louboutin",
+     "Venus Williams",
+     "Salma Hayek",
+     "Lily James",
+     "John Legend",
+     "Pierpaolo Piccioli",
+     "Willy Chavarria",
+     "Maximilian Davis"
+    ],
+    "companies": [
+     "Fashion Trust Arabia"
+    ],
+    "events": [
+     "Fashion Trust Arabia Awards 2026"
+    ]
+   },
+   "source_urls": [
+    "https://www.vogue.com/slideshow/red-carpet-looks-2026-fashion-trust-arabia-awards-2026-11-29"
+   ],
+   "image": null,
+   "published_at": "2026-11-29",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-11-30-rihanna-custom-ferragamo-barbados",
+   "rank": 9,
+   "category": "Celebrity & red carpet",
+   "headline": "Rihanna wears custom ivory Ferragamo by Maximilian Davis for Barbados memorial opening",
+   "summary": "In Barbados on Saturday for the opening of the Ancestral Memorial to the Enslaved, alongside PM Mia Mottley and Ghana's President John Mahama, Rihanna wore a custom ivory Ferragamo look by Maximilian Davis: a suit jacket with angular, exaggerated shoulders and draped chest over a long, slim skirt, cinched with two stacked black leather belts. She finished it with strappy black Amina Muaddi sandals; styling by Jahleel Weaver (Vogue).",
+   "why_it_matters": "",
+   "influence_score": 5,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Ferragamo",
+     "Amina Muaddi"
+    ],
+    "people": [
+     "Rihanna",
+     "Maximilian Davis",
+     "Jahleel Weaver"
     ],
     "companies": [],
+    "events": [
+     "Ancestral Memorial to the Enslaved opening",
+     "Barbados 60th independence anniversary"
+    ]
+   },
+   "source_urls": [
+    "https://www.vogue.com/article/rihanna-barbados-power-dressing-outfit-2026-11-29"
+   ],
+   "image": null,
+   "published_at": "2026-11-29",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-11-30-china-budget-down-jackets-premium-resistance",
+   "rank": 10,
+   "category": "E-commerce & retail business",
+   "headline": "China's shoppers turn to sub-$70 down jackets, testing Bosideng's push upmarket (Reuters)",
+   "summary": "Reuters reports Chinese consumers are buying down jackets priced under 500 yuan (about $69) as winter arrives: a 399-yuan Peking University jacket and a 499.9-yuan Rokka&Rolla style at Sam's Club both sold out. A November survey found 401-600 yuan the most popular price band, while Bosideng's core products now average 1,500-2,500 yuan and some higher-priced pieces from its third Kim Jones collection sold slowly. Analysts link the shift to the property slump and job worries.",
+   "why_it_matters": "",
+   "influence_score": 5,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Bosideng",
+     "Rokka&Rolla",
+     "Sam's Club"
+    ],
+    "people": [
+     "Kim Jones"
+    ],
+    "companies": [
+     "Walmart",
+     "iiMedia",
+     "China Skinny"
+    ],
     "events": []
    },
    "source_urls": [
-    "https://www.vogue.com/article/even-meghan-markle-winters-hottest-coat-trend-2026-11-28"
+    "https://ww.fashionnetwork.com/news/China-s-premium-puffer-jacket-push-meets-consumer-resistance,1889020.html"
    ],
-   "image": null,
-   "published_at": "2026-11-28",
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://media.fashionnetwork.com/cdn-cgi/image/format=auto/m/cd06/48e2/788e/ccc8/db99/9ed3/3674/76a9/0dd6/b0dc/b0dc.jpg",
+    "image_link": "https://media.fashionnetwork.com/cdn-cgi/image/format=auto/m/cd06/48e2/788e/ccc8/db99/9ed3/3674/76a9/0dd6/b0dc/b0dc.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null
+   },
+   "published_at": "2026-11-29",
    "verified": true,
    "is_update": false,
-   "note": "Celebrity photo; described in words only, not stored."
+   "note": "Image link: Reuters photo of shoppers holding down jackets at a store entrance (recognisable people), link only."
   }
  ]
 }
