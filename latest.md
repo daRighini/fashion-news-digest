@@ -1,164 +1,126 @@
-# Fashion news digest – 30 November 2026
+# Fashion news digest – 1 December 2026
 
-_X and TikTok checked signed in; another quiet night on social, with GTA 6 fashion the only fashion story with big reach. TikTok Creator Search Insights not available on desktop (TikTok Studio Inspiration trends used instead). 10 items (no padding); no images stored tonight, 3 link-only images._
+_The browser's home proxy was offline, so X and TikTok (and Creator Search Insights) weren't checked tonight; web sources only. 7 items (no padding; only one fashion-tech item, and it is PiktID's own partner piece). No images stored or linked._
 
 ## Top of the night
 
-1. Adobe forecasts a record $15.1B online for Cyber Monday today, with AI-assistant traffic to retail sites expected up 88%.
-2. Salesforce: Black Friday shoppers using an AI agent spent 48% more per order; US apparel spending rose 4.4% (Mastercard).
-3. Fashion Awards tonight at the Royal Albert Hall; and Bloomberg says Louis Vuitton is replacing its China chief after a sales slump.
+1. Chanel's Matthieu Blazy is Designer of the Year at the Fashion Awards; Louise Trotter and Simone Rocha win the British prizes.
+2. LVMH replaces Louis Vuitton CEO Pietro Beccari with deputy Damien Bertrand from 1 January after two years of slowing sales.
+3. Cyber Monday heads for the first $15B+ online day in the US, with shoppers using AI to research deals.
 
 ## Fashion tech & AI
 
-### 1. Adobe expects a record $15.1B online on Cyber Monday, with traffic from AI assistants to retail sites forecast up 88%
+### 4. The Interline x PiktID: fashion's generative imaging is moving from one-off images to governed, repeatable workflows
 
-Adobe Analytics projects US shoppers will spend $15.1B online today (30 Nov), up 6.2% on last year's $14.25B, which would be the first single day above $15B in its data. WWD's Sunday weekend wrap confirms the forecast alongside Black Friday's final $13.1B. Adobe also expects traffic to retail sites from AI chat tools and AI browsers to rise 88% year on year, and buy-now-pay-later to cover about $1.09B of the day's spend. Across the five days from Thanksgiving to Cyber Monday it forecasts $47.5B, up 7.4%.
+A partner feature published by The Interline on 30 November, made with PiktID, argues that generative AI is already part of fashion's imaging pipelines (on-model shots, packshots, recolours, model swaps) and that the challenge now is quality, consistency and ethical use at scale. It cites Interline data that close to 80% of fashion professionals expect the AI share of shopper-facing visuals to grow in the next 12-24 months, and a Baymard figure that 60% of shoppers say knowing an image is AI-made would lower their purchase confidence. It recommends shooting real fit models and swapping only the model for premium garments, human review in the loop, and consented, paid likeness agreements with models.
 
-**Why it matters for On-Model/PiktID:** Cyber Monday is the peak day for AI-referred traffic landing directly on product pages; image quality there is what converts a pre-researched shopper.
+**Why it matters for On-Model/PiktID:** This is PiktID's own sponsored piece with On-Model customer examples; ready to share and to use in sales outreach.
 
-Sources: [wwd.com](https://wwd.com/business-news/retail/black-friday-weekend-transactions-traffic-holiday-1239468163/) · [thebostonreport.com](https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion)
+Sources: [theinterline.com](https://www.theinterline.com/2026/11/30/the-state-of-fashions-high-stakes-generative-image-workflows/)
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-11-29 · **Update**
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-30
 
-_Note: Follows the 28-29 Nov Adobe Black Friday items; new: the Cyber Monday forecast. The 88% AI-traffic and BNPL figures come from The Boston Report (an AI-written outlet citing Adobe); the $15.1B / +6.2% headline is confirmed by WWD._
-
-### 2. Salesforce: Black Friday shoppers who used an AI agent spent 48% more per order, as global online sales neared $83B
-
-CNN's Sunday Black Friday round-up cites Salesforce data putting global online spending on Black Friday at nearly $83B. Shoppers who used an AI agent spent $209 per order on average, 48% more than those who didn't. The same piece notes Meta's Muse shopping agent passed 10 million US downloads in its first 40 days and that Amazon has rolled out Alexa for Shopping, as the big platforms compete for agent-led purchases.
-
-**Why it matters for On-Model/PiktID:** Agent-assisted baskets are bigger, and an agent can only recommend what it can read: complete, accurate product imagery and data become a sales input.
-
-Sources: [cnn.com](https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-11-29
+_Note: Sponsored partner content (byline 'The Interline X PiktID'); ranked on relevance, not as independent news._
 
 ## E-commerce & retail business
 
-### 3. Black Friday weekend: US apparel spending up 4.4% and promotional chains won, even as store traffic slipped
+### 3. Cyber Monday heads for the first $15B+ online day in the US, with shoppers using AI to research deals
 
-Mastercard SpendingPulse put total US retail spending on Black Friday up nearly 6% (not inflation-adjusted), with apparel up 4.4%, jewellery up 4.6% and in-store spending up 3.8%, its best since 2022 (CNN). WWD's weekend wrap reports RetailNext store traffic down 2.9% on Black Friday but up 1.6% on Saturday; mall operators CBL and Tanger said promotional apparel (Old Navy, Victoria's Secret, American Eagle/Aerie, Macy's) led, and Westfield Garden State Plaza saw Gen Z shoppers drive brands like Edikted and Aritzia. Executives said shoppers arrived well researched, often using AI to find the best deals, and that the NRF's 4.2% holiday growth forecast looks achievable.
+Adobe Analytics expected US online spending on Cyber Monday (30 November) of $15.2B to $15.7B, up 7% to 10% on last year, which would make it the first single day above $15B; Reuters' 1 December headline says sales reached up to $15.6B. Adobe ranks apparel as the second-biggest online holiday category after electronics. AP reports that Sensormatic Solutions sees this as the first US holiday season in which consumers used AI specifically to research products and hunt for deals, with fewer but more purposeful store trips.
 
-**Why it matters for On-Model/PiktID:** Shoppers arriving pre-researched by AI and buying on promotion put more weight on accurate product imagery and less on in-store discovery.
+**Why it matters for On-Model/PiktID:** AI-led research sends shoppers straight to the product page, so the product image carries more of the sale.
 
-Sources: [wwd.com](https://wwd.com/business-news/retail/black-friday-weekend-transactions-traffic-holiday-1239468163/) · [cnn.com](https://www.cnn.com/2026/11/29/business/black-friday-shopping-increase)
+Sources: [koreatimes.co.kr](https://www.koreatimes.co.kr/world/20261201/cyber-monday-could-set-online-spending-record-as-shoppers-seek-deals) · [thedailyguardian.com](https://thedailyguardian.com/entertainment-news/cyber-monday-sales-to-top-15-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets-6-779583/) · [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets,1889526.html)
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-11-29 · **Update**
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-01 · **Update**
 
-_Note: Update to 28-29 Nov Black Friday coverage: first category-level (apparel) spending figures and the weekend traffic picture. WWD's lead gallery shows shoppers; not linked._
+_Note: Follows yesterday's Adobe forecast ($15.1B). The $15.2-15.7B range and +7-10% are from AP/Reuters citing Adobe; 'up to $15.6B' is only the Reuters headline (the article body couldn't be opened). Adobe's final figure was not yet published at writing time._
 
-### 10. China's shoppers turn to sub-$70 down jackets, testing Bosideng's push upmarket (Reuters)
+### 6. Florence court rules a Richemont unit was the real employer of six workers at a Montblanc bag subcontractor
 
-Reuters reports Chinese consumers are buying down jackets priced under 500 yuan (about $69) as winter arrives: a 399-yuan Peking University jacket and a 499.9-yuan Rokka&Rolla style at Sam's Club both sold out. A November survey found 401-600 yuan the most popular price band, while Bosideng's core products now average 1,500-2,500 yuan and some higher-priced pieces from its third Kim Jones collection sold slowly. Analysts link the shift to the property slump and job worries.
+In a first-instance ruling dated 26 November and reported on 30 November, Florence's labour court found that Pelletteria Richemont Firenze, Richemont's Italian leather-goods unit, was in effect the employer of six people who made Montblanc bags at subcontractor Z Production and were dismissed in October 2024. The court said a Richemont production specialist organised and directed work at the factory day to day, beyond quality control, and ordered reinstatement with back pay and contributions. Richemont said it disagrees and plans to appeal.
 
-Image (link only, recognisable person): [view image](https://media.fashionnetwork.com/cdn-cgi/image/format=auto/m/cd06/48e2/788e/ccc8/db99/9ed3/3674/76a9/0dd6/b0dc/b0dc.jpg)
+Sources: [theindustry.fashion](https://www.theindustry.fashion/landmark-italian-ruling-finds-richemont-unit-employed-six-montblanc-supplier-workers/)
 
-Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/China-s-premium-puffer-jacket-push-meets-consumer-resistance,1889020.html)
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-30
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-29
+### 7. UK Black Friday store traffic fell almost 10% on last year, but Sensormatic says shoppers came with intent
 
-_Note: Image link: Reuters photo of shoppers holding down jackets at a store entrance (recognisable people), link only._
+Sensormatic's ShopperTrak data shows UK in-store traffic down 9.9% year on year on Black Friday (27 November) and down 9.6% over the following weekend. Week on week, weekend footfall rose 10.5%, led by shopping centres (+16.9%). Sensormatic describes this year's theme as intentional buying and expects cautious spending through December, with Boxing Day and 19 December among the busiest store days still to come.
+
+**Why it matters for On-Model/PiktID:** Fewer store visits push more of the decision onto the online listing.
+
+Sources: [theindustry.fashion](https://www.theindustry.fashion/black-friday-footfall-down-on-2025-but-shoppers-show-clear-purchasing-intent/)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-30
 
 ## Brands, launches & deals
 
-### 5. Louis Vuitton prepares to replace its China chief after a steep sales slide (Bloomberg)
+### 1. Fashion Awards 2026: Chanel's Matthieu Blazy named Designer of the Year; Louise Trotter and Simone Rocha take the British prizes
 
-Bloomberg reports Louis Vuitton is set to part ways with Daniel DiCicco, its president and CEO for mainland China, less than two years after he joined from Apple, where he led global retail. People familiar cited LVMH's dissatisfaction with the brand's performance and DiCicco's personal preferences; LVMH may find him a role in Japan. LV's Q3 saw Asia-Pacific excluding Japan fall 5%, worsened by a nationalist backlash after it won a trademark case against tea chain Molly Tea. LVMH declined to comment.
+At the British Fashion Council's Fashion Awards at London's Royal Albert Hall on 30 November, hosted by Ncuti Gatwa, Matthieu Blazy won Designer of the Year for his first full year at Chanel, ahead of The Row, Saint Laurent, Tom Ford, Celine and Givenchy. Bottega Veneta's Louise Trotter won British Womenswear Designer and Simone Rocha won British Menswear Designer. Conner Ives took the Vanguard Award, Awar Odhiang was Model of the Year, Yohji Yamamoto received Outstanding Achievement (accepted by his son Yuji), and there were Special Recognition awards for Sandra Choi of Jimmy Choo and, posthumously, George Michael. Gabriel Moses won the Trailblazer Award, stylist Joe McKenna the Isabella Blow Award, and Ellen Mirojnick Costume Designer of the Year for 'The Odyssey'. No technology or innovation prize was among the reported winners.
 
-Image (link only, recognisable person): [view image](https://media.fashionnetwork.com/cdn-cgi/image/fit=contain,width=1000,height=1000,format=auto/m/f7a3/8419/0cba/79e8/24d2/db8f/c4c9/a9e1/4d5f/e9b7/e9b7.jpg)
+**Why it matters for On-Model/PiktID:** Blazy's Chanel and Trotter's Bottega set the visual references that brand e-commerce teams will brief against next season.
 
-Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge,1889129.html)
+Sources: [uk.style.yahoo.com](https://uk.style.yahoo.com/winners-2026-fashion-awards-including-210900119.html) · [theimpression.com](https://theimpression.com/fashion-awards-2026-winners/) · [dazeddigital.com](https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed)
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-11-30
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-11-30 · **Update**
 
-_Note: Unconfirmed by LVMH (Bloomberg, anonymous sources). Image link: Louis Vuitton SS27 runway look (recognisable model), link only._
+_Note: Follows yesterday's 'awards take place tonight' item; new: the winners. Model of the Year was announced in advance (FashionUnited, 5 Nov). theimpression also reports a posthumous award for Browns co-founder Joan Burstein (not in Elle UK's list)._
 
-### 6. Armani's first 15% stake sale takes shape: L'Oréal ~10%, EssilorLuxottica 2-3%, and heirs may take the rest (Reuters)
+### 2. LVMH replaces Louis Vuitton CEO Pietro Beccari with his deputy Damien Bertrand from 1 January
 
-Reuters reports that heirs of Giorgio Armani (niece Silvana Armani, nephew Andrea Camerana and long-time partner Leo Dell'Orco) are considering buying 2-3% of the 15% stake the founder's will requires to be sold 12-18 months after his death. L'Oréal, which holds the Armani beauty licence to 2050, is in talks for about 10%, and EssilorLuxottica for 2-3%. LVMH is not currently in the process, and no agreement has been reached. Splitting the stake would keep the family's options open for a later listing.
+LVMH said on 30 November that Pietro Beccari will step down as chief executive of Louis Vuitton at the end of the year after nearly four years, handing over to deputy CEO Damien Bertrand on 1 January. Beccari stays on as Louis Vuitton chairman and keeps running LVMH's smaller fashion houses division (Celine, Loewe, Givenchy). The change follows more than two years of slowing sales at the world's biggest luxury brand: analysts polled by Visible Alpha estimate its sales fell about 4% in the third quarter, and Reuters notes LVMH shares are down about 40% this year.
 
-Image (link only, recognisable person): [view image](https://media.fashionnetwork.com/cdn-cgi/image/fit=contain,width=1000,height=1000,format=auto/m/540f/807f/7c89/21b0/453c/014b/c1c8/a329/57b9/ff84/ff84.jpg)
+**Why it matters for On-Model/PiktID:** A new CEO at the category leader often means a review of content and digital spend; worth watching for changes in how LV produces product imagery.
 
-Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Armani-heirs-consider-buying-small-slice-of-fashion-house-in-stake-sale-report,1888985.html)
+Sources: [businessday.co.za](https://www.businessday.co.za/world/international-companies/2026-11-30-lvmh-names-new-ceo-at-louis-vuitton-amid-sliding-global-sales/) · [english.aawsat.com](https://english.aawsat.com/fashion/5347438-louis-vuitton-ceo-pietro-beccari-step-down-says-lvmh) · [bloomberg.com](https://bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo)
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-29
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-11-30 · **Update**
 
-_Note: Negotiations ongoing (Reuters, anonymous sources). Image link: Giorgio Armani SS27 runway look (recognisable model), link only._
+_Note: Follows the 30 Nov item on Bloomberg's report that LV was replacing its China chief; new: the top job changes hands. Sources disagree on LV's annual sales (Asharq Al-Awsat: about €20B; Reuters via BusinessDay frames it differently), so no sales total is given._
 
 ## Celebrity & red carpet
 
-### 4. The Fashion Awards 2026 take place tonight at the Royal Albert Hall, hosted by Ncuti Gatwa
+### 5. Fashion Awards red carpet: Chanel for Tilda Swinton and Michaela Coel, Westwood for Pamela Anderson, a Mulberry parka worn as a dress
 
-The British Fashion Council's Fashion Awards are on Monday 30 November at London's Royal Albert Hall, with actor Ncuti Gatwa as host. Designer of the Year nominees are Anthony Vaccarello (Saint Laurent), Ashley and Mary-Kate Olsen (The Row), Haider Ackermann (Tom Ford), Matthieu Blazy (Chanel), Michael Rider (Celine) and Sarah Burton (Givenchy). Sarah Burton and Simone Rocha both hold double nominations; the Vanguard shortlist is Conner Ives, Ellie Misner, Steve O Smith and Tolu Coker. Expect red-carpet coverage to dominate fashion feeds on Tuesday.
+On a rainy night at the Royal Albert Hall, Tilda Swinton and Michaela Coel wore Matthieu Blazy's Chanel, and Pamela Anderson arrived with Andreas Kronthaler in Vivienne Westwood. Elizabeth Debicki walked with Conner Ives in a bespoke look from his label, and Alexa Chung wore a fur-lined Mulberry parka as a dress, hands in pockets. Host Ncuti Gatwa and Dina Asher-Smith wore Francesca Lake; other London labels included Simone Rocha (Kelsey Lu), Aaron Esh (Maisie Williams), 16Arlington (Paloma Elsesser) and Torishéju (Alva Claire), alongside Miu Miu (Myha'la) and Prada (Naomi Ackie).
 
-Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Ncuti-gatwa-to-host-bfc-s-fashion-awards-next-week,1888899.html) · [fashionunited.uk](https://fashionunited.uk/news/fashion/bfc-announces-fashion-awards-2026-nominees/2026091690370) · [ents24.com](https://www.ents24.com/london-events/royal-albert-hall/the-fashion-awards-2026/7468872) · [tiktok.com](https://www.tiktok.com/@thefashionawards/video/7712418584030350614)
+_No image: public figures; outfits described in words._
 
-Influence score: 7/10 · Engagement seen: tiktok @thefashionawards (Gatwa host announcement): posted 3 days ago; views not captured · Published: 2026-11-27
+Sources: [dazeddigital.com](https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed) · [theimpression.com](https://theimpression.com/fashion-awards-2026-winners/) · [wwd.com](https://wwd.com/fashion-news/designer-luxury/gallery/fashion-awards-2026-red-carpet-arrivals-photos-live-updates-1239470666/)
 
-### 8. Fashion Trust Arabia Awards in Doha honour Dries Van Noten and Christian Louboutin
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-11-30
 
-The eighth Fashion Trust Arabia Awards took place at Doha's Museum of Islamic Art, hosted by Venus Williams, with 21 MENA finalists judged by a jury including Pierpaolo Piccioli, Willy Chavarria, Maximilian Davis, Carine Roitfeld, Amina Muaddi and Zuhair Murad. Dries Van Noten received the Lifetime Achievement Award and Christian Louboutin the Icon Award. Vogue's red-carpet gallery features guests including Salma Hayek, Lily James, John Legend and Sabrina Elba.
-
-Sources: [vogue.com](https://www.vogue.com/slideshow/red-carpet-looks-2026-fashion-trust-arabia-awards-2026-11-29)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-29
-
-### 9. Rihanna wears custom ivory Ferragamo by Maximilian Davis for Barbados memorial opening
-
-In Barbados on Saturday for the opening of the Ancestral Memorial to the Enslaved, alongside PM Mia Mottley and Ghana's President John Mahama, Rihanna wore a custom ivory Ferragamo look by Maximilian Davis: a suit jacket with angular, exaggerated shoulders and draped chest over a long, slim skirt, cinched with two stacked black leather belts. She finished it with strappy black Amina Muaddi sandals; styling by Jahleel Weaver (Vogue).
-
-Sources: [vogue.com](https://www.vogue.com/article/rihanna-barbados-power-dressing-outfit-2026-11-29)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-11-29
-
-## Social trends (X/TikTok)
-
-### 7. GTA 6 players turn Vice City into a fashion shopping map, and recreate designer looks for Lucia
-
-A post by @KeisukeIshikawa sharing a fan-made map of every clothing store and boutique in GTA 6's Vice City drew about 1.38M views and 16K likes in under a day. Fashion Times (29 Nov) reports players cataloguing outfits and the shops that sell each piece, with Lucia's Y2K wardrobe the main draw; The Tab lists in-game nods to the Dior by John Galliano newspaper dress and Roberto Cavalli ocelot boots. A fan post crediting Helmut Lang, Isabel Marant and Bottega Veneta lookalikes on Lucia passed 720K views via a quote-post.
-
-**Why it matters for On-Model/PiktID:** Players are browsing, comparing and styling garments in a virtual store; a reminder that digital product presentation shapes taste well beyond the PDP.
-
-Sources: [x.com](https://x.com/KeisukeIshikawa/status/2126909669306159415) · [x.com](https://x.com/cornski/status/2127125766248828933) · [fashiontimes.co.uk](https://www.fashiontimes.co.uk/gta-6-jason-lucia-virtual-fashion-outfits-1768723) · [thetab.com](https://thetab.com/2026/11/24/most-iconic-outfits-you-can-buy-for-lucia-in-gta-6-from-dior-newspaper-dress-to-cavalli-boots)
-
-Influence score: 6/10 · Engagement seen: x KeisukeIshikawa views: 1,382,811; x KeisukeIshikawa likes: 16,179; x KeisukeIshikawa reposts: 747; x KeisukeIshikawa bookmarks: 17,185; x cornski quote (Lucia designer looks) views: 720,452; x cornski quote likes: 15,711 · Published: 2026-11-29
-
-_Note: Designer references are fan identifications of in-game lookalikes, not licensed brand items. No image: game art of a character._
+_Note: Public figures only, so no images or image links. Sources named designers but not colours or full garment details._
 
 ## TikTok search insights
 
-Creator Search Insights was not available on desktop for the browser account (searching it shows only TikTok's AI summary, no official 'View' banner; nothing in the sidebar, More menu or TikTok Studio). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**.
+Not available tonight: the browser MCP couldn't connect (home proxy offline), so neither Creator Search Insights nor the TikTok Studio Inspiration stand-in could be checked.
 
-- Victorian fashion history: split drawers (Q&A reply) — 2.7M views / 189K likes (rank 1)
-- Textile recycling: old clothes to new products (factory process) — 1.9M views / 60K likes (rank 5)
-- Victorian fashion history: hand-sewn historical costume — 1.2M views / 165K likes (rank 6)
-- Concept luxury watch ('miscut dial') — 1.5M views / 181K likes (rank 7)
-- Wearable art: sequin stag-beetle skirt (embroidery) — 642K views / 86K likes
-- Crochet bag from leftover yarn — 471K views / 30K likes
-
-Content gaps: none available without CSI.
-
-**Gap On-Model content could fill:** fashion-history and 'how it's made' explainers are pulling millions of views; a 'from flat-lay to on-model' process video in the same explainer format would ride that appetite.
+**Gap On-Model content could fill:** none assessed tonight without TikTok data.
 
 ## Sources checked
 
-- x.com (signed in: searches 'fashion since:2026-11-29 min_faves:2000', AI fashion / virtual try-on / AI model, Cyber Monday fashion, red carpet outfit, Chanel/Dior/Gucci/LV/Prada, Shein/Zara/H&M/Nike/Adidas, GTA 6 Lucia outfits; little fresh fashion news with reach beyond GTA 6)
-- tiktok.com (signed in: searches fashion news, fashion awards 2026, red carpet outfit, AI fashion; For You feed)
-- TikTok Creator Search Insights: not available on desktop for the browser account (search shows only TikTok's AI summary, no 'View' banner; not in sidebar/More; TikTok Studio Inspiration has only Trending / Recommended / My inspiration). Stand-in used: TikTok Studio > Inspiration > Trending > Beauty & Style (all regions)
-- theinterline.com (no new post since 27 Nov)
-- businessoffashion.com (headlines; paywalled; Dutch Meta-glasses story link returned 404)
-- voguebusiness.com / vogue.com (celebrity style)
-- wwd.com (Black Friday weekend wrap) / Sourcing Journal
-- ww.fashionnetwork.com (Bloomberg and Reuters wires)
-- fashionunited (news listing rendered empty; nominees article read)
-- retaildive.com, modernretail.co, just-style.com, drapersonline.com (nothing new in window)
-- techcrunch.com commerce (nothing new in window), hypebeast.com (minor drops only)
-- cnn.com (Mastercard SpendingPulse, Salesforce), thebostonreport.com (Adobe Cyber Monday detail), fashiontimes.co.uk, thetab.com (GTA 6), ents24.com (Fashion Awards date)
-- Not reached: highsnobiety.com (homepage showed only an app banner), The Verge
-- Images: none stored tonight (no apparel-only images among the selected stories); 3 link-only runway/shopper images; Drive folder reachable, no upload needed
-- Left out: McQueen and Victoria Beckham Pre-Fall 2027 (27 Nov, before window), Gucci Cruise 2028 in Shanghai (announced 16 Nov), Ortega's Lisbon building (27 Nov), Mercy Eke flagship opening on X (485K views, local celebrity retail), Meta AI glasses Dutch court bid (date unclear).
+- x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED, retried 3 times)
+- tiktok.com: not checked (same proxy failure)
+- TikTok Creator Search Insights: not checked (browser offline); no TikTok Studio stand-in either
+- theinterline.com (homepage and 30 Nov PiktID partner feature)
+- businessoffashion.com (latest page refused automated fetch)
+- wwd.com (search listings only; article pages refused automated fetch)
+- fashionnetwork.com (Cyber Monday wire; pages refused automated fetch, headline only)
+- fashionunited.uk / fashionunited.com (homepage showed nothing newer than 28 Nov; Model of the Year article)
+- theindustry.fashion (homepage, Richemont ruling, Black Friday footfall, Armani stake)
+- drapersonline.com (blocked by robots.txt)
+- elle.com/uk via Yahoo, theimpression.com, dazeddigital.com (Fashion Awards)
+- AP via koreatimes.co.kr, Reuters via thedailyguardian.com (Cyber Monday)
+- Reuters via businessday.co.za, english.aawsat.com (Louis Vuitton)
+- Web searches: Vogue Business, Retail Dive, Modern Retail, TechCrunch, Hypebeast, Just Style, Sourcing Journal (nothing new in window found); The Verge and Highsnobiety not reached
+- Images: none stored or linked (browser needed to fetch images was offline; the selected stories show public figures or have no apparel images); Drive folder reachable, no upload needed
+- Left out: Armani 15% stake (no new facts since the 30 Nov item), Shein Q3 / H&M (25 Nov), Prada hand-drawn Christmas campaign (5 Nov), Puma Emerging Markets region (27 Nov), Salesforce Cyber Week $357B (forecast, date unclear)
 
 ## Possible LinkedIn angles
 
-- Cyber Monday's AI-referred shoppers land straight on the product page: if the image is wrong, there's no store visit to fix it.
-- AI-agent shoppers spent 48% more per order on Black Friday (Salesforce). Agents favour catalogues they can read: complete, consistent imagery.
-- GTA 6 players are window-shopping a virtual Vice City. Digital garment presentation now shapes taste far beyond e-commerce.
+- Our new piece with The Interline: generative imagery is past the 'can it' stage; the work now is consistent, reviewed, consented workflows.
+- Cyber Monday's AI-assisted shoppers do their research before they click. The product image has to close the sale on its own.
+- 60% of shoppers say knowing an image is AI-made lowers their confidence (Baymard): the answer is accurate garments and honest workflows, not hiding AI.

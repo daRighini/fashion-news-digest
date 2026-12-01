@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T04:20:00+01:00",
+  "drive_day_folder_url": null,
+  "sources_checked": [
+    "x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED, retried 3 times)",
+    "tiktok.com: not checked (same proxy failure)",
+    "TikTok Creator Search Insights: not checked (browser offline); no TikTok Studio stand-in either",
+    "theinterline.com (homepage and 30 Nov PiktID partner feature)",
+    "businessoffashion.com (latest page refused automated fetch)",
+    "wwd.com (search listings only; article pages refused automated fetch)",
+    "fashionnetwork.com (Cyber Monday wire; pages refused automated fetch, headline only)",
+    "fashionunited.uk / fashionunited.com (homepage showed nothing newer than 28 Nov; Model of the Year article)",
+    "theindustry.fashion (homepage, Richemont ruling, Black Friday footfall, Armani stake)",
+    "drapersonline.com (blocked by robots.txt)",
+    "elle.com/uk via Yahoo, theimpression.com, dazeddigital.com (Fashion Awards)",
+    "AP via koreatimes.co.kr, Reuters via thedailyguardian.com (Cyber Monday)",
+    "Reuters via businessday.co.za, english.aawsat.com (Louis Vuitton)",
+    "Web searches: Vogue Business, Retail Dive, Modern Retail, TechCrunch, Hypebeast, Just Style, Sourcing Journal (nothing new in window found); The Verge and Highsnobiety not reached",
+    "Images: none stored or linked (browser needed to fetch images was offline; the selected stories show public figures or have no apparel images); Drive folder reachable, no upload needed",
+    "Left out: Armani 15% stake (no new facts since the 30 Nov item), Shein Q3 / H&M (25 Nov), Prada hand-drawn Christmas campaign (5 Nov), Puma Emerging Markets region (27 Nov), Salesforce Cyber Week $357B (forecast, date unclear)"
+  ],
+  "tiktok_search_insights": null,
+  "items": [
+    {
+      "id": "2026-12-01-fashion-awards-blazy-designer-of-the-year",
+      "rank": 1,
+      "category": "Brands, launches & deals",
+      "headline": "Fashion Awards 2026: Chanel's Matthieu Blazy named Designer of the Year; Louise Trotter and Simone Rocha take the British prizes",
+      "summary": "At the British Fashion Council's Fashion Awards at London's Royal Albert Hall on 30 November, hosted by Ncuti Gatwa, Matthieu Blazy won Designer of the Year for his first full year at Chanel, ahead of The Row, Saint Laurent, Tom Ford, Celine and Givenchy. Bottega Veneta's Louise Trotter won British Womenswear Designer and Simone Rocha won British Menswear Designer. Conner Ives took the Vanguard Award, Awar Odhiang was Model of the Year, Yohji Yamamoto received Outstanding Achievement (accepted by his son Yuji), and there were Special Recognition awards for Sandra Choi of Jimmy Choo and, posthumously, George Michael. Gabriel Moses won the Trailblazer Award, stylist Joe McKenna the Isabella Blow Award, and Ellen Mirojnick Costume Designer of the Year for 'The Odyssey'. No technology or innovation prize was among the reported winners.",
+      "why_it_matters": "Blazy's Chanel and Trotter's Bottega set the visual references that brand e-commerce teams will brief against next season.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Chanel",
+          "Bottega Veneta",
+          "Simone Rocha",
+          "Conner Ives",
+          "Jimmy Choo",
+          "Yohji Yamamoto",
+          "The Row",
+          "Saint Laurent",
+          "Tom Ford",
+          "Celine",
+          "Givenchy"
+        ],
+        "people": [
+          "Matthieu Blazy",
+          "Louise Trotter",
+          "Simone Rocha",
+          "Conner Ives",
+          "Awar Odhiang",
+          "Yohji Yamamoto",
+          "Sandra Choi",
+          "George Michael",
+          "Gabriel Moses",
+          "Joe McKenna",
+          "Ellen Mirojnick",
+          "Ncuti Gatwa"
+        ],
+        "companies": [
+          "British Fashion Council",
+          "Pandora"
+        ],
+        "events": [
+          "The Fashion Awards 2026"
+        ]
+      },
+      "source_urls": [
+        "https://uk.style.yahoo.com/winners-2026-fashion-awards-including-210900119.html",
+        "https://theimpression.com/fashion-awards-2026-winners/",
+        "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed"
+      ],
+      "image": null,
+      "published_at": "2026-11-30",
+      "verified": true,
+      "is_update": true,
+      "note": "Follows yesterday's 'awards take place tonight' item; new: the winners. Model of the Year was announced in advance (FashionUnited, 5 Nov). theimpression also reports a posthumous award for Browns co-founder Joan Burstein (not in Elle UK's list)."
+    },
+    {
+      "id": "2026-12-01-louis-vuitton-ceo-beccari-bertrand",
+      "rank": 2,
+      "category": "Brands, launches & deals",
+      "headline": "LVMH replaces Louis Vuitton CEO Pietro Beccari with his deputy Damien Bertrand from 1 January",
+      "summary": "LVMH said on 30 November that Pietro Beccari will step down as chief executive of Louis Vuitton at the end of the year after nearly four years, handing over to deputy CEO Damien Bertrand on 1 January. Beccari stays on as Louis Vuitton chairman and keeps running LVMH's smaller fashion houses division (Celine, Loewe, Givenchy). The change follows more than two years of slowing sales at the world's biggest luxury brand: analysts polled by Visible Alpha estimate its sales fell about 4% in the third quarter, and Reuters notes LVMH shares are down about 40% this year.",
+      "why_it_matters": "A new CEO at the category leader often means a review of content and digital spend; worth watching for changes in how LV produces product imagery.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Louis Vuitton",
+          "Celine",
+          "Loewe",
+          "Givenchy"
+        ],
+        "people": [
+          "Pietro Beccari",
+          "Damien Bertrand"
+        ],
+        "companies": [
+          "LVMH"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.businessday.co.za/world/international-companies/2026-11-30-lvmh-names-new-ceo-at-louis-vuitton-amid-sliding-global-sales/",
+        "https://english.aawsat.com/fashion/5347438-louis-vuitton-ceo-pietro-beccari-step-down-says-lvmh",
+        "https://bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
+      ],
+      "image": null,
+      "published_at": "2026-11-30",
+      "verified": true,
+      "is_update": true,
+      "note": "Follows the 30 Nov item on Bloomberg's report that LV was replacing its China chief; new: the top job changes hands. Sources disagree on LV's annual sales (Asharq Al-Awsat: about €20B; Reuters via BusinessDay frames it differently), so no sales total is given."
+    },
+    {
+      "id": "2026-12-01-cyber-monday-record-15bn",
+      "rank": 3,
+      "category": "E-commerce & retail business",
+      "headline": "Cyber Monday heads for the first $15B+ online day in the US, with shoppers using AI to research deals",
+      "summary": "Adobe Analytics expected US online spending on Cyber Monday (30 November) of $15.2B to $15.7B, up 7% to 10% on last year, which would make it the first single day above $15B; Reuters' 1 December headline says sales reached up to $15.6B. Adobe ranks apparel as the second-biggest online holiday category after electronics. AP reports that Sensormatic Solutions sees this as the first US holiday season in which consumers used AI specifically to research products and hunt for deals, with fewer but more purposeful store trips.",
+      "why_it_matters": "AI-led research sends shoppers straight to the product page, so the product image carries more of the sale.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [
+          "Grant Gustafson"
+        ],
+        "companies": [
+          "Adobe",
+          "Sensormatic Solutions",
+          "Reuters",
+          "AP"
+        ],
+        "events": [
+          "Cyber Monday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.koreatimes.co.kr/world/20261201/cyber-monday-could-set-online-spending-record-as-shoppers-seek-deals",
+        "https://thedailyguardian.com/entertainment-news/cyber-monday-sales-to-top-15-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets-6-779583/",
+        "https://us.fashionnetwork.com/news/Cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets,1889526.html"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": true,
+      "note": "Follows yesterday's Adobe forecast ($15.1B). The $15.2-15.7B range and +7-10% are from AP/Reuters citing Adobe; 'up to $15.6B' is only the Reuters headline (the article body couldn't be opened). Adobe's final figure was not yet published at writing time."
+    },
+    {
+      "id": "2026-12-01-interline-piktid-generative-image-workflows",
+      "rank": 4,
+      "category": "Fashion tech & AI",
+      "headline": "The Interline x PiktID: fashion's generative imaging is moving from one-off images to governed, repeatable workflows",
+      "summary": "A partner feature published by The Interline on 30 November, made with PiktID, argues that generative AI is already part of fashion's imaging pipelines (on-model shots, packshots, recolours, model swaps) and that the challenge now is quality, consistency and ethical use at scale. It cites Interline data that close to 80% of fashion professionals expect the AI share of shopper-facing visuals to grow in the next 12-24 months, and a Baymard figure that 60% of shoppers say knowing an image is AI-made would lower their purchase confidence. It recommends shooting real fit models and swapping only the model for premium garments, human review in the loop, and consented, paid likeness agreements with models.",
+      "why_it_matters": "This is PiktID's own sponsored piece with On-Model customer examples; ready to share and to use in sales outreach.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "On-Model",
+          "ATO Berlin",
+          "Milestone",
+          "Sunsets",
+          "Leone Paris",
+          "Playshoes",
+          "TreeShirtz",
+          "Zalando"
+        ],
+        "people": [],
+        "companies": [
+          "The Interline",
+          "PiktID",
+          "Baymard Institute"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.theinterline.com/2026/11/30/the-state-of-fashions-high-stakes-generative-image-workflows/"
+      ],
+      "image": null,
+      "published_at": "2026-11-30",
+      "verified": true,
+      "is_update": false,
+      "note": "Sponsored partner content (byline 'The Interline X PiktID'); ranked on relevance, not as independent news."
+    },
+    {
+      "id": "2026-12-01-fashion-awards-red-carpet",
+      "rank": 5,
+      "category": "Celebrity & red carpet",
+      "headline": "Fashion Awards red carpet: Chanel for Tilda Swinton and Michaela Coel, Westwood for Pamela Anderson, a Mulberry parka worn as a dress",
+      "summary": "On a rainy night at the Royal Albert Hall, Tilda Swinton and Michaela Coel wore Matthieu Blazy's Chanel, and Pamela Anderson arrived with Andreas Kronthaler in Vivienne Westwood. Elizabeth Debicki walked with Conner Ives in a bespoke look from his label, and Alexa Chung wore a fur-lined Mulberry parka as a dress, hands in pockets. Host Ncuti Gatwa and Dina Asher-Smith wore Francesca Lake; other London labels included Simone Rocha (Kelsey Lu), Aaron Esh (Maisie Williams), 16Arlington (Paloma Elsesser) and Torishéju (Alva Claire), alongside Miu Miu (Myha'la) and Prada (Naomi Ackie).",
+      "why_it_matters": "",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Chanel",
+          "Vivienne Westwood",
+          "Conner Ives",
+          "Mulberry",
+          "Francesca Lake",
+          "Simone Rocha",
+          "Aaron Esh",
+          "16Arlington",
+          "Torishéju",
+          "Miu Miu",
+          "Prada"
+        ],
+        "people": [
+          "Tilda Swinton",
+          "Michaela Coel",
+          "Pamela Anderson",
+          "Andreas Kronthaler",
+          "Elizabeth Debicki",
+          "Alexa Chung",
+          "Ncuti Gatwa",
+          "Dina Asher-Smith",
+          "Kelsey Lu",
+          "Maisie Williams",
+          "Paloma Elsesser",
+          "Alva Claire",
+          "Myha'la",
+          "Naomi Ackie"
+        ],
+        "companies": [],
+        "events": [
+          "The Fashion Awards 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed",
+        "https://theimpression.com/fashion-awards-2026-winners/",
+        "https://wwd.com/fashion-news/designer-luxury/gallery/fashion-awards-2026-red-carpet-arrivals-photos-live-updates-1239470666/"
+      ],
+      "image": null,
+      "published_at": "2026-11-30",
+      "verified": true,
+      "is_update": false,
+      "note": "Public figures only, so no images or image links. Sources named designers but not colours or full garment details."
+    },
+    {
+      "id": "2026-12-01-richemont-montblanc-florence-ruling",
+      "rank": 6,
+      "category": "E-commerce & retail business",
+      "headline": "Florence court rules a Richemont unit was the real employer of six workers at a Montblanc bag subcontractor",
+      "summary": "In a first-instance ruling dated 26 November and reported on 30 November, Florence's labour court found that Pelletteria Richemont Firenze, Richemont's Italian leather-goods unit, was in effect the employer of six people who made Montblanc bags at subcontractor Z Production and were dismissed in October 2024. The court said a Richemont production specialist organised and directed work at the factory day to day, beyond quality control, and ordered reinstatement with back pay and contributions. Richemont said it disagrees and plans to appeal.",
+      "why_it_matters": "",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Montblanc"
+        ],
+        "people": [
+          "Deborah Lucchetti"
+        ],
+        "companies": [
+          "Richemont",
+          "Pelletteria Richemont Firenze",
+          "Z Production",
+          "Clean Clothes Campaign"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.theindustry.fashion/landmark-italian-ruling-finds-richemont-unit-employed-six-montblanc-supplier-workers/"
+      ],
+      "image": null,
+      "published_at": "2026-11-30",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-01-uk-black-friday-footfall-down",
+      "rank": 7,
+      "category": "E-commerce & retail business",
+      "headline": "UK Black Friday store traffic fell almost 10% on last year, but Sensormatic says shoppers came with intent",
+      "summary": "Sensormatic's ShopperTrak data shows UK in-store traffic down 9.9% year on year on Black Friday (27 November) and down 9.6% over the following weekend. Week on week, weekend footfall rose 10.5%, led by shopping centres (+16.9%). Sensormatic describes this year's theme as intentional buying and expects cautious spending through December, with Boxing Day and 19 December among the busiest store days still to come.",
+      "why_it_matters": "Fewer store visits push more of the decision onto the online listing.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [
+          "Andy Sumpter"
+        ],
+        "companies": [
+          "Sensormatic Solutions"
+        ],
+        "events": [
+          "Black Friday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.theindustry.fashion/black-friday-footfall-down-on-2025-but-shoppers-show-clear-purchasing-intent/"
+      ],
+      "image": null,
+      "published_at": "2026-11-30",
+      "verified": true,
+      "is_update": false
+    }
+  ]
+}
