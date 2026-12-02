@@ -1,102 +1,333 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:20:00+01:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T03:52:51+01:00",
   "drive_day_folder_url": null,
   "sources_checked": [
-    "x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED, retried 3 times)",
-    "tiktok.com: not checked (same proxy failure)",
+    "x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED, retried twice)",
+    "tiktok.com: not checked (navigation timed out through the same proxy)",
     "TikTok Creator Search Insights: not checked (browser offline); no TikTok Studio stand-in either",
-    "theinterline.com (homepage and 30 Nov PiktID partner feature)",
-    "businessoffashion.com (latest page refused automated fetch)",
-    "wwd.com (search listings only; article pages refused automated fetch)",
-    "fashionnetwork.com (Cyber Monday wire; pages refused automated fetch, headline only)",
-    "fashionunited.uk / fashionunited.com (homepage showed nothing newer than 28 Nov; Model of the Year article)",
-    "theindustry.fashion (homepage, Richemont ruling, Black Friday footfall, Armani stake)",
-    "drapersonline.com (blocked by robots.txt)",
-    "elle.com/uk via Yahoo, theimpression.com, dazeddigital.com (Fashion Awards)",
-    "AP via koreatimes.co.kr, Reuters via thedailyguardian.com (Cyber Monday)",
-    "Reuters via businessday.co.za, english.aawsat.com (Louis Vuitton)",
-    "Web searches: Vogue Business, Retail Dive, Modern Retail, TechCrunch, Hypebeast, Just Style, Sourcing Journal (nothing new in window found); The Verge and Highsnobiety not reached",
-    "Images: none stored or linked (browser needed to fetch images was offline; the selected stories show public figures or have no apparel images); Drive folder reachable, no upload needed",
-    "Left out: Armani 15% stake (no new facts since the 30 Nov item), Shein Q3 / H&M (25 Nov), Prada hand-drawn Christmas campaign (5 Nov), Puma Emerging Markets region (27 Nov), Salesforce Cyber Week $357B (forecast, date unclear)"
+    "theinterline.com (homepage; 1 Dec 'The Edit' weekly roundup: SSENSE, Meta Muse UK, Callimacus - all already covered or older)",
+    "fashionunited.com / fashionunited.uk (RSS feeds and articles)",
+    "news.adobe.com, shopify.com/news (Cyber Monday / BFCM data)",
+    "hypebeast.com (feed and McQueen article), dazeddigital.com, theindustry.fashion",
+    "businessoffashion.com and wwd.com (search listings only; article pages refused automated fetch)",
+    "just-style.com (Shein online share piece: no figures in article, left out)",
+    "Retail Around The World newsletter (1 Dec) as a lead list",
+    "Web searches: Vogue Business, Retail Dive, Modern Retail, TechCrunch, The Verge, Sourcing Journal, Drapers (nothing new in window found); Highsnobiety not reached",
+    "Images: none stored or linked (browser needed to fetch images was offline and the workspace can't reach image hosts); Drive folder reachable, no upload needed",
+    "Left out: Gap x Cognition Devin (26 Nov, outside window), L.L.Bean leaving Japan, GOLF WANG Westfield store, Westfield Group rebrand (low relevance), Aurela Hoxha body-editing backlash (28 Nov, single aggregator source)"
   ],
   "tiktok_search_insights": null,
   "items": [
     {
-      "id": "2026-12-01-fashion-awards-blazy-designer-of-the-year",
+      "id": "2026-12-02-mcqueen-virginia-burlina",
       "rank": 1,
       "category": "Brands, launches & deals",
-      "headline": "Fashion Awards 2026: Chanel's Matthieu Blazy named Designer of the Year; Louise Trotter and Simone Rocha take the British prizes",
-      "summary": "At the British Fashion Council's Fashion Awards at London's Royal Albert Hall on 30 November, hosted by Ncuti Gatwa, Matthieu Blazy won Designer of the Year for his first full year at Chanel, ahead of The Row, Saint Laurent, Tom Ford, Celine and Givenchy. Bottega Veneta's Louise Trotter won British Womenswear Designer and Simone Rocha won British Menswear Designer. Conner Ives took the Vanguard Award, Awar Odhiang was Model of the Year, Yohji Yamamoto received Outstanding Achievement (accepted by his son Yuji), and there were Special Recognition awards for Sandra Choi of Jimmy Choo and, posthumously, George Michael. Gabriel Moses won the Trailblazer Award, stylist Joe McKenna the Isabella Blow Award, and Ellen Mirojnick Costume Designer of the Year for 'The Odyssey'. No technology or innovation prize was among the reported winners.",
-      "why_it_matters": "Blazy's Chanel and Trotter's Bottega set the visual references that brand e-commerce teams will brief against next season.",
-      "influence_score": 8,
+      "headline": "Kering names Margiela's Virginia Burlina creative director of Alexander McQueen",
+      "summary": "Kering announced on 1 December that Virginia Burlina, head of men's and women's design at Maison Margiela since October 2025, is McQueen's new creative director, starting 2 December. She replaces Seán McGirr, who left in October after three years and amid store and head-office cuts that followed a 2025 strategic review. The Antwerp-trained Italian designer previously worked at Dries Van Noten, Burberry, Acne Studios and Loewe; Kering says her debut will be at London Fashion Week, date not yet set. She works alongside CEO Gianfranco D'Attis, who joined from Prada in June.",
+      "why_it_matters": "A new creative direction at a Kering house usually brings a reset of campaign and e-commerce imagery; a sales opening once the first collection is set.",
+      "influence_score": 9,
       "engagement": {},
       "entities": {
         "brands": [
-          "Chanel",
-          "Bottega Veneta",
-          "Simone Rocha",
-          "Conner Ives",
-          "Jimmy Choo",
-          "Yohji Yamamoto",
-          "The Row",
-          "Saint Laurent",
-          "Tom Ford",
-          "Celine",
-          "Givenchy"
+          "Alexander McQueen",
+          "Maison Margiela",
+          "Kering"
         ],
         "people": [
-          "Matthieu Blazy",
-          "Louise Trotter",
-          "Simone Rocha",
-          "Conner Ives",
-          "Awar Odhiang",
-          "Yohji Yamamoto",
-          "Sandra Choi",
-          "George Michael",
-          "Gabriel Moses",
-          "Joe McKenna",
-          "Ellen Mirojnick",
-          "Ncuti Gatwa"
+          "Virginia Burlina",
+          "Seán McGirr",
+          "Luca de Meo",
+          "Gianfranco D'Attis"
         ],
         "companies": [
-          "British Fashion Council",
-          "Pandora"
+          "Kering"
         ],
         "events": [
-          "The Fashion Awards 2026"
+          "London Fashion Week"
         ]
       },
       "source_urls": [
-        "https://uk.style.yahoo.com/winners-2026-fashion-awards-including-210900119.html",
-        "https://theimpression.com/fashion-awards-2026-winners/",
-        "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed"
+        "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+        "https://www.dazeddigital.com/fashion/article/71449/1/who-is-virginia-burlina-new-alexander-mcqueen-creative-director-sean-mcgirr",
+        "https://www.theindustry.fashion/alexander-mcqueen-appoints-virginia-burlina-as-creative-director/"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": false,
+      "notes": "Not an image candidate tonight (browser offline); a portrait of the designer would be link-only under the image rules."
+    },
+    {
+      "id": "2026-12-02-adobe-cyber-monday-15-6b-ai-traffic",
+      "rank": 2,
+      "category": "Fashion tech & AI",
+      "headline": "Adobe's final count: Cyber Monday hit a record $15.6B online, and AI-referred shoppers converted 72% better",
+      "summary": "Adobe Analytics says US shoppers spent $15.6B online on Cyber Monday (30 November), up 9.5% and above its own $15.1B forecast, making it the biggest online shopping day on record; Cyber Week totalled $48.6B (+9.9%). Apparel took $2.9B (+8.3%). Visits to retail sites from AI sources rose 91% year on year, and that traffic converted 72% better than other traffic (17% a year ago) with 103% more revenue per visit. Mobile was 59% of sales.",
+      "why_it_matters": "Shoppers arriving from AI assistants buy more often, so the product page and its images do more of the selling; a strong stat for On-Model outreach.",
+      "influence_score": 9,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "Adobe"
+        ],
+        "events": [
+          "Cyber Monday 2026",
+          "Cyber Week 2026"
+        ]
+      },
+      "source_urls": [
+        "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+        "https://www.king5.com/article/news/nation-world/cyber-monday-record-spending-report-2026/507-0bf19553-3049-4ef0-b518-9a1a981f2a0a"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": true,
+      "notes": "Update to the 1 Dec item (forecast $15.2-15.7B); new: Adobe's final figures."
+    },
+    {
+      "id": "2026-12-02-shopify-bfcm-18-1b-ai-orders",
+      "rank": 3,
+      "category": "Fashion tech & AI",
+      "headline": "Shopify merchants sold a record $18.1B over Black Friday-Cyber Monday; apparel led and orders from AI channels rose 6.6x",
+      "summary": "Shopify said on 1 December that its merchants made $18.1B in sales over the Black Friday-Cyber Monday weekend, up 24% on 2025, from more than 94 million shoppers. Apparel was the top category (T-shirts and tanks, hoodies, coats and jackets, blouses). AI-driven traffic to merchant storefronts rose 5.8x and orders from AI channels 6.6x. Sales peaked at $6.8M a minute at 12:01pm EST on Black Friday; Shopify calls the figures approximate and unaudited.",
+      "why_it_matters": "Apparel tops the biggest DTC platform's weekend and AI channels are growing fastest; Shopify brands are On-Model's core market.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "Shopify"
+        ],
+        "events": [
+          "Black Friday 2026",
+          "Cyber Monday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.shopify.com/news/bfcm-data-2026",
+        "https://ppc.land/shopify-merchants-sell-18-1bn-over-black-friday-weekend-up-24/"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": true,
+      "notes": "Follows the 29 Nov item on Shopify's Black Friday ($7.6B); new: full-weekend totals."
+    },
+    {
+      "id": "2026-12-02-prada-group-renamed-1913-group",
+      "rank": 4,
+      "category": "Brands, launches & deals",
+      "headline": "Prada Group renames itself 1913 Group to fit a portfolio that now includes Versace",
+      "summary": "Prada Group said on 1 December it is now called 1913 Group, effective immediately, after the year Mario Prada opened the first store in Milan. The company says the new name reflects its wider portfolio since buying Versace: Prada, Miu Miu, Versace, Church's, Car Shoe, Marchesi 1824 and Luna Rossa. Shares keep trading in Hong Kong under the code 1913 HK.",
+      "why_it_matters": "A multi-brand group identity hints at more shared services across houses, including content production.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Prada",
+          "Miu Miu",
+          "Versace",
+          "Church's",
+          "Car Shoe",
+          "Marchesi 1824",
+          "Luna Rossa"
+        ],
+        "people": [],
+        "companies": [
+          "1913 Group",
+          "Prada Group"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/business/prada-group-changes-its-name-to-1913-group/2026120176034"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-02-state-of-fashion-2027-ai",
+      "rank": 5,
+      "category": "Fashion tech & AI",
+      "headline": "State of Fashion 2027: slow growth ahead, with AI cutting the cost of new brands and AI-referred shoppers converting 54% better",
+      "summary": "BoF and McKinsey's State of Fashion 2027, covered by FashionUnited on 30 November, expects low single-digit growth in the US, China and Europe, with US luxury strongest at 3-5%; 42% of executives expect conditions to worsen and 79% name geopolitics as the top risk. On AI, the report says AI-referred visits to the top 500 fashion sites rose ninefold in 2025 to 29 million, those shoppers converted 54% better in May 2026, AI-native startups run with about 25% fewer staff, and AI investment is among executives' top five ways to protect margins.",
+      "why_it_matters": "The industry's reference report puts AI among the main margin levers; useful framing for On-Model's cost-per-image pitch.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "The Business of Fashion",
+          "McKinsey & Company"
+        ],
+        "events": [
+          "State of Fashion 2027"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/business/state-of-fashion-2027-slow-growth-ai-driven-competition-and-a-lead-for-us-luxury/2026113076009"
       ],
       "image": null,
       "published_at": "2026-11-30",
       "verified": true,
-      "is_update": true,
-      "note": "Follows yesterday's 'awards take place tonight' item; new: the winners. Model of the Year was announced in advance (FashionUnited, 5 Nov). theimpression also reports a posthumous award for Browns co-founder Joan Burstein (not in Elle UK's list)."
+      "is_update": false,
+      "notes": "Published 30 Nov, just before tonight's window, and not in earlier digests."
     },
     {
-      "id": "2026-12-01-louis-vuitton-ceo-beccari-bertrand",
-      "rank": 2,
+      "id": "2026-12-02-pantone-2027-aqua-splash",
+      "rank": 6,
       "category": "Brands, launches & deals",
-      "headline": "LVMH replaces Louis Vuitton CEO Pietro Beccari with his deputy Damien Bertrand from 1 January",
-      "summary": "LVMH said on 30 November that Pietro Beccari will step down as chief executive of Louis Vuitton at the end of the year after nearly four years, handing over to deputy CEO Damien Bertrand on 1 January. Beccari stays on as Louis Vuitton chairman and keeps running LVMH's smaller fashion houses division (Celine, Loewe, Givenchy). The change follows more than two years of slowing sales at the world's biggest luxury brand: analysts polled by Visible Alpha estimate its sales fell about 4% in the third quarter, and Reuters notes LVMH shares are down about 40% this year.",
-      "why_it_matters": "A new CEO at the category leader often means a review of content and digital spend; worth watching for changes in how LV produces product imagery.",
-      "influence_score": 8,
+      "headline": "Pantone names Aqua Splash its Colour of the Year 2027",
+      "summary": "Pantone announced on 1 December that PANTONE 14-4812 Aqua Splash, a blue-green aqua, is its Colour of the Year 2027. Pantone presents it as a shade of fluidity and adaptability, mixing the calm of blue with the balance of green, and ties it to ocean protection. It follows 2026's white 'Cloud Dancer'.",
+      "why_it_matters": "Brands will rush aqua colourways for 2027; garment recolour is a quick way to show the shade across a catalogue.",
+      "influence_score": 7,
       "engagement": {},
       "entities": {
         "brands": [
-          "Louis Vuitton",
-          "Celine",
-          "Loewe",
-          "Givenchy"
+          "Pantone"
+        ],
+        "people": [],
+        "companies": [
+          "Pantone"
+        ],
+        "events": [
+          "Pantone Color of the Year 2027"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.uk/news/fashion/what-is-pantones-color-of-the-year-2027-meet-aqua-splash/2026120191654",
+        "https://www.pantone.com/na/en-us/color-of-the-year"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": false,
+      "notes": "The article image is a colour graphic (no apparel or people), so it is neither stored nor linked."
+    },
+    {
+      "id": "2026-12-02-relex-acquires-autone",
+      "rank": 7,
+      "category": "Fashion tech & AI",
+      "headline": "Relex buys London AI planning start-up Autone to launch a fashion and lifestyle unit",
+      "summary": "Retail planning software firm Relex Solutions has acquired Autone, a London company whose AI sets buy quantities for new collections and moves stock between stores in season, forecasting down to store, size and colour. Autone, whose customers include Roberto Cavalli, Cult Gaia, Vilebrequin, The Kooples and Sunspel, anchors a new Relex Lifestyle unit led by Alex Chataigner. It is Relex's seventh acquisition; the price was not disclosed. Chataigner says explainability is what makes planners trust the recommendations.",
+      "why_it_matters": "AI is consolidating fast in fashion's back office; Autone's mid-luxury customers are also On-Model prospects.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Roberto Cavalli",
+          "Cult Gaia",
+          "Vilebrequin",
+          "The Kooples",
+          "Sunspel"
         ],
         "people": [
-          "Pietro Beccari",
-          "Damien Bertrand"
+          "Alex Chataigner"
+        ],
+        "companies": [
+          "Relex Solutions",
+          "Autone"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://fashionunited.uk/news/business/relex-acquires-autone-how-it-plans-to-win-fashion-merchandisers-in-europe-and-north-america/2026120191649"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-02-nike-lululemon-shares-black-friday-traffic",
+      "rank": 8,
+      "category": "E-commerce & retail business",
+      "headline": "Nike and Lululemon shares fall after weak Black Friday store traffic, with footwear visits down 6.8%",
+      "summary": "Nike fell about 3% and Lululemon 4-5% on Monday 30 November, while Victoria's Secret rose about 10%, FashionUnited reports. A Bloomberg Intelligence note citing RetailNext data showed US footwear store visits down 6.8% on Black Friday, the steepest fall of any category, and apparel stores down 2.5%; Mastercard put overall US retail sales up 5.8%, driven by online. BoF reports Asian sportswear stocks also fell on the weak US read.",
+      "why_it_matters": "Footwear and apparel sales are moving online; the product page carries more of the conversion.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Nike",
+          "Lululemon",
+          "Victoria's Secret"
+        ],
+        "people": [],
+        "companies": [
+          "Nike",
+          "Lululemon",
+          "RetailNext",
+          "Bloomberg Intelligence",
+          "Mastercard"
+        ],
+        "events": [
+          "Black Friday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/retail/nike-and-lululemon-shares-fall-after-weak-black-friday-foot-traffic/2026120176027",
+        "https://www.businessoffashion.com/news/sports/asian-sportswear-stocks-fall-on-weak-black-friday-for-us-peers/"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": false,
+      "notes": "BoF link: headline seen in search only; the article page refused automated fetch."
+    },
+    {
+      "id": "2026-12-02-eu-espr-unsold-stock-disclosures",
+      "rank": 9,
+      "category": "E-commerce & retail business",
+      "headline": "First EU disclosures: 17 fashion companies discarded about 1,480 tonnes of unsold stock, most of it from one retailer",
+      "summary": "Under the EU's Ecodesign for Sustainable Products Regulation, large companies must now publish how much unsold product they discard; a ban on destroying unsold apparel and footwear took effect in July. Consultancy 2B Policy counted 30 disclosures by 23 November, with figures for 17 apparel and footwear firms: about 1,480 tonnes discarded, of which one retailer accounted for about 1,213. Damage and defects caused 52% of discards and surplus stock 26%; of 270 tonnes not sent for reuse, 65% was destroyed.",
+      "why_it_matters": "Producing less unsold sample stock (and fewer physical shoots) is part of the sustainability case for AI imagery.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "2B Policy"
+        ],
+        "events": [
+          "EU ESPR"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/business/fashion-brands-discarded-1-480-tonnes-of-unsold-stock-first-eu-disclosures-show/2026120176032"
+      ],
+      "image": null,
+      "published_at": "2026-12-01",
+      "verified": true,
+      "is_update": false,
+      "notes": "The article does not name the companies."
+    },
+    {
+      "id": "2026-12-02-sabrina-carpenter-dior-ambassador",
+      "rank": 10,
+      "category": "Celebrity & red carpet",
+      "headline": "Dior names Sabrina Carpenter a global ambassador for Jonathan Anderson's collections",
+      "summary": "Dior announced on 30 November that Sabrina Carpenter is a global ambassador for Jonathan Anderson's Dior, formalising a relationship that included custom Dior for her Coachella headline set in April and a grey skirt suit at Anderson's Dior menswear debut. She joins ambassadors including Mikey Madison, Greta Lee and Josh O'Connor.",
+      "why_it_matters": "",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Dior",
+          "JW Anderson"
+        ],
+        "people": [
+          "Sabrina Carpenter",
+          "Jonathan Anderson"
         ],
         "companies": [
           "LVMH"
@@ -104,203 +335,13 @@
         "events": []
       },
       "source_urls": [
-        "https://www.businessday.co.za/world/international-companies/2026-11-30-lvmh-names-new-ceo-at-louis-vuitton-amid-sliding-global-sales/",
-        "https://english.aawsat.com/fashion/5347438-louis-vuitton-ceo-pietro-beccari-step-down-says-lvmh",
-        "https://bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
-      ],
-      "image": null,
-      "published_at": "2026-11-30",
-      "verified": true,
-      "is_update": true,
-      "note": "Follows the 30 Nov item on Bloomberg's report that LV was replacing its China chief; new: the top job changes hands. Sources disagree on LV's annual sales (Asharq Al-Awsat: about €20B; Reuters via BusinessDay frames it differently), so no sales total is given."
-    },
-    {
-      "id": "2026-12-01-cyber-monday-record-15bn",
-      "rank": 3,
-      "category": "E-commerce & retail business",
-      "headline": "Cyber Monday heads for the first $15B+ online day in the US, with shoppers using AI to research deals",
-      "summary": "Adobe Analytics expected US online spending on Cyber Monday (30 November) of $15.2B to $15.7B, up 7% to 10% on last year, which would make it the first single day above $15B; Reuters' 1 December headline says sales reached up to $15.6B. Adobe ranks apparel as the second-biggest online holiday category after electronics. AP reports that Sensormatic Solutions sees this as the first US holiday season in which consumers used AI specifically to research products and hunt for deals, with fewer but more purposeful store trips.",
-      "why_it_matters": "AI-led research sends shoppers straight to the product page, so the product image carries more of the sale.",
-      "influence_score": 7,
-      "engagement": {},
-      "entities": {
-        "brands": [],
-        "people": [
-          "Grant Gustafson"
-        ],
-        "companies": [
-          "Adobe",
-          "Sensormatic Solutions",
-          "Reuters",
-          "AP"
-        ],
-        "events": [
-          "Cyber Monday 2026"
-        ]
-      },
-      "source_urls": [
-        "https://www.koreatimes.co.kr/world/20261201/cyber-monday-could-set-online-spending-record-as-shoppers-seek-deals",
-        "https://thedailyguardian.com/entertainment-news/cyber-monday-sales-to-top-15-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets-6-779583/",
-        "https://us.fashionnetwork.com/news/Cyber-monday-sales-reach-up-to-15-6-billion-in-us-despite-inflation-woes-buoyed-by-new-gadgets,1889526.html"
-      ],
-      "image": null,
-      "published_at": "2026-12-01",
-      "verified": true,
-      "is_update": true,
-      "note": "Follows yesterday's Adobe forecast ($15.1B). The $15.2-15.7B range and +7-10% are from AP/Reuters citing Adobe; 'up to $15.6B' is only the Reuters headline (the article body couldn't be opened). Adobe's final figure was not yet published at writing time."
-    },
-    {
-      "id": "2026-12-01-interline-piktid-generative-image-workflows",
-      "rank": 4,
-      "category": "Fashion tech & AI",
-      "headline": "The Interline x PiktID: fashion's generative imaging is moving from one-off images to governed, repeatable workflows",
-      "summary": "A partner feature published by The Interline on 30 November, made with PiktID, argues that generative AI is already part of fashion's imaging pipelines (on-model shots, packshots, recolours, model swaps) and that the challenge now is quality, consistency and ethical use at scale. It cites Interline data that close to 80% of fashion professionals expect the AI share of shopper-facing visuals to grow in the next 12-24 months, and a Baymard figure that 60% of shoppers say knowing an image is AI-made would lower their purchase confidence. It recommends shooting real fit models and swapping only the model for premium garments, human review in the loop, and consented, paid likeness agreements with models.",
-      "why_it_matters": "This is PiktID's own sponsored piece with On-Model customer examples; ready to share and to use in sales outreach.",
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "On-Model",
-          "ATO Berlin",
-          "Milestone",
-          "Sunsets",
-          "Leone Paris",
-          "Playshoes",
-          "TreeShirtz",
-          "Zalando"
-        ],
-        "people": [],
-        "companies": [
-          "The Interline",
-          "PiktID",
-          "Baymard Institute"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.theinterline.com/2026/11/30/the-state-of-fashions-high-stakes-generative-image-workflows/"
+        "https://fashionunited.com/news/people/sabrina-carpenter-joins-dior-as-jonathan-andersons-newest-ambassador/2026113076010"
       ],
       "image": null,
       "published_at": "2026-11-30",
       "verified": true,
       "is_update": false,
-      "note": "Sponsored partner content (byline 'The Interline X PiktID'); ranked on relevance, not as independent news."
-    },
-    {
-      "id": "2026-12-01-fashion-awards-red-carpet",
-      "rank": 5,
-      "category": "Celebrity & red carpet",
-      "headline": "Fashion Awards red carpet: Chanel for Tilda Swinton and Michaela Coel, Westwood for Pamela Anderson, a Mulberry parka worn as a dress",
-      "summary": "On a rainy night at the Royal Albert Hall, Tilda Swinton and Michaela Coel wore Matthieu Blazy's Chanel, and Pamela Anderson arrived with Andreas Kronthaler in Vivienne Westwood. Elizabeth Debicki walked with Conner Ives in a bespoke look from his label, and Alexa Chung wore a fur-lined Mulberry parka as a dress, hands in pockets. Host Ncuti Gatwa and Dina Asher-Smith wore Francesca Lake; other London labels included Simone Rocha (Kelsey Lu), Aaron Esh (Maisie Williams), 16Arlington (Paloma Elsesser) and Torishéju (Alva Claire), alongside Miu Miu (Myha'la) and Prada (Naomi Ackie).",
-      "why_it_matters": "",
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Chanel",
-          "Vivienne Westwood",
-          "Conner Ives",
-          "Mulberry",
-          "Francesca Lake",
-          "Simone Rocha",
-          "Aaron Esh",
-          "16Arlington",
-          "Torishéju",
-          "Miu Miu",
-          "Prada"
-        ],
-        "people": [
-          "Tilda Swinton",
-          "Michaela Coel",
-          "Pamela Anderson",
-          "Andreas Kronthaler",
-          "Elizabeth Debicki",
-          "Alexa Chung",
-          "Ncuti Gatwa",
-          "Dina Asher-Smith",
-          "Kelsey Lu",
-          "Maisie Williams",
-          "Paloma Elsesser",
-          "Alva Claire",
-          "Myha'la",
-          "Naomi Ackie"
-        ],
-        "companies": [],
-        "events": [
-          "The Fashion Awards 2026"
-        ]
-      },
-      "source_urls": [
-        "https://www.dazeddigital.com/fashion/article/71438/1/the-british-fashion-awards-2026-celeb-red-carpet-looks-best-dressed",
-        "https://theimpression.com/fashion-awards-2026-winners/",
-        "https://wwd.com/fashion-news/designer-luxury/gallery/fashion-awards-2026-red-carpet-arrivals-photos-live-updates-1239470666/"
-      ],
-      "image": null,
-      "published_at": "2026-11-30",
-      "verified": true,
-      "is_update": false,
-      "note": "Public figures only, so no images or image links. Sources named designers but not colours or full garment details."
-    },
-    {
-      "id": "2026-12-01-richemont-montblanc-florence-ruling",
-      "rank": 6,
-      "category": "E-commerce & retail business",
-      "headline": "Florence court rules a Richemont unit was the real employer of six workers at a Montblanc bag subcontractor",
-      "summary": "In a first-instance ruling dated 26 November and reported on 30 November, Florence's labour court found that Pelletteria Richemont Firenze, Richemont's Italian leather-goods unit, was in effect the employer of six people who made Montblanc bags at subcontractor Z Production and were dismissed in October 2024. The court said a Richemont production specialist organised and directed work at the factory day to day, beyond quality control, and ordered reinstatement with back pay and contributions. Richemont said it disagrees and plans to appeal.",
-      "why_it_matters": "",
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Montblanc"
-        ],
-        "people": [
-          "Deborah Lucchetti"
-        ],
-        "companies": [
-          "Richemont",
-          "Pelletteria Richemont Firenze",
-          "Z Production",
-          "Clean Clothes Campaign"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.theindustry.fashion/landmark-italian-ruling-finds-richemont-unit-employed-six-montblanc-supplier-workers/"
-      ],
-      "image": null,
-      "published_at": "2026-11-30",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-01-uk-black-friday-footfall-down",
-      "rank": 7,
-      "category": "E-commerce & retail business",
-      "headline": "UK Black Friday store traffic fell almost 10% on last year, but Sensormatic says shoppers came with intent",
-      "summary": "Sensormatic's ShopperTrak data shows UK in-store traffic down 9.9% year on year on Black Friday (27 November) and down 9.6% over the following weekend. Week on week, weekend footfall rose 10.5%, led by shopping centres (+16.9%). Sensormatic describes this year's theme as intentional buying and expects cautious spending through December, with Boxing Day and 19 December among the busiest store days still to come.",
-      "why_it_matters": "Fewer store visits push more of the decision onto the online listing.",
-      "influence_score": 5,
-      "engagement": {},
-      "entities": {
-        "brands": [],
-        "people": [
-          "Andy Sumpter"
-        ],
-        "companies": [
-          "Sensormatic Solutions"
-        ],
-        "events": [
-          "Black Friday 2026"
-        ]
-      },
-      "source_urls": [
-        "https://www.theindustry.fashion/black-friday-footfall-down-on-2025-but-shoppers-show-clear-purchasing-intent/"
-      ],
-      "image": null,
-      "published_at": "2026-11-30",
-      "verified": true,
-      "is_update": false
+      "notes": "Public figure: no image or image link."
     }
   ]
 }
