@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-03](digests/2026/2026-12-03.md) – Black Forest Labs and Graswald AI launch TEXTUR 1, an image model built for on-model fashion imagery (no Drive images this day)
 - [2026-12-02](digests/2026/2026-12-02.md) – Kering names Margiela's Virginia Burlina creative director of Alexander McQueen (no Drive images this day)
 - [2026-12-01](digests/2026/2026-12-01.md) – Fashion Awards 2026: Chanel's Matthieu Blazy named Designer of the Year; Louise Trotter and Simone Rocha take the British prizes (no Drive images this day)
 - [2026-11-30](digests/2026/2026-11-30.md) – Adobe expects a record $15.1B online on Cyber Monday, with traffic from AI assistants to retail sites forecast up 88% (no Drive images this day)
