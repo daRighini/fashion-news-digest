@@ -1,160 +1,153 @@
-# Fashion news digest – 3 December 2026
+# Fashion news digest – 4 December 2026
 
-_The browser's home proxy was offline again, so X and TikTok (and Creator Search Insights) weren't checked; web sources only. 10 items, 4 of them fashion tech and AI. No images stored or linked._
+_The browser's home proxy was offline again, so X and TikTok (and Creator Search Insights) weren't checked; web sources only. 11 items, 2 of them fashion tech and AI (plus Macy's agentic-commerce plans). No images stored or linked._
 
 ## Top of the night
 
-1. Black Forest Labs and Graswald AI launch TEXTUR 1, an on-model fashion image model already used by PUMA and G-STAR.
-2. Inditex tops €30bn in nine-month sales for the first time; November sales up 8%.
-3. Kering aims to double jewellery to €2bn+ by 2030, while warning luxury demand has softened again.
+1. Dune: Part Three premiere: Zendaya in two Duran Lantink for Jean Paul Gaultier looks, mirror-medallion robe then a printed stillsuit.
+2. Salesforce: AI drove about $77.5B, one in four online dollars, of global Cyber Week sales; brands with their own shopping agents grew 69% faster.
+3. Levi's CEO confirms the Saint Laurent 501 collab: three washes, 50 Saint Laurent stores, "soon".
 
 ## Fashion tech & AI
 
-### 1. Black Forest Labs and Graswald AI launch TEXTUR 1, an image model built for on-model fashion imagery
+### 2. Salesforce: AI drove about $77.5B of Cyber Week sales worldwide, roughly one in four online dollars
 
-Black Forest Labs (maker of FLUX) and Graswald AI announced TEXTUR 1 on 2 December, a FLUX 3-based model for generating on-model product images that keep the real garment's weave, logos, patterns and materials, output at 4K and hold the same AI avatar across a whole digital shoot. PUMA, G-STAR, Lyle & Scott and Schöffel are named as users; Graswald says it works with more than 100 enterprise fashion brands. In the companies' own blind test, TEXTUR 1 was preferred in 69% of comparisons against Nano Banana 2, Seedream 5.5, Muse Image and GPT Image (methodology not described). It is available now through Graswald's platform; pricing was not given.
+Salesforce's Cyber Week 2026 count (24-30 November, published 3 December) puts global online sales at $352.4B (+4.7%) and US online sales at $83.5B (+4.8%). It attributes about $77.5B globally to AI (its own AI and agent attribution), says one in five shoppers started in an AI tool and that AI-assisted shoppers spent 27% more at checkout. Brands with their own AI shopping agents grew sales 69% faster than those without, and shoppers who used a brand's agent spent 54% more. Average discounts reached 31% globally and 35% in the US.
 
-**Why it matters for On-Model/PiktID:** A frontier image lab now ships a model for exactly On-Model's job (flat garment to on-model shot, garment fidelity, consistent models), with big-brand logos; expect prospects to ask how On-Model compares.
+**Why it matters for On-Model/PiktID:** Agents and AI assistants now select products from catalogue data and images; complete, consistent on-model imagery is part of being picked.
 
-Sources: [globenewswire.com](https://www.globenewswire.com/news-release/2026/12/02/3413748/0/en/fashion-production-enters-its-next-generation-black-forest-labs-and-graswald-ai-announce-textur-1.html)
+Sources: [salesforce.com](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)
 
-Influence score: 9/10 · Engagement seen: none visible · Published: 2026-12-02
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-03
 
-_Note: Press release only (vendor claims, vendor-run evaluation); no independent coverage found yet. Not an image candidate tonight (browser offline, so no image could be viewed or fetched)._
+_Note: Vendor data (Salesforce Commerce Cloud panel); no apparel breakdown on the page. CNBC ran a counterpoint the same day (AI agent use up but Black Friday sales weak), seen as a headline only._
 
-### 4. Etsy sellers close shops before Christmas over AI terms, as Etsy also prepares to require an unaltered photo of every item
+### 9. Ulta Beauty launches a ChatGPT shopping experience and keeps building TikTok Shop, as e-commerce grows double digits
 
-Fortune reports that Etsy's October terms update, letting Etsy and partners use seller content to train AI tools, pushed some long-standing sellers to close shops weeks before the holidays, including one with 67,000 sales over 13 years. CEO Kruti Patel Goyal revised the terms on 23 November to rule out training models that replicate sellers' products, but the revised terms (effective 16 December) still grant broad, perpetual rights. Separately, Etsy now requires at least one unaltered photo of the actual item per listing and plans to enforce it proactively in early 2027; one seller blames AI-generated listing images for part of a roughly 30% sales drop.
+Reporting Q3 results on 3 December, Ulta Beauty said net sales rose 7.8% to $3.1B with comparable sales up 5.8% and e-commerce growing at a double-digit rate. It has launched a ChatGPT plug-in for personalised product discovery, runs its own Ulta AI assistant (launched in April, drawing on 46 million members' data) and is developing TikTok Shop as a discovery channel for new brands.
 
-**Why it matters for On-Model/PiktID:** Marketplaces are starting to set rules on AI product imagery (real-item photos, disclosure); On-Model's pitch should stress garment fidelity and keeping the original photo alongside AI shots.
+**Why it matters for On-Model/PiktID:** Beauty retail is ahead of fashion in selling through ChatGPT and TikTok Shop; apparel retailers will follow and need product visuals that work in those feeds.
 
-Sources: [fortune.com](https://fortune.com/2026/12/01/etsy-ai-terms-sellers-leaving-holiday-shopping/)
+Sources: [pymnts.com](https://pymnts.com/earnings/2026/ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth)
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-01
-
-_Note: Not an image candidate tonight (browser offline, so no image could be viewed or fetched)._
-
-### 5. EU AI Act transparency rules now reach fashion: realistic AI models and AI-made campaigns need visible or machine-readable labels
-
-WWD's Sourcing Journal ran a guide on 2 December to new AI labelling rules taking effect for fashion. A summary of that reporting says Article 50 of the EU AI Act requires AI-generated content such as virtual models, campaigns and product descriptions to be identifiable to consumers, with a disclosure next to a realistic AI model on a product page and a notice when shoppers chat with an AI assistant; machine-marking duties for existing generative AI providers applied from 1 December, after a grace period that ended on 2 December. Fines can reach €15M or 3% of global turnover. The exact dates for brands versus tool providers are not fully clear from the sources read.
-
-**Why it matters for On-Model/PiktID:** Directly affects On-Model customers selling in the EU: AI on-model images may need labels and watermarks, so built-in disclosure/C2PA-style marking becomes a selling point.
-
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/new-ai-labeling-rules-take-effect-fashion-retail-1239474214/) · [wisevoter.com](https://wisevoter.com/world/2026/12/02/eu-ai-act-transparency-rules-fashion-brands)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-02 · **Unverified details**
-
-_Note: WWD/Sourcing Journal article could not be opened (headline seen in search only); details come from Wisevoter's summary, which credits WWD and is internally inconsistent on dates. Check the regulation text before citing dates._
-
-### 8. Sri Lankan apparel maker MAS launches Twinery Ventures to fund materials, AI and supply-chain tech that is past the pilot stage
-
-MAS Holdings, one of the largest apparel manufacturers supplying global brands, has set up Twinery Ventures, a corporate venture arm announced on 1 December. It targets advanced materials, AI and digital supply chains, and manufacturing technology that has already been proven in pilots and needs to scale. Beyond money, startups get MAS's technical teams, testing in real factories and access to its brand partners. The Interline notes the fund size was not disclosed and frames the move as an attempt to close fashion's gap between pilot and production.
-
-**Why it matters for On-Model/PiktID:** A new strategic investor and channel into big-brand supply chains for fashion AI start-ups; MAS's brand network overlaps with On-Model's targets.
-
-Sources: [theinterline.com](https://www.theinterline.com/2026/12/02/mas-twinery-ventures-pilot-production/)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-02
-
-_Note: Image in the article is a MAS factory photo (no apparel product focus); not stored._
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-03
 
 ## E-commerce & retail business
 
-### 2. Inditex passes €30bn in nine-month sales for the first time; profit up 7.8% and November trading up 8%
+### 5. American Eagle Q3: Aerie comparable sales up 18% while the AE brand slips 1%; Aerie opens a Fifth Avenue flagship built on cheaper activewear
 
-Zara owner Inditex reported sales of €30.53bn for February-October 2026, up 8.4%, and net profit of €4.98bn, up 7.8%. Growth accelerated through the year: third-quarter sales rose 9.7% to €10.77bn and quarterly profit topped €2bn for the first time. Sales from 1 to 28 November were up 8% year on year. The group had 5,463 stores at the end of October, 64 fewer than a year earlier, and expects a stable gross margin (±50 bp) and about 5% gross space growth for the full year.
+American Eagle Outfitters reported third-quarter revenue of $1.43B (+5%) with total comparable sales up 5%: Aerie comps rose 18% and the American Eagle brand fell 1%. Gross margin improved 30 basis points to 40.8%; the company guides to high-single-digit comp growth in Q4 and $195-200M of Q4 operating income, including tariff refunds. Separately, Modern Retail reports Aerie's new Fifth Avenue flagship leans on lower-priced activewear.
 
-**Why it matters for On-Model/PiktID:** The world's largest fashion retailer keeps growing with fewer stores, a reminder that the online catalogue, and its imagery, carries more of the sales.
+Sources: [fashionunited.com](https://fashionunited.com/news/business/aerie-drives-third-quarter-revenue-growth-at-american-eagle-outfitters/2026120376097) · [modernretail.co](https://www.modernretail.co/operations/aerie-bets-on-lower-priced-activewear-at-its-new-fifth-avenue-flagship/)
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/inditex-surpasses-30-billion-euros-in-sales-as-profit-rises-7-8-percent-through-october/2026120276051)
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-03
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-02
+### 6. Macy's Q3: Bloomingdale's comps up 5.8% on higher-income shoppers; CEO Tony Spring says Macy's is preparing for the 'agentic era'
 
-_Note: Online sales and share-price reaction not given in the source read. Not an image candidate tonight (browser offline, so no image could be viewed or fetched)._
+Macy's, Inc. posted its sixth straight quarter of comparable-sales growth (+1%) on net sales of $4.7B (-0.3%, reflecting store closures). Bloomingdale's comps rose 5.8% on designer apparel, handbags and fragrance, Bluemercury sales grew 2.1% and Macy's-branded stores were flat. CEO Tony Spring said the group will keep investing in AI discoverability and transaction capabilities, pairing AI-friendly content with wider distribution.
 
-### 9. Off-price marketplace Secret Sales buys Berlin streetwear retailer DefShop and moves it to a marketplace model
+**Why it matters for On-Model/PiktID:** A major department store is now planning for AI agents as a sales channel; brands supplying it will need richer, agent-readable product content and imagery.
 
-UK-based Secret Sales has acquired DefShop, a Berlin streetwear and sneaker e-tailer founded in 2006, for an undisclosed sum. DefShop keeps its name but switches from holding its own stock to Secret Sales' asset-light marketplace, drawing on brands' excess inventory across the group. It is the latest in a run of regional buys (Dreivip, Dress-for-Less, Afound, V&D, To Be Dressed); the group cites about 20 million registered users, almost 5,000 brands and more than 1.5 million SKUs.
+Sources: [modernretail.co](https://www.modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth/)
 
-**Why it matters for On-Model/PiktID:** Marketplaces built on brands' excess stock list huge numbers of SKUs that need consistent product images fast; a natural fit for automated on-model imagery.
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-03
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/secret-sales-acquires-german-streetwear-retailer-defshop/2026120276054)
+### 8. NRF: a record 219.7 million Americans shopped from Thanksgiving to Cyber Monday, and 70% still went to stores
+
+The National Retail Federation counted 219.7 million US shoppers over the five days from Thanksgiving to Cyber Monday, up from 202.9 million last year and about 20% above its own mid-November forecast. 154.3 million shopped in stores and 132 million online; average holiday spend per person was $346.73, the highest since 2019.
+
+Sources: [fashionunited.com](https://fashionunited.com/news/retail/us-thanksgiving-weekend-shopping-hits-record-219-7-million-consumers/2026120276094)
 
 Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-02
 
-_Note: Not an image candidate tonight (browser offline, so no image could be viewed or fetched)._
+_Note: Published 2 Dec, after last night's digest window had been searched; not covered before._
 
-## Brands, launches & deals
+### 10. Uniqlo plans nine new US stores in 2027, taking its American network past 100
 
-### 3. Kering plans to double its jewellery business to over €2bn by 2030, as CEO Luca de Meo says luxury demand has softened again
+Fast Retailing's Uniqlo will open nine US stores in 2027: three around Atlanta, two in Portland, Oregon, one each in Austin and San Antonio, and two in California, including a flagship at The Americana at Brand in Glendale. That takes it to more than 100 US locations.
 
-At its first Kering Jewelry Day on 2 December, Kering set out to grow jewellery from about €1.2bn in 2025 to more than €2bn by 2030, lift the segment's margin from 3.4% to double digits, and expand stores (Boucheron from 70 to 100). Gucci jewellery is meant to reach about €700m in the medium term from about €200m, Saint Laurent and Bottega Veneta will add fine jewellery, Qeelin launches a 24-carat gold line for Chinese clients, and Kering will take control of Valenza manufacturer Raselli Franco from March 2027. Bloomberg reported that de Meo also told investors luxury demand has softened again, with China the weakest market.
-
-**Why it matters for On-Model/PiktID:** Jewellery and accessories are growing categories for product imagery; Kering's houses will need large volumes of new catalogue images as these lines expand.
-
-Sources: [fashionunited.com](https://fashionunited.com/news/business/kering-aims-to-double-its-jewellery-business-by-2030/2026120276052) · [jingdaily.com](https://jingdaily.com/posts/gucci-owner-flags-soft-luxury-sector-on-china-woes-french-riots) · [bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-02/gucci-owner-flags-soft-luxury-sector-on-china-woes-french-riots) · [trendandticker.com](https://trendandticker.com/news/markets/retail/2026-12-02/kering-jewelry-day-double-sales-gucci-700-million)
-
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-02
-
-_Note: Bloomberg article itself blocked automated fetch; the demand comment is taken from Jing Daily's syndicated Bloomberg copy. Share-price move not seen. Not an image candidate tonight (browser offline, so no image could be viewed or fetched)._
-
-### 10. This week's drops: Nike x UNDERCOVER GYAKUSOU holiday running line, Palace holiday collection, Comme des Garçons and Dickies x mastermind capsules
-
-Hypebeast's first December drop list is led by Nike x UNDERCOVER's GYAKUSOU Holiday 2026 running range (Alphafly 4 SP at $275 and Vomero Plus SP at $185 plus winter apparel), out at UNDERCOVER stores on 3 December and globally on 11 December. Palace's holiday collection, including an N2-B parka and a New Era cap, drops on 4 December in the UK, Europe and US. Also out: a BAJOWOO x Comme des Garçons capsule in Tokyo, Dickies x mastermind WORLD, nonnative x Pendleton and a Schott x NANGA leather down jacket.
-
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/best-drops-december-week-1-palace-nike-undercover)
+Sources: [fashionunited.com](https://fashionunited.com/news/retail/uniqlo-to-open-nine-us-stores-in-2027-as-expansion-continues/2026120276090)
 
 Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-02
 
-_Note: Product images would be storable apparel shots, but the browser needed to fetch them was offline._
+## Brands, launches & deals
+
+### 3. Update: Levi's CEO Michelle Gass confirms the Saint Laurent 501 collaboration, coming soon to 50 Saint Laurent stores
+
+Speaking at BoF VOICES on 2 December, Levi's CEO Michelle Gass confirmed the Saint Laurent collaboration first seen in leaked images on X in late November. Per Complex, it reworks the 1970s 501, with a slightly more tapered ankle, in light, indigo and black washes, and will be sold in only 50 Saint Laurent stores worldwide. She said it is coming "soon" after a couple of years in development; no date or price was given.
+
+Sources: [complex.com](https://www.complex.com/style/a/jaelaniturnerwilliams/levis-saint-laurent-501-collab-michelle-gass) · [hypebeast.com](https://hypebeast.com/2026/12/levis-saint-laurent-collab-confirmed-michelle-gass-bof-voices)
+
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-03 · **Update**
+
+_Note: Update to the 23 Nov item on the leaked images. Also reported by FashionNetwork, MR Magazine and LA Mag (not opened)._
+
+### 4. Chanel's Métiers d'art 2027 show: Matthieu Blazy takes 75 looks to Rome's Palazzo Farnese
+
+Chanel showed its Métiers d'art 2027 collection on 2 December in the galleries of the Palazzo Farnese, the French Embassy in Rome, days after Blazy was named Designer of the Year at the Fashion Awards. Numéro describes 75 looks built around Roman references: marble-veined Lesage tweeds, a jacket reproducing the Pompeii dog mosaic, putti embroideries, a lemon-motif skirt suit by Atelier Montex and feathered hats by Maison Michel, opening with a slit little black dress and closing on three floral dresses. The show is the annual showcase for Chanel's in-house craft ateliers.
+
+Sources: [numero.com](https://numero.com/en/fashion/fashion-week-en/chanel-metiers-dart-show-2026-matthieu-blazy-rome/) · [hypebeast.com](https://hypebeast.com/2026/12/chanel-tribute-eternal-city-metiers-dart-2027-show-rome-runway-collection)
+
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-03
+
+_Note: Runway images show recognisable models: link-only at most, but none linked tonight because the browser was offline and no image could be viewed. Hypebeast and BoF reviews seen as headlines only._
+
+### 7. Studio Nicholson sells its first outside stake to 1686 Partners, the investment firm of Chanel co-owner David Wertheimer
+
+London label Studio Nicholson has sold a minority stake to 1686 Partners, the Luxembourg-based firm founded by David Wertheimer, on undisclosed terms (first reported by WWD). The money will fund New York and Paris flagships due in the first half of 2027, refits of UK and Asian stores, more product and runway spending and new categories such as knitwear and laser-treated Italian denim. Founder Nick Wakeman and CEO Mark Suddards stay in charge.
+
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners) · [wwd.com](https://wwd.com/business-news/business-features/studio-nicholson-creative-retail-investment-1686-partners-1239472369/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-03
+
+_Note: WWD original not opened (automated fetch refused); facts from Hypebeast's write-up._
+
+### 11. Collab drops: Stüssy x CDG 12-piece capsule, Cecilie Bahnsen x Alpha Industries MA-1, Supreme x Virgil Abloh Foundation box logo, Lily Allen x Aries, Martine Rose x Nike MR Trax
+
+Hypebeast lists several new collaborations: Stüssy and CDG COMME des GARÇONS reunite for a 12-piece capsule; Cecilie Bahnsen's second Alpha Industries collab puts hybrid tea roses on the MA-1 bomber (out 7 December on ceciliebahnsen.com, per Nylon); Supreme and the Virgil Abloh Foundation release a Pan-African box-logo sweatshirt; and Lily Allen and Aries offer a head-to-toe fleece capsule. Nylon also notes the return of the Martine Rose x Nike MR Trax SP sneaker, a J.Crew x Timex watch pair and JW Anderson's new Anchor sneaker.
+
+Sources: [hypebeast.com](https://hypebeast.com/tags/fashion) · [nylon.com](https://www.nylon.com/fashion/fashion-news-dec-3-2026)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-03
+
+_Note: Hypebeast items seen as headlines on its listing page; Bahnsen and Martine Rose details from Nylon._
 
 ## Celebrity & red carpet
 
-### 6. Pride and Prejudice premiere: Emma Corrin's sheer custom Chanel by Matthieu Blazy divides opinion; Prada for Olivia Colman and Louis Partridge
+### 1. Dune: Part Three LA premiere: Zendaya wears two Duran Lantink for Jean Paul Gaultier looks; Pugh in Thom Browne, Taylor-Joy in Margiela Artisanal, Chalamet in pale pink Gucci
 
-At the London world premiere of Netflix's Pride and Prejudice at BFI Southbank on 1 December, Emma Corrin (Elizabeth Bennet) wore a sheer white custom Chanel dress by Matthieu Blazy, styled by Harry Lambert, with clusters of sequined flowers (10,400 pieces, per Vogue), a large silk bow at the hem and two floor-length drapes; it drew both praise and criticism online. Olivia Colman wore a custom black Prada column dress with voluminous sleeves and white cufflink details, Louis Partridge a custom Prada pinstriped mohair suit with a lily-print scarf, Rhea Norwood a white Miu Miu empire-waist gown and Fiona Shaw a burgundy leather Burberry trench. The series premieres on 3 December.
+The world premiere of Dune: Part Three took place on 2 December at the TCL Chinese Theatre in Los Angeles. Zendaya, styled by Law Roach, arrived in a desert-grey, floor-length robe by Duran Lantink for Jean Paul Gaultier, based on a Gaultier spring 1999 couture look and fronted with oversized mirror medallions, then changed into a skintight green full-body suit printed with mechanical parts, with cut-out trouser layers and a structured hood, nodding to the film's stillsuits; Chopard diamonds with both. Florence Pugh wore custom Thom Browne, Anya Taylor-Joy Maison Margiela Artisanal, Timothée Chalamet pale pink Gucci and Ida Brooke Christopher Esber. The film opens on 18 December, so more press-tour looks are coming.
 
-Sources: [thedailybeast.com](https://www.thedailybeast.com/pride-prejudice-star-emma-corrin-shocks-in-sheer-dress-at-premiere) · [redcarpet-fashionawards.com](https://www.redcarpet-fashionawards.com/2026/12/02/the-pride-and-prejudice-premiere-a-regency-inspired-red-carpet/) · [tomandlorenzo.com](https://tomandlorenzo.com/2026/12/red-carpet-rundown-pride-and-prejudice-world-premiere-in-london/)
+Sources: [wmagazine.com](https://www.wmagazine.com/fashion/zendaya-dune-premiere-mirror-dress-jean-paul-gaultier) · [tomandlorenzo.com](https://tomandlorenzo.com/2026/12/red-carpet-rundown-dune-part-three-los-angeles-premiere/) · [nylon.com](https://www.nylon.com/fashion/fashion-news-dec-3-2026)
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-02
+Influence score: 9/10 · Engagement seen: none visible · Published: 2026-12-03
 
-_Note: Public figures: no image or image link. Social reaction described from quoted posts; no engagement counts seen._
-
-### 7. Gotham Awards red carpet: suits lead, with Tom Ford on Cara Delevingne, Prada on Andrew Garfield and The Row on Julianne Moore
-
-The 2026 Gotham Awards, the first big stop of the US awards season, leaned on tailoring, which WWD singled out as the night's trend. Cara Delevingne wore a Tom Ford suit, Andrew Garfield a Prada jacket with flipped lapels, Julianne Moore a glittery look by The Row, Naomi Watts a lace-trimmed Miu Miu look with a Peter Pan collar, Ayo Edebiri Chanel and Maggie Gyllenhaal a Balmain dress; Ben Ahlers wore a white-toned Bode suit.
-
-Sources: [tomandlorenzo.com](https://tomandlorenzo.com/2026/12/red-carpet-rundown-the-2026-gotham-awards/) · [wwd.com](https://wwd.com/pop-culture/celebrity-news/gotham-awards-2026-suits-trend-1239472382/)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-02
-
-_Note: Public figures: no image or image link. Ceremony date not stated in the source read; WWD trend piece seen as a search headline only._
+_Note: Public figures: no image or image link. Covered by W, Tom + Lorenzo, Nylon, WWD, HollywoodLife and others (WWD not opened)._
 
 ## TikTok search insights
 
 Not available tonight: the browser MCP couldn't reach TikTok (home proxy offline), so neither Creator Search Insights nor the TikTok Studio Inspiration stand-in could be checked.
 
-**Gap On-Model content could fill:** not assessed without TikTok data; "AI model vs real photo" explainers (TEXTUR 1, Etsy's real-photo rule, EU labels) are a likely search theme to check next run.
+**Gap On-Model content could fill:** not assessed without TikTok data; "how AI shopping assistants pick products" explainers (Salesforce, Macy's, Ulta) are a theme worth checking next run.
 
 ## Sources checked
 
-- x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED, two attempts)
-- tiktok.com: not checked (same proxy error)
+- x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED)
+- tiktok.com: not checked (same proxy error, retried once)
 - TikTok Creator Search Insights: not checked (browser offline); no TikTok Studio stand-in either
-- theinterline.com (news page: MAS Twinery Ventures, 2 Dec; earlier pieces already covered)
-- fashionunited.com (news listing and articles: Inditex, Kering, Secret Sales, Bangladesh orders, Guess)
-- globenewswire.com (Black Forest Labs / Graswald AI TEXTUR 1 release)
-- fortune.com (Etsy AI terms), jingdaily.com (Bloomberg syndication), trendandticker.com
-- wisevoter.com (EU AI Act summary crediting WWD); wwd.com/Sourcing Journal and bloomberg.com refused automated fetch
-- thedailybeast.com, redcarpet-fashionawards.com, tomandlorenzo.com (red carpets)
-- hypebeast.com (drops list, Miami Art Week guide), theindustry.fashion (homepage), 15minutenews style aggregator
-- Retail Around The World newsletter (2 Dec) as a lead list
-- Web searches: Business of Fashion, Vogue Business, Retail Dive, Modern Retail, TechCrunch, Shein/Temu/Zalando (nothing new in window beyond the above); Modern Retail TikTok Shop BFCM piece and Inditex press release could not be opened
-- Images: none stored or linked (browser offline; workspace can't reach image hosts); Drive folder reachable, no upload needed, no day folder created
-- Left out: Bangladesh lost orders (covered 28 Nov; little new), Shein $100M FTC settlement (covered 27 Nov), Guess EMEA CEO and Wrangler x Represent (1 Dec, low relevance), Art Basel Miami Beach opening (no fashion news yet), Warren Buffett's death (not fashion)
+- theinterline.com (Dec 3: Interline x Trasix partner piece on connected product data; podcast with creator Hannah Wilson; nothing newsworthy enough to rank)
+- fashionunited.com (just-in listing; American Eagle, NRF, Uniqlo articles)
+- salesforce.com (Cyber Week press release), pymnts.com (Ulta), modernretail.co (homepage, Macy's; Aerie headline)
+- complex.com (Levi's x Saint Laurent), hypebeast.com (fashion listing, Studio Nicholson)
+- numero.com (Chanel Métiers d'art), wmagazine.com, tomandlorenzo.com, nylon.com (Dune premiere, drops)
+- fashionweekdaily.com (December campaigns: Abercrombie, Moncler Grenoble, Dsquared2, Mackage; no AI use stated)
+- Refused automated fetch: wwd.com, businessoffashion.com articles, drapersonline.com, cnbc.com, hauteliving.com, fashionnetwork.com
+- Web searches: Vogue Business, Retail Dive, Just Style, Sourcing Journal, TechCrunch, Shein/Temu, virtual try-on, AI fashion imagery, funding (nothing new in window beyond the above)
+- Images: none stored or linked (browser offline, so no image could be viewed or fetched); Drive folder reachable, no upload needed, no day folder created
+- Left out: Nylon's 'cummerbund is the accessory of 2026' trend piece (light), December campaign round-up (no news angle), TEXTUR 1 and EU AI Act (covered 3 Dec, no new development)
 
 ## Possible LinkedIn angles
 
-- FLUX's maker now ships a fashion-specific on-model model: the category is real. What should brands test before choosing one (garment fidelity, model consistency, labelling)?
-- EU AI Act labels plus Etsy's "one unaltered photo" rule: AI product imagery is being regulated. Build disclosure into the workflow, not as an afterthought.
-- Inditex grows 8% with 64 fewer stores: more of fashion's selling happens on the product page, and the image does the selling.
+- One in four Cyber Week dollars went through AI: when an agent picks the product, your product images and data are the shop window.
+- Macy's is preparing for the "agentic era" and Ulta sells inside ChatGPT: what fashion brands should fix in their catalogues before the next peak.
+- Zendaya's Dune looks show costume-led "method dressing" still drives attention; consistent, story-led product imagery does the same job online.

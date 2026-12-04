@@ -1,0 +1,388 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:51:21+01:00",
+  "drive_day_folder_url": null,
+  "sources_checked": [
+    "x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED)",
+    "tiktok.com: not checked (same proxy error, retried once)",
+    "TikTok Creator Search Insights: not checked (browser offline); no TikTok Studio stand-in either",
+    "theinterline.com (Dec 3: Interline x Trasix partner piece on connected product data; podcast with creator Hannah Wilson; nothing newsworthy enough to rank)",
+    "fashionunited.com (just-in listing; American Eagle, NRF, Uniqlo articles)",
+    "salesforce.com (Cyber Week press release), pymnts.com (Ulta), modernretail.co (homepage, Macy's; Aerie headline)",
+    "complex.com (Levi's x Saint Laurent), hypebeast.com (fashion listing, Studio Nicholson)",
+    "numero.com (Chanel Métiers d'art), wmagazine.com, tomandlorenzo.com, nylon.com (Dune premiere, drops)",
+    "fashionweekdaily.com (December campaigns: Abercrombie, Moncler Grenoble, Dsquared2, Mackage; no AI use stated)",
+    "Refused automated fetch: wwd.com, businessoffashion.com articles, drapersonline.com, cnbc.com, hauteliving.com, fashionnetwork.com",
+    "Web searches: Vogue Business, Retail Dive, Just Style, Sourcing Journal, TechCrunch, Shein/Temu, virtual try-on, AI fashion imagery, funding (nothing new in window beyond the above)",
+    "Images: none stored or linked (browser offline, so no image could be viewed or fetched); Drive folder reachable, no upload needed, no day folder created",
+    "Left out: Nylon's 'cummerbund is the accessory of 2026' trend piece (light), December campaign round-up (no news angle), TEXTUR 1 and EU AI Act (covered 3 Dec, no new development)"
+  ],
+  "tiktok_search_insights": null,
+  "items": [
+    {
+      "id": "2026-12-04-dune-part-three-premiere",
+      "rank": 1,
+      "category": "Celebrity & red carpet",
+      "headline": "Dune: Part Three LA premiere: Zendaya wears two Duran Lantink for Jean Paul Gaultier looks; Pugh in Thom Browne, Taylor-Joy in Margiela Artisanal, Chalamet in pale pink Gucci",
+      "summary": "The world premiere of Dune: Part Three took place on 2 December at the TCL Chinese Theatre in Los Angeles. Zendaya, styled by Law Roach, arrived in a desert-grey, floor-length robe by Duran Lantink for Jean Paul Gaultier, based on a Gaultier spring 1999 couture look and fronted with oversized mirror medallions, then changed into a skintight green full-body suit printed with mechanical parts, with cut-out trouser layers and a structured hood, nodding to the film's stillsuits; Chopard diamonds with both. Florence Pugh wore custom Thom Browne, Anya Taylor-Joy Maison Margiela Artisanal, Timothée Chalamet pale pink Gucci and Ida Brooke Christopher Esber. The film opens on 18 December, so more press-tour looks are coming.",
+      "why_it_matters": null,
+      "influence_score": 9,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Jean Paul Gaultier",
+          "Duran Lantink",
+          "Thom Browne",
+          "Maison Margiela",
+          "Gucci",
+          "Christopher Esber",
+          "Chopard"
+        ],
+        "people": [
+          "Zendaya",
+          "Law Roach",
+          "Florence Pugh",
+          "Anya Taylor-Joy",
+          "Timothée Chalamet",
+          "Ida Brooke"
+        ],
+        "companies": [
+          "Warner Bros."
+        ],
+        "events": [
+          "Dune: Part Three world premiere"
+        ]
+      },
+      "source_urls": [
+        "https://www.wmagazine.com/fashion/zendaya-dune-premiere-mirror-dress-jean-paul-gaultier",
+        "https://tomandlorenzo.com/2026/12/red-carpet-rundown-dune-part-three-los-angeles-premiere/",
+        "https://www.nylon.com/fashion/fashion-news-dec-3-2026"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-salesforce-cyber-week-ai",
+      "rank": 2,
+      "category": "Fashion tech & AI",
+      "headline": "Salesforce: AI drove about $77.5B of Cyber Week sales worldwide, roughly one in four online dollars",
+      "summary": "Salesforce's Cyber Week 2026 count (24-30 November, published 3 December) puts global online sales at $352.4B (+4.7%) and US online sales at $83.5B (+4.8%). It attributes about $77.5B globally to AI (its own AI and agent attribution), says one in five shoppers started in an AI tool and that AI-assisted shoppers spent 27% more at checkout. Brands with their own AI shopping agents grew sales 69% faster than those without, and shoppers who used a brand's agent spent 54% more. Average discounts reached 31% globally and 35% in the US.",
+      "why_it_matters": "Agents and AI assistants now select products from catalogue data and images; complete, consistent on-model imagery is part of being picked.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "Salesforce"
+        ],
+        "events": [
+          "Cyber Week 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-levis-saint-laurent-501",
+      "rank": 3,
+      "category": "Brands, launches & deals",
+      "headline": "Update: Levi's CEO Michelle Gass confirms the Saint Laurent 501 collaboration, coming soon to 50 Saint Laurent stores",
+      "summary": "Speaking at BoF VOICES on 2 December, Levi's CEO Michelle Gass confirmed the Saint Laurent collaboration first seen in leaked images on X in late November. Per Complex, it reworks the 1970s 501, with a slightly more tapered ankle, in light, indigo and black washes, and will be sold in only 50 Saint Laurent stores worldwide. She said it is coming \"soon\" after a couple of years in development; no date or price was given.",
+      "why_it_matters": null,
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Levi's",
+          "Saint Laurent"
+        ],
+        "people": [
+          "Michelle Gass",
+          "Diana Pearl"
+        ],
+        "companies": [
+          "Levi Strauss & Co.",
+          "Kering"
+        ],
+        "events": [
+          "BoF VOICES 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.complex.com/style/a/jaelaniturnerwilliams/levis-saint-laurent-501-collab-michelle-gass",
+        "https://hypebeast.com/2026/12/levis-saint-laurent-collab-confirmed-michelle-gass-bof-voices"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-04-chanel-metiers-dart-rome",
+      "rank": 4,
+      "category": "Brands, launches & deals",
+      "headline": "Chanel's Métiers d'art 2027 show: Matthieu Blazy takes 75 looks to Rome's Palazzo Farnese",
+      "summary": "Chanel showed its Métiers d'art 2027 collection on 2 December in the galleries of the Palazzo Farnese, the French Embassy in Rome, days after Blazy was named Designer of the Year at the Fashion Awards. Numéro describes 75 looks built around Roman references: marble-veined Lesage tweeds, a jacket reproducing the Pompeii dog mosaic, putti embroideries, a lemon-motif skirt suit by Atelier Montex and feathered hats by Maison Michel, opening with a slit little black dress and closing on three floral dresses. The show is the annual showcase for Chanel's in-house craft ateliers.",
+      "why_it_matters": null,
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Chanel",
+          "Lesage",
+          "Atelier Montex",
+          "Maison Michel"
+        ],
+        "people": [
+          "Matthieu Blazy"
+        ],
+        "companies": [
+          "Chanel"
+        ],
+        "events": [
+          "Chanel Métiers d'art 2027 show, Rome"
+        ]
+      },
+      "source_urls": [
+        "https://numero.com/en/fashion/fashion-week-en/chanel-metiers-dart-show-2026-matthieu-blazy-rome/",
+        "https://hypebeast.com/2026/12/chanel-tribute-eternal-city-metiers-dart-2027-show-rome-runway-collection"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-american-eagle-q3-aerie",
+      "rank": 5,
+      "category": "E-commerce & retail business",
+      "headline": "American Eagle Q3: Aerie comparable sales up 18% while the AE brand slips 1%; Aerie opens a Fifth Avenue flagship built on cheaper activewear",
+      "summary": "American Eagle Outfitters reported third-quarter revenue of $1.43B (+5%) with total comparable sales up 5%: Aerie comps rose 18% and the American Eagle brand fell 1%. Gross margin improved 30 basis points to 40.8%; the company guides to high-single-digit comp growth in Q4 and $195-200M of Q4 operating income, including tariff refunds. Separately, Modern Retail reports Aerie's new Fifth Avenue flagship leans on lower-priced activewear.",
+      "why_it_matters": null,
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Aerie",
+          "American Eagle"
+        ],
+        "people": [],
+        "companies": [
+          "American Eagle Outfitters"
+        ],
+        "events": [
+          "Q3 FY2026 earnings"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/business/aerie-drives-third-quarter-revenue-growth-at-american-eagle-outfitters/2026120376097",
+        "https://www.modernretail.co/operations/aerie-bets-on-lower-priced-activewear-at-its-new-fifth-avenue-flagship/"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-macys-q3-agentic",
+      "rank": 6,
+      "category": "E-commerce & retail business",
+      "headline": "Macy's Q3: Bloomingdale's comps up 5.8% on higher-income shoppers; CEO Tony Spring says Macy's is preparing for the 'agentic era'",
+      "summary": "Macy's, Inc. posted its sixth straight quarter of comparable-sales growth (+1%) on net sales of $4.7B (-0.3%, reflecting store closures). Bloomingdale's comps rose 5.8% on designer apparel, handbags and fragrance, Bluemercury sales grew 2.1% and Macy's-branded stores were flat. CEO Tony Spring said the group will keep investing in AI discoverability and transaction capabilities, pairing AI-friendly content with wider distribution.",
+      "why_it_matters": "A major department store is now planning for AI agents as a sales channel; brands supplying it will need richer, agent-readable product content and imagery.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Macy's",
+          "Bloomingdale's",
+          "Bluemercury"
+        ],
+        "people": [
+          "Tony Spring"
+        ],
+        "companies": [
+          "Macy's, Inc."
+        ],
+        "events": [
+          "Q3 2026 earnings"
+        ]
+      },
+      "source_urls": [
+        "https://www.modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth/"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-studio-nicholson-1686-partners",
+      "rank": 7,
+      "category": "Brands, launches & deals",
+      "headline": "Studio Nicholson sells its first outside stake to 1686 Partners, the investment firm of Chanel co-owner David Wertheimer",
+      "summary": "London label Studio Nicholson has sold a minority stake to 1686 Partners, the Luxembourg-based firm founded by David Wertheimer, on undisclosed terms (first reported by WWD). The money will fund New York and Paris flagships due in the first half of 2027, refits of UK and Asian stores, more product and runway spending and new categories such as knitwear and laser-treated Italian denim. Founder Nick Wakeman and CEO Mark Suddards stay in charge.",
+      "why_it_matters": null,
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Studio Nicholson"
+        ],
+        "people": [
+          "David Wertheimer",
+          "Nick Wakeman",
+          "Mark Suddards"
+        ],
+        "companies": [
+          "1686 Partners"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners",
+        "https://wwd.com/business-news/business-features/studio-nicholson-creative-retail-investment-1686-partners-1239472369/"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-nrf-thanksgiving-record",
+      "rank": 8,
+      "category": "E-commerce & retail business",
+      "headline": "NRF: a record 219.7 million Americans shopped from Thanksgiving to Cyber Monday, and 70% still went to stores",
+      "summary": "The National Retail Federation counted 219.7 million US shoppers over the five days from Thanksgiving to Cyber Monday, up from 202.9 million last year and about 20% above its own mid-November forecast. 154.3 million shopped in stores and 132 million online; average holiday spend per person was $346.73, the highest since 2019.",
+      "why_it_matters": null,
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "National Retail Federation"
+        ],
+        "events": [
+          "Thanksgiving weekend 2026",
+          "Cyber Monday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/retail/us-thanksgiving-weekend-shopping-hits-record-219-7-million-consumers/2026120276094"
+      ],
+      "image": null,
+      "published_at": "2026-12-02",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-ulta-chatgpt-tiktok-shop",
+      "rank": 9,
+      "category": "Fashion tech & AI",
+      "headline": "Ulta Beauty launches a ChatGPT shopping experience and keeps building TikTok Shop, as e-commerce grows double digits",
+      "summary": "Reporting Q3 results on 3 December, Ulta Beauty said net sales rose 7.8% to $3.1B with comparable sales up 5.8% and e-commerce growing at a double-digit rate. It has launched a ChatGPT plug-in for personalised product discovery, runs its own Ulta AI assistant (launched in April, drawing on 46 million members' data) and is developing TikTok Shop as a discovery channel for new brands.",
+      "why_it_matters": "Beauty retail is ahead of fashion in selling through ChatGPT and TikTok Shop; apparel retailers will follow and need product visuals that work in those feeds.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Ulta Beauty"
+        ],
+        "people": [
+          "Kecia Steelman"
+        ],
+        "companies": [
+          "Ulta Beauty",
+          "OpenAI",
+          "TikTok"
+        ],
+        "events": [
+          "Q3 FY2026 earnings"
+        ]
+      },
+      "source_urls": [
+        "https://pymnts.com/earnings/2026/ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-uniqlo-us-stores-2027",
+      "rank": 10,
+      "category": "E-commerce & retail business",
+      "headline": "Uniqlo plans nine new US stores in 2027, taking its American network past 100",
+      "summary": "Fast Retailing's Uniqlo will open nine US stores in 2027: three around Atlanta, two in Portland, Oregon, one each in Austin and San Antonio, and two in California, including a flagship at The Americana at Brand in Glendale. That takes it to more than 100 US locations.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Uniqlo"
+        ],
+        "people": [],
+        "companies": [
+          "Fast Retailing"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/retail/uniqlo-to-open-nine-us-stores-in-2027-as-expansion-continues/2026120276090"
+      ],
+      "image": null,
+      "published_at": "2026-12-02",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-04-drops-week",
+      "rank": 11,
+      "category": "Brands, launches & deals",
+      "headline": "Collab drops: Stüssy x CDG 12-piece capsule, Cecilie Bahnsen x Alpha Industries MA-1, Supreme x Virgil Abloh Foundation box logo, Lily Allen x Aries, Martine Rose x Nike MR Trax",
+      "summary": "Hypebeast lists several new collaborations: Stüssy and CDG COMME des GARÇONS reunite for a 12-piece capsule; Cecilie Bahnsen's second Alpha Industries collab puts hybrid tea roses on the MA-1 bomber (out 7 December on ceciliebahnsen.com, per Nylon); Supreme and the Virgil Abloh Foundation release a Pan-African box-logo sweatshirt; and Lily Allen and Aries offer a head-to-toe fleece capsule. Nylon also notes the return of the Martine Rose x Nike MR Trax SP sneaker, a J.Crew x Timex watch pair and JW Anderson's new Anchor sneaker.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Stüssy",
+          "CDG COMME des GARÇONS",
+          "Cecilie Bahnsen",
+          "Alpha Industries",
+          "Supreme",
+          "Aries",
+          "Nike",
+          "Martine Rose",
+          "J.Crew",
+          "Timex",
+          "JW Anderson"
+        ],
+        "people": [
+          "Lily Allen"
+        ],
+        "companies": [
+          "Virgil Abloh Foundation"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://hypebeast.com/tags/fashion",
+        "https://www.nylon.com/fashion/fashion-news-dec-3-2026"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    }
+  ]
+}
