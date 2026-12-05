@@ -56,7 +56,7 @@ On 4 December Jonathan Anderson showed Dior's co-ed pre-fall 2027 collection in 
 
 **Why it matters for On-Model/PiktID:** Craft-heavy textiles (tweed, lace, crochet) are exactly where generated product imagery tends to fail; a good stress test to show On-Model's fabric fidelity.
 
-Image (link only, link only, runway model (recognisable person): green Donegal-style tweed double-breasted coat dress): [view image](https://wwd.com/wp-content/uploads/2026/12/dior-pre-fall-2027-rtw-GG-01.jpg)
+Image (link only, runway model (recognisable person): green Donegal-style tweed double-breasted coat dress): [view image](https://wwd.com/wp-content/uploads/2026/12/dior-pre-fall-2027-rtw-GG-01.jpg)
 
 Sources: [wwd.com](https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/) · [whowhatwear.com](https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review) · [irishexaminer.com](https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41942859.html) · [x.com](https://x.com/StreetFashion01/status/2128900545163165703) · [x.com](https://x.com/BBCWorld/status/2128913279367995659)
 
@@ -100,7 +100,7 @@ Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-04
 
 Carpenter, named a Dior global ambassador on 2 December, wore a Dior fall 2027 look to the Dublin show: a white cable-knit sweater over an ivory pussy-bow blouse, wine-coloured hot pants, neutral over-the-knee boots with a fishnet-like mesh and high heels, a wide retro white headband and a fringed Dior monogram hobo bag (USA Today via Yahoo; Who What Wear compares the knit to Billy Crystal's in When Harry Met Sally). Front-row guests also included Josh O'Connor (in a shamrock sweater, per Who What Wear), Mia Goth, Ruth Negga, Sharon Horgan, Greta Lee, Cailee Spaeny, Drew Starkey, Ruth Wilson and Luca Guadagnino. Her arrival was the most-shared moment of the show on X and TikTok.
 
-Image (link only, link only, public figure: Sabrina Carpenter at the Dior photocall (USA Today/Yahoo lead image)): [view image](https://s.yimg.com/lo/mysterio/api/83bb1bbf7296becfea6383e250b56c6a8b3a945771c8d6542471763f733cd8ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Ff683b60af8f4fcca94d924ffaa79aec2.jpg)
+Image (link only, public figure: Sabrina Carpenter at the Dior photocall (USA Today/Yahoo lead image)): [view image](https://s.yimg.com/lo/mysterio/api/83bb1bbf7296becfea6383e250b56c6a8b3a945771c8d6542471763f733cd8ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Ff683b60af8f4fcca94d924ffaa79aec2.jpg)
 
 Sources: [yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-makes-case-hot-190651032.html) · [whowhatwear.com](https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review) · [wwd.com](https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/) · [x.com](https://x.com/carpenterfiles/status/2128903676559515770) · [tiktok.com](https://www.tiktok.com/@voguemagazine/video/7715499137965247758)
 
