@@ -1,6 +1,6 @@
 # Fashion news digest – 5 December 2026
 
-_Browser online tonight: X and TikTok checked while signed in. 10 items, 2 of them fashion tech & AI (a thin night for AI news). Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 1 image stored (Drive + preview), 1 link-only image._
+_Browser online tonight: X and TikTok checked while signed in. 10 items, 2 of them fashion tech & AI (a thin night for AI news). Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 1 image stored (Drive + preview), 2 link-only images (Dior runway model, Sabrina Carpenter)._
 
 ## Top of the night
 
@@ -100,6 +100,8 @@ Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-04
 
 Carpenter, named a Dior global ambassador on 2 December, wore a Dior fall 2027 look to the Dublin show: a white cable-knit sweater over an ivory pussy-bow blouse, wine-coloured hot pants, neutral over-the-knee boots with a fishnet-like mesh and high heels, a wide retro white headband and a fringed Dior monogram hobo bag (USA Today via Yahoo; Who What Wear compares the knit to Billy Crystal's in When Harry Met Sally). Front-row guests also included Josh O'Connor (in a shamrock sweater, per Who What Wear), Mia Goth, Ruth Negga, Sharon Horgan, Greta Lee, Cailee Spaeny, Drew Starkey, Ruth Wilson and Luca Guadagnino. Her arrival was the most-shared moment of the show on X and TikTok.
 
+Image (link only, link only, public figure: Sabrina Carpenter at the Dior photocall (USA Today/Yahoo lead image)): [view image](https://s.yimg.com/lo/mysterio/api/83bb1bbf7296becfea6383e250b56c6a8b3a945771c8d6542471763f733cd8ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Ff683b60af8f4fcca94d924ffaa79aec2.jpg)
+
 Sources: [yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-makes-case-hot-190651032.html) · [whowhatwear.com](https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review) · [wwd.com](https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/) · [x.com](https://x.com/carpenterfiles/status/2128903676559515770) · [tiktok.com](https://www.tiktok.com/@voguemagazine/video/7715499137965247758)
 
 Influence score: 8/10 · Engagement seen: x carpenterfiles post: views 293,131, likes 15,193, reposts 1,438; x 21metgala post: views 253K, likes 10K, reposts 2K; x dior josh oconnor post: views 22K, likes 599; tiktok: Vogue, Gala, Vogue Italia, RTÉ Lifestyle posts within ~10 h (view counts not shown) · Published: 2026-12-04
@@ -140,7 +142,7 @@ Creator Search Insights didn't appear for the signed-in desktop account (no offi
 - retaildive.com (apparel topic: Adore Me, Toms), modernretail.co, just-style.com (homepage), cnbc.com (Nike/Moody's), hypebeast.com (fashion listing), highsnobiety.com (no links rendered), techcrunch.com (fashion tag: nothing new), fashionunited.com (listing didn't render)
 - whowhatwear.com, yahoo.com/USA Today (Sabrina Carpenter look), irishexaminer.com, digitalfashionacademy.com (Week 49 press review), retailslop.substack.com (4 Dec roundup), agilebrandguide.com
 - Not opened: montrealgazette.com original on SSENSE (seen via beloud.com and wisevoter.com), businessoffashion.com Vinted article (fetch failed; Vinted €16bn talks left out as unverified/undated), menafn.com Profound press release (fetch not approved; item dropped)
-- Drive: reachable; created 2026/12-05 and uploaded 1 image (Kith x Birkenstock product shot)
+- Images: celebrity photos now kept as link-only image_link (Davide, 5 Dec); Drive: reachable; created 2026/12-05 and uploaded 1 image (Kith x Birkenstock product shot)
 - Left out: Martine Rose at Balenciaga (TikTok 'breaking' post, but appointment dates from 6 Nov), Lectra discount data (2 Dec), Louis Vuitton CEO (30 Nov), Paul Smith estate pledge (3 Dec), Actors Night by ELLE red carpet (no news write-up opened), DRESSX x Rakuten (3 Dec company release)
 
 ## Possible LinkedIn angles

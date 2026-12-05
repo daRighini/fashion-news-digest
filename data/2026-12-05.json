@@ -11,7 +11,7 @@
     "retaildive.com (apparel topic: Adore Me, Toms), modernretail.co, just-style.com (homepage), cnbc.com (Nike/Moody's), hypebeast.com (fashion listing), highsnobiety.com (no links rendered), techcrunch.com (fashion tag: nothing new), fashionunited.com (listing didn't render)",
     "whowhatwear.com, yahoo.com/USA Today (Sabrina Carpenter look), irishexaminer.com, digitalfashionacademy.com (Week 49 press review), retailslop.substack.com (4 Dec roundup), agilebrandguide.com",
     "Not opened: montrealgazette.com original on SSENSE (seen via beloud.com and wisevoter.com), businessoffashion.com Vinted article (fetch failed; Vinted €16bn talks left out as unverified/undated), menafn.com Profound press release (fetch not approved; item dropped)",
-    "Drive: reachable; created 2026/12-05 and uploaded 1 image (Kith x Birkenstock product shot)",
+    "Images: celebrity photos now kept as link-only image_link (Davide, 5 Dec); Drive: reachable; created 2026/12-05 and uploaded 1 image (Kith x Birkenstock product shot)",
     "Left out: Martine Rose at Balenciaga (TikTok 'breaking' post, but appointment dates from 6 Nov), Lectra discount data (2 Dec), Louis Vuitton CEO (30 Nov), Paul Smith estate pledge (3 Dec), Actors Night by ELLE red carpet (no news write-up opened), DRESSX x Rakuten (3 Dec company release)"
   ],
   "tiktok_search_insights": {
@@ -175,7 +175,16 @@
         "https://x.com/carpenterfiles/status/2128903676559515770",
         "https://www.tiktok.com/@voguemagazine/video/7715499137965247758"
       ],
-      "image": null,
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://s.yimg.com/lo/mysterio/api/83bb1bbf7296becfea6383e250b56c6a8b3a945771c8d6542471763f733cd8ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Ff683b60af8f4fcca94d924ffaa79aec2.jpg",
+        "image_link": "https://s.yimg.com/lo/mysterio/api/83bb1bbf7296becfea6383e250b56c6a8b3a945771c8d6542471763f733cd8ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Ff683b60af8f4fcca94d924ffaa79aec2.jpg",
+        "width": 1200,
+        "height": null,
+        "bytes": null
+      },
       "published_at": "2026-12-04",
       "verified": true,
       "is_update": false
