@@ -1,153 +1,150 @@
-# Fashion news digest – 4 December 2026
+# Fashion news digest – 5 December 2026
 
-_The browser's home proxy was offline again, so X and TikTok (and Creator Search Insights) weren't checked; web sources only. 11 items, 2 of them fashion tech and AI (plus Macy's agentic-commerce plans). No images stored or linked._
+_Browser online tonight: X and TikTok checked while signed in. 10 items, 2 of them fashion tech & AI (a thin night for AI news). Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 1 image stored (Drive + preview), 1 link-only image._
 
 ## Top of the night
 
-1. Dune: Part Three premiere: Zendaya in two Duran Lantink for Jean Paul Gaultier looks, mirror-medallion robe then a printed stillsuit.
-2. Salesforce: AI drove about $77.5B, one in four online dollars, of global Cyber Week sales; brands with their own shopping agents grew 69% faster.
-3. Levi's CEO confirms the Saint Laurent 501 collab: three washes, 50 Saint Laurent stores, "soon".
+1. Dior's Jonathan Anderson shows pre-fall 2027 in Trinity College Dublin's Long Room: Donegal tweed, Carrickmacross lace, Irish crochet and toile.
+2. Sabrina Carpenter's first show as Dior ambassador: cable knit, wine hot pants, fishnet-effect boots; the night's most-shared fashion moment on X.
+3. Update: SSENSE has reportedly paused AI-generated product images after designers flagged distorted garments (Montreal Gazette, second-hand).
 
 ## Fashion tech & AI
 
-### 2. Salesforce: AI drove about $77.5B of Cyber Week sales worldwide, roughly one in four online dollars
+### 3. Update: SSENSE has reportedly paused AI-generated images in its product listings after designer complaints
 
-Salesforce's Cyber Week 2026 count (24-30 November, published 3 December) puts global online sales at $352.4B (+4.7%) and US online sales at $83.5B (+4.8%). It attributes about $77.5B globally to AI (its own AI and agent attribution), says one in five shoppers started in an AI tool and that AI-assisted shoppers spent 27% more at checkout. Brands with their own AI shopping agents grew sales 69% faster than those without, and shoppers who used a brand's agent spent 54% more. Average discounts reached 31% globally and 35% in the US.
+The Montreal Gazette reports, as republished by Beloud and summarised by WiseVoter on 3-4 December, that SSENSE paused AI-generated images in product listings in mid-November, a day after designers such as Reese Cooper and Sage Toda-Nation publicly flagged distorted products (an oversized hook, flipped embroidery, trousers shortened to capris). No new SSENSE statement is quoted; the retailer has previously said it tightened quality controls and is moving to virtual try-on. We could not open the Gazette original, so the pause is second-hand.
 
-**Why it matters for On-Model/PiktID:** Agents and AI assistants now select products from catalogue data and images; complete, consistent on-model imagery is part of being picked.
+**Why it matters for On-Model/PiktID:** The clearest market signal yet that inaccurate generative product images get pulled; garment fidelity and QA are the selling point, not volume.
 
-Sources: [salesforce.com](https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/)
+Sources: [beloud.com](https://www.beloud.com/news/150688250) · [wisevoter.com](https://wisevoter.com/world/2026/12/04/ssense-pauses-ai-product-imagery-designer-complaints)
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-03
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-04 · update, unverified
 
-_Note: Vendor data (Salesforce Commerce Cloud panel); no apparel breakdown on the page. CNBC ran a counterpoint the same day (AI agent use up but Black Friday sales weak), seen as a headline only._
+### 6. Gap Inc. uses Cognition's Devin AI agent to find and fix e-commerce bugs during peak trading
 
-### 9. Ulta Beauty launches a ChatGPT shopping experience and keeps building TikTok Shop, as e-commerce grows double digits
+Sourcing Journal's AI column details how Gap Inc. uses Devin, an AI software-engineering agent from Cognition, to scan its sites for bugs, trace root causes and propose tested code fixes that engineers review and publish, across inventory, discovery, payment and checkout. Gap says issues that took days are now fixed much faster and estimates it has recovered millions in otherwise lost sales; at its 2025 holiday peak it processed more than 1,500 orders a minute. The column also notes N Brown (JD Williams, Simply Be) picking India's Fynd for workflow automation.
 
-Reporting Q3 results on 3 December, Ulta Beauty said net sales rose 7.8% to $3.1B with comparable sales up 5.8% and e-commerce growing at a double-digit rate. It has launched a ChatGPT plug-in for personalised product discovery, runs its own Ulta AI assistant (launched in April, drawing on 46 million members' data) and is developing TikTok Shop as a discovery channel for new brands.
+**Why it matters for On-Model/PiktID:** Large apparel retailers are now putting AI agents into production behind the storefront, which makes buying AI for content production an easier sell.
 
-**Why it matters for On-Model/PiktID:** Beauty retail is ahead of fashion in selling through ChatGPT and TikTok Shop; apparel retailers will follow and need product visuals that work in those feeds.
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/gap-devin-ai-agent-fynd-samsung-1239479059/)
 
-Sources: [pymnts.com](https://pymnts.com/earnings/2026/ulta-beauty-taps-chatgpt-and-tiktok-shop-to-fuel-ecommerce-growth)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-03
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-04
 
 ## E-commerce & retail business
 
-### 5. American Eagle Q3: Aerie comparable sales up 18% while the AE brand slips 1%; Aerie opens a Fifth Avenue flagship built on cheaper activewear
+### 5. Moody's downgrades Nike to A3 with a negative outlook, expecting revenue and earnings to fall in fiscal 2027 and 2028
 
-American Eagle Outfitters reported third-quarter revenue of $1.43B (+5%) with total comparable sales up 5%: Aerie comps rose 18% and the American Eagle brand fell 1%. Gross margin improved 30 basis points to 40.8%; the company guides to high-single-digit comp growth in Q4 and $195-200M of Q4 operating income, including tariff refunds. Separately, Modern Retail reports Aerie's new Fifth Avenue flagship leans on lower-priced activewear.
+Moody's cut Nike's senior unsecured rating one notch to A3 (commercial paper to Prime-2) on 3 December and kept a negative outlook, saying the turnaround will take longer. It projects revenue and earnings declines in fiscal 2027 and 2028 as Nike cuts supply of big Sportswear franchises and resets digital distribution in Greater China, and expects free cash flow after dividends to stay negative by roughly $0.8-1.2B a year through fiscal 2029. It credits progress in performance product and wholesale relationships.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/aerie-drives-third-quarter-revenue-growth-at-american-eagle-outfitters/2026120376097) · [modernretail.co](https://www.modernretail.co/operations/aerie-bets-on-lower-priced-activewear-at-its-new-fifth-avenue-flagship/)
+Sources: [cnbc.com](https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html)
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-03
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-04
 
-### 6. Macy's Q3: Bloomingdale's comps up 5.8% on higher-income shoppers; CEO Tony Spring says Macy's is preparing for the 'agentic era'
+### 7. Victoria's Secret raises its outlook on an 11% Q3 sales jump and will shut DTC lingerie brand Adore Me
 
-Macy's, Inc. posted its sixth straight quarter of comparable-sales growth (+1%) on net sales of $4.7B (-0.3%, reflecting store closures). Bloomingdale's comps rose 5.8% on designer apparel, handbags and fragrance, Bluemercury sales grew 2.1% and Macy's-branded stores were flat. CEO Tony Spring said the group will keep investing in AI discoverability and transaction capabilities, pairing AI-friendly content with wider distribution.
+Victoria's Secret & Co. reported Q3 net sales up 11% to $1.64B with comparable sales up 10%, and now guides to $7.20-7.24B for the year. On the 3 December call it said it will wind down Adore Me (bought four years ago) by mid-2027 rather than sell it, and is reviewing Daily Look, its styling-box service; together they bring in about $160M a year. Retail Dive reads it as another sign that DTC challenger brands have faded.
 
-**Why it matters for On-Model/PiktID:** A major department store is now planning for AI agents as a sales channel; brands supplying it will need richer, agent-readable product content and imagery.
+Sources: [retaildive.com](https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/) · [retailslop.substack.com](https://retailslop.substack.com/p/retail-around-the-world-4-december)
 
-Sources: [modernretail.co](https://www.modernretail.co/operations/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth/)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-03
-
-### 8. NRF: a record 219.7 million Americans shopped from Thanksgiving to Cyber Monday, and 70% still went to stores
-
-The National Retail Federation counted 219.7 million US shoppers over the five days from Thanksgiving to Cyber Monday, up from 202.9 million last year and about 20% above its own mid-November forecast. 154.3 million shopped in stores and 132 million online; average holiday spend per person was $346.73, the highest since 2019.
-
-Sources: [fashionunited.com](https://fashionunited.com/news/retail/us-thanksgiving-weekend-shopping-hits-record-219-7-million-consumers/2026120276094)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-02
-
-_Note: Published 2 Dec, after last night's digest window had been searched; not covered before._
-
-### 10. Uniqlo plans nine new US stores in 2027, taking its American network past 100
-
-Fast Retailing's Uniqlo will open nine US stores in 2027: three around Atlanta, two in Portland, Oregon, one each in Austin and San Antonio, and two in California, including a flagship at The Americana at Brand in Glendale. That takes it to more than 100 US locations.
-
-Sources: [fashionunited.com](https://fashionunited.com/news/retail/uniqlo-to-open-nine-us-stores-in-2027-as-expansion-continues/2026120276090)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-02
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-04
 
 ## Brands, launches & deals
 
-### 3. Update: Levi's CEO Michelle Gass confirms the Saint Laurent 501 collaboration, coming soon to 50 Saint Laurent stores
+### 1. Dior takes Jonathan Anderson's pre-fall 2027 show to Trinity College Dublin's Long Room, a collection built on Irish craft
 
-Speaking at BoF VOICES on 2 December, Levi's CEO Michelle Gass confirmed the Saint Laurent collaboration first seen in leaked images on X in late November. Per Complex, it reworks the 1970s 501, with a slightly more tapered ankle, in light, indigo and black washes, and will be sold in only 50 Saint Laurent stores worldwide. She said it is coming "soon" after a couple of years in development; no date or price was given.
+On 4 December Jonathan Anderson showed Dior's co-ed pre-fall 2027 collection in the Long Room of Trinity College Dublin's Old Library, his first Dior show in Ireland. WWD and Who What Wear describe a 'celebration of Irish craft': Donegal tweed (including a Bar Jacket dress), locally made Carrickmacross lace and Irish crochet, toile de Jouy traced back to the 18th-century Irish printer Francis Nixon, and references to Carmel Snow and Sybil Connolly. Accessories included rabbit-motif minaudières, Cigale bags, fishnet-textured pumps and heeled thong sandals. Dior also made a donation to the library's restoration, Anderson posted a 'Dear Dublin' letter as a city-centre billboard, and pubs held watch parties.
 
-Sources: [complex.com](https://www.complex.com/style/a/jaelaniturnerwilliams/levis-saint-laurent-501-collab-michelle-gass) · [hypebeast.com](https://hypebeast.com/2026/12/levis-saint-laurent-collab-confirmed-michelle-gass-bof-voices)
+**Why it matters for On-Model/PiktID:** Craft-heavy textiles (tweed, lace, crochet) are exactly where generated product imagery tends to fail; a good stress test to show On-Model's fabric fidelity.
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-03 · **Update**
+Image (link only, link only, runway model (recognisable person): green Donegal-style tweed double-breasted coat dress): [view image](https://wwd.com/wp-content/uploads/2026/12/dior-pre-fall-2027-rtw-GG-01.jpg)
 
-_Note: Update to the 23 Nov item on the leaked images. Also reported by FashionNetwork, MR Magazine and LA Mag (not opened)._
+Sources: [wwd.com](https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/) · [whowhatwear.com](https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review) · [irishexaminer.com](https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41942859.html) · [x.com](https://x.com/StreetFashion01/status/2128900545163165703) · [x.com](https://x.com/BBCWorld/status/2128913279367995659)
 
-### 4. Chanel's Métiers d'art 2027 show: Matthieu Blazy takes 75 looks to Rome's Palazzo Farnese
+Influence score: 9/10 · Engagement seen: x outlander magazine post: views 111,469, likes 1,912, reposts 280; x bbc world post: views 61,750, likes 47; x the cut post: views 25,360, likes 283; tiktok: Vogue, The Cut, GQ Italia, Vanity Fair Italia, Paris Match and RTÉ Lifestyle all posted show videos within ~10 h (view counts not shown) · Published: 2026-12-04
 
-Chanel showed its Métiers d'art 2027 collection on 2 December in the galleries of the Palazzo Farnese, the French Embassy in Rome, days after Blazy was named Designer of the Year at the Fashion Awards. Numéro describes 75 looks built around Roman references: marble-veined Lesage tweeds, a jacket reproducing the Pompeii dog mosaic, putti embroideries, a lemon-motif skirt suit by Atelier Montex and feathered hats by Maison Michel, opening with a slit little black dress and closing on three floral dresses. The show is the annual showcase for Chanel's in-house craft ateliers.
+### 4. Authentic Brands Group is in exclusive talks to buy True Religion in a deal valued at $800M-$1B
 
-Sources: [numero.com](https://numero.com/en/fashion/fashion-week-en/chanel-metiers-dart-show-2026-matthieu-blazy-rome/) · [hypebeast.com](https://hypebeast.com/2026/12/chanel-tribute-eternal-city-metiers-dart-2027-show-rome-runway-collection)
+WWD reports, citing sources, that Authentic Brands Group and True Religion are in exclusive negotiations, with JPMorgan and Cascadia Capital advising and a deal possible in January. True Religion reportedly makes about $550M in revenue and $150M EBITDA; it is controlled by Acon Investments and SB360 Capital Partners. Authentic would buy the IP and line up an operating partner, its usual model; it owns 50+ brands including Reebok, Champion and Brooks Brothers and bought O'Neill last week. Neither company commented.
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-03
+**Why it matters for On-Model/PiktID:** Brand-licensing models multiply the number of licensees producing imagery for one brand; consistent on-model content across partners is a recurring need.
 
-_Note: Runway images show recognisable models: link-only at most, but none linked tonight because the browser was offline and no image could be viewed. Hypebeast and BoF reviews seen as headlines only._
+Sources: [wwd.com](https://wwd.com/business-news/mergers-acquisitions/authentic-brands-group-purchase-true-religion-michael-buckley-1239480618/)
 
-### 7. Studio Nicholson sells its first outside stake to 1686 Partners, the investment firm of Chanel co-owner David Wertheimer
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-04
 
-London label Studio Nicholson has sold a minority stake to 1686 Partners, the Luxembourg-based firm founded by David Wertheimer, on undisclosed terms (first reported by WWD). The money will fund New York and Paris flagships due in the first half of 2027, refits of UK and Asian stores, more product and runway spending and new categories such as knitwear and laser-treated Italian denim. Founder Nick Wakeman and CEO Mark Suddards stay in charge.
+### 8. Allbirds owner American Exchange Group buys Toms in a joint venture with Iconix
 
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners) · [wwd.com](https://wwd.com/business-news/business-features/studio-nicholson-creative-retail-investment-1686-partners-1239472369/)
+American Exchange Group, which owns Allbirds, has acquired Toms through a brand-management joint venture with Iconix, announced on 2 December; CEO Alen Mamrout says the partnership will take the footwear brand into new categories and markets. Toms, which dropped its one-for-one giving model in 2019 and was handed to creditors that year, had about 130 staff at the end of fiscal 2025. Terms were not disclosed.
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-03
-
-_Note: WWD original not opened (automated fetch refused); facts from Hypebeast's write-up._
-
-### 11. Collab drops: Stüssy x CDG 12-piece capsule, Cecilie Bahnsen x Alpha Industries MA-1, Supreme x Virgil Abloh Foundation box logo, Lily Allen x Aries, Martine Rose x Nike MR Trax
-
-Hypebeast lists several new collaborations: Stüssy and CDG COMME des GARÇONS reunite for a 12-piece capsule; Cecilie Bahnsen's second Alpha Industries collab puts hybrid tea roses on the MA-1 bomber (out 7 December on ceciliebahnsen.com, per Nylon); Supreme and the Virgil Abloh Foundation release a Pan-African box-logo sweatshirt; and Lily Allen and Aries offer a head-to-toe fleece capsule. Nylon also notes the return of the Martine Rose x Nike MR Trax SP sneaker, a J.Crew x Timex watch pair and JW Anderson's new Anchor sneaker.
-
-Sources: [hypebeast.com](https://hypebeast.com/tags/fashion) · [nylon.com](https://www.nylon.com/fashion/fashion-news-dec-3-2026)
+Sources: [retaildive.com](https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/)
 
 Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-03
 
-_Note: Hypebeast items seen as headlines on its listing page; Bahnsen and Martine Rose details from Nylon._
+### 9. Drops: Kith x Birkenstock shearling clogs for Kithmas, BAPE and HUF Doctor Doom capsules, Carhartt WIP holiday
+
+Kith and Birkenstock released the Boston Woven Shearling (suede with hand-braided nubuck, marking the Boston's 50th year) and a new Amsterdam Shearling slip-on in Mink, Black and Rabbit Gray on 4 December for Kithmas (WWD). BAPE and HUF both launched Avengers: Doomsday capsules around Doctor Doom: BAPE with green COLOR CAMO and a silver BAPE STA, HUF with studded hoodies and blind-bag skate decks at $4-$130 (Hypebeast). Carhartt WIP's Holiday 2026 collection leads with an insulated Dearborn Canvas Santa Fe Cold Jacket.
+
+**Why it matters for On-Model/PiktID:** Holiday collab drops need fast, consistent product and on-figure imagery across several retailers' sites.
+
+![Drops: Kith x Birkenstock shearling clogs for Kithmas, BAPE and HUF Doctor Doom capsules, Carhartt WIP holiday](images/2026/12-05/kith-birkenstock-shearling-clogs.jpg)
+
+[Full resolution](https://drive.google.com/file/d/1Gpc5b-vsvnpQWrJyqQv1jtBAujURncTN/view?usp=drivesdk) · image source: [wwd.com](https://wwd.com/wp-content/uploads/2026/12/Kith.jpg) (internal reference only)
+
+Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/birkenstock-kith-collaboration-details-boston-amsterdam-1239482142/) · [hypebeast.com](https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-a-bathing-ape-bape-collaboration-collection-release-info) · [hypebeast.com](https://hypebeast.com/2026/12/huf-marvel-avengers-doomsday-collaboration-release-info) · [hypebeast.com](https://hypebeast.com/2026/12/carhartt-wip-bridges-peak-winter-and-early-spring-with-its-holiday-2026-collection)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-04
 
 ## Celebrity & red carpet
 
-### 1. Dune: Part Three LA premiere: Zendaya wears two Duran Lantink for Jean Paul Gaultier looks; Pugh in Thom Browne, Taylor-Joy in Margiela Artisanal, Chalamet in pale pink Gucci
+### 2. Sabrina Carpenter's first front row as Dior global ambassador: cable knit, wine hot pants and fishnet-effect boots in Dublin
 
-The world premiere of Dune: Part Three took place on 2 December at the TCL Chinese Theatre in Los Angeles. Zendaya, styled by Law Roach, arrived in a desert-grey, floor-length robe by Duran Lantink for Jean Paul Gaultier, based on a Gaultier spring 1999 couture look and fronted with oversized mirror medallions, then changed into a skintight green full-body suit printed with mechanical parts, with cut-out trouser layers and a structured hood, nodding to the film's stillsuits; Chopard diamonds with both. Florence Pugh wore custom Thom Browne, Anya Taylor-Joy Maison Margiela Artisanal, Timothée Chalamet pale pink Gucci and Ida Brooke Christopher Esber. The film opens on 18 December, so more press-tour looks are coming.
+Carpenter, named a Dior global ambassador on 2 December, wore a Dior fall 2027 look to the Dublin show: a white cable-knit sweater over an ivory pussy-bow blouse, wine-coloured hot pants, neutral over-the-knee boots with a fishnet-like mesh and high heels, a wide retro white headband and a fringed Dior monogram hobo bag (USA Today via Yahoo; Who What Wear compares the knit to Billy Crystal's in When Harry Met Sally). Front-row guests also included Josh O'Connor (in a shamrock sweater, per Who What Wear), Mia Goth, Ruth Negga, Sharon Horgan, Greta Lee, Cailee Spaeny, Drew Starkey, Ruth Wilson and Luca Guadagnino. Her arrival was the most-shared moment of the show on X and TikTok.
 
-Sources: [wmagazine.com](https://www.wmagazine.com/fashion/zendaya-dune-premiere-mirror-dress-jean-paul-gaultier) · [tomandlorenzo.com](https://tomandlorenzo.com/2026/12/red-carpet-rundown-dune-part-three-los-angeles-premiere/) · [nylon.com](https://www.nylon.com/fashion/fashion-news-dec-3-2026)
+Sources: [yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-makes-case-hot-190651032.html) · [whowhatwear.com](https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review) · [wwd.com](https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/) · [x.com](https://x.com/carpenterfiles/status/2128903676559515770) · [tiktok.com](https://www.tiktok.com/@voguemagazine/video/7715499137965247758)
 
-Influence score: 9/10 · Engagement seen: none visible · Published: 2026-12-03
+Influence score: 8/10 · Engagement seen: x carpenterfiles post: views 293,131, likes 15,193, reposts 1,438; x 21metgala post: views 253K, likes 10K, reposts 2K; x dior josh oconnor post: views 22K, likes 599; tiktok: Vogue, Gala, Vogue Italia, RTÉ Lifestyle posts within ~10 h (view counts not shown) · Published: 2026-12-04
 
-_Note: Public figures: no image or image link. Covered by W, Tom + Lorenzo, Nylon, WWD, HollywoodLife and others (WWD not opened)._
+## Social trends (X/TikTok)
+
+### 10. TikTok's trending Beauty & Style posts lean on craft and fashion history: a 235-hour embroidered tank, a Lego-and-Ikea-bag outfit
+
+In TikTok Studio's Inspiration > Trending list (Beauty & Style, all regions) tonight, the fashion posts were mostly about making and history: a leopard tank top said to take 235 hours of tambour embroidery (1.4M views, 289K likes), a creator building an awards outfit from Lego and Ikea bags (1.3M, 160K), a Victorian-fashion explainer (3M, 198K), a crochet bag from leftover yarn (938K, 32K) and 'fashion police' at Le Bal des Débutantes 2026 (750K, 53K). A CNN post on UNESCO listing Thailand's Chud Thai national dress drew 1M views. These are trending posts, not search keywords; claims in the posts weren't checked.
+
+**Why it matters for On-Model/PiktID:** Process and craft stories drive attention on TikTok; behind-the-scenes 'how this image was made' content could suit On-Model's channels.
+
+Sources: [tiktok.com](https://www.tiktok.com/tiktokstudio/inspiration)
+
+Influence score: 4/10 · Engagement seen: embroidered leopard tank: views 1.4M, likes 289K; lego ikea outfit: views 1.3M, likes 160K; victorian fashion: views 3M, likes 198K; chud thai unesco cnn: views 1M, likes 148K · Published: 2026-12-05 · unverified social claim
 
 ## TikTok search insights
 
-Not available tonight: the browser MCP couldn't reach TikTok (home proxy offline), so neither Creator Search Insights nor the TikTok Studio Inspiration stand-in could be checked.
+Creator Search Insights didn't appear for the signed-in desktop account (no official banner in search results, nothing in the sidebar, Studio Inspiration still has only Trending / Recommended / My inspiration). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**. No content-gap data.
 
-**Gap On-Model content could fill:** not assessed without TikTok data; "how AI shopping assistants pick products" explainers (Salesforce, Macy's, Ulta) are a theme worth checking next run.
+- 235-hour tambour-embroidered leopard tank top: 1.4M views, 289K likes
+- Outfit made from Lego and Ikea bags (episode 3): 1.3M views, 160K likes
+- Victorian fashion: split drawers explainer: 3M views, 198K likes
+- UNESCO adds Chud Thai national dress (CNN): 1M views, 148K likes
+- Crochet bag from leftover yarn: 938K views, 32K likes
+- Fashion police at Le Bal des Débutantes 2026: 750K views, 53K likes
+- Nike mystery box: 471K views, 8.5K likes
+
+**Gap On-Model content could fill:** craft and process videos trend; a short 'flat-lay to on-model in one take' process clip of a knit or lace piece would fit that format.
 
 ## Sources checked
 
-- x.com: not checked (browser MCP's home proxy offline: ERR_PROXY_CONNECTION_FAILED)
-- tiktok.com: not checked (same proxy error, retried once)
-- TikTok Creator Search Insights: not checked (browser offline); no TikTok Studio stand-in either
-- theinterline.com (Dec 3: Interline x Trasix partner piece on connected product data; podcast with creator Hannah Wilson; nothing newsworthy enough to rank)
-- fashionunited.com (just-in listing; American Eagle, NRF, Uniqlo articles)
-- salesforce.com (Cyber Week press release), pymnts.com (Ulta), modernretail.co (homepage, Macy's; Aerie headline)
-- complex.com (Levi's x Saint Laurent), hypebeast.com (fashion listing, Studio Nicholson)
-- numero.com (Chanel Métiers d'art), wmagazine.com, tomandlorenzo.com, nylon.com (Dune premiere, drops)
-- fashionweekdaily.com (December campaigns: Abercrombie, Moncler Grenoble, Dsquared2, Mackage; no AI use stated)
-- Refused automated fetch: wwd.com, businessoffashion.com articles, drapersonline.com, cnbc.com, hauteliving.com, fashionnetwork.com
-- Web searches: Vogue Business, Retail Dive, Just Style, Sourcing Journal, TechCrunch, Shein/Temu, virtual try-on, AI fashion imagery, funding (nothing new in window beyond the above)
-- Images: none stored or linked (browser offline, so no image could be viewed or fetched); Drive folder reachable, no upload needed, no day folder created
-- Left out: Nylon's 'cummerbund is the accessory of 2026' trend piece (light), December campaign round-up (no news angle), TEXTUR 1 and EU AI Act (covered 3 Dec, no new development)
+- x.com: signed in (as @call_davide); Explore/trending (Italy, no fashion topics), searches: fashion news, red carpet, AI fashion/virtual try-on/AI models, fashion week, fashion min_faves:2000, Dior Dublin (Top), Dior Trinity (Latest), fashion tech/AI (Latest), ecommerce fashion AI, Actors Night ELLE
+- tiktok.com: signed in; searches: fashion news, dior dublin, sabrina carpenter dior, red carpet outfit, AI fashion, virtual try on (search cards showed no view counts); no screen-time screen
+- TikTok Creator Search Insights: not found (no official 'View' banner in search results for 'Creator Search Insights'; Studio Inspiration still only Trending / Recommended / My inspiration); used Studio Inspiration > Trending > Beauty & Style stand-in
+- theinterline.com (homepage: nothing new since 3 Dec; Week 49 pieces already seen)
+- businessoffashion.com (homepage; Paul Smith estate story is 3 Dec, LV CEO 30 Nov, outside window), voguebusiness.com/vogue.com (homepage, celebrity style), wwd.com (homepage, Dior review, True Religion, Kith x Birkenstock), sourcingjournal (Gap/Devin column)
+- retaildive.com (apparel topic: Adore Me, Toms), modernretail.co, just-style.com (homepage), cnbc.com (Nike/Moody's), hypebeast.com (fashion listing), highsnobiety.com (no links rendered), techcrunch.com (fashion tag: nothing new), fashionunited.com (listing didn't render)
+- whowhatwear.com, yahoo.com/USA Today (Sabrina Carpenter look), irishexaminer.com, digitalfashionacademy.com (Week 49 press review), retailslop.substack.com (4 Dec roundup), agilebrandguide.com
+- Not opened: montrealgazette.com original on SSENSE (seen via beloud.com and wisevoter.com), businessoffashion.com Vinted article (fetch failed; Vinted €16bn talks left out as unverified/undated), menafn.com Profound press release (fetch not approved; item dropped)
+- Drive: reachable; created 2026/12-05 and uploaded 1 image (Kith x Birkenstock product shot)
+- Left out: Martine Rose at Balenciaga (TikTok 'breaking' post, but appointment dates from 6 Nov), Lectra discount data (2 Dec), Louis Vuitton CEO (30 Nov), Paul Smith estate pledge (3 Dec), Actors Night by ELLE red carpet (no news write-up opened), DRESSX x Rakuten (3 Dec company release)
 
 ## Possible LinkedIn angles
 
-- One in four Cyber Week dollars went through AI: when an agent picks the product, your product images and data are the shop window.
-- Macy's is preparing for the "agentic era" and Ulta sells inside ChatGPT: what fashion brands should fix in their catalogues before the next peak.
-- Zendaya's Dune looks show costume-led "method dressing" still drives attention; consistent, story-led product imagery does the same job online.
+- Dior's Dublin show was a love letter to tweed, lace and crochet: the textures that expose bad AI product imagery fastest.
+- SSENSE reportedly paused AI product images: the lesson isn't 'no AI', it's 'no AI without garment-accurate QA'.
+- Gap now uses an AI agent to fix checkout bugs at peak; content production is the next part of the retail stack where agents earn their keep.

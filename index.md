@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-05](digests/2026/2026-12-05.md) – Dior takes Jonathan Anderson's pre-fall 2027 show to Trinity College Dublin's Long Room, a collection built on Irish craft · [Drive images](https://drive.google.com/drive/folders/1s-EwQeR-TywK09FHSaTsZ0KoLhPQbTar)
 - [2026-12-04](digests/2026/2026-12-04.md) – Dune: Part Three LA premiere: Zendaya wears two Duran Lantink for Jean Paul Gaultier looks; Pugh in Thom Browne, Taylor-Joy in Margiela Artisanal, Chalamet in pale pink Gucci (no Drive images this day)
 - [2026-12-03](digests/2026/2026-12-03.md) – Black Forest Labs and Graswald AI launch TEXTUR 1, an image model built for on-model fashion imagery (no Drive images this day)
 - [2026-12-02](digests/2026/2026-12-02.md) – Kering names Margiela's Virginia Burlina creative director of Alexander McQueen (no Drive images this day)

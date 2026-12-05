@@ -1,0 +1,472 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T04:20:00+01:00",
+  "drive_day_folder_url": "https://drive.google.com/drive/folders/1s-EwQeR-TywK09FHSaTsZ0KoLhPQbTar",
+  "sources_checked": [
+    "x.com: signed in (as @call_davide); Explore/trending (Italy, no fashion topics), searches: fashion news, red carpet, AI fashion/virtual try-on/AI models, fashion week, fashion min_faves:2000, Dior Dublin (Top), Dior Trinity (Latest), fashion tech/AI (Latest), ecommerce fashion AI, Actors Night ELLE",
+    "tiktok.com: signed in; searches: fashion news, dior dublin, sabrina carpenter dior, red carpet outfit, AI fashion, virtual try on (search cards showed no view counts); no screen-time screen",
+    "TikTok Creator Search Insights: not found (no official 'View' banner in search results for 'Creator Search Insights'; Studio Inspiration still only Trending / Recommended / My inspiration); used Studio Inspiration > Trending > Beauty & Style stand-in",
+    "theinterline.com (homepage: nothing new since 3 Dec; Week 49 pieces already seen)",
+    "businessoffashion.com (homepage; Paul Smith estate story is 3 Dec, LV CEO 30 Nov, outside window), voguebusiness.com/vogue.com (homepage, celebrity style), wwd.com (homepage, Dior review, True Religion, Kith x Birkenstock), sourcingjournal (Gap/Devin column)",
+    "retaildive.com (apparel topic: Adore Me, Toms), modernretail.co, just-style.com (homepage), cnbc.com (Nike/Moody's), hypebeast.com (fashion listing), highsnobiety.com (no links rendered), techcrunch.com (fashion tag: nothing new), fashionunited.com (listing didn't render)",
+    "whowhatwear.com, yahoo.com/USA Today (Sabrina Carpenter look), irishexaminer.com, digitalfashionacademy.com (Week 49 press review), retailslop.substack.com (4 Dec roundup), agilebrandguide.com",
+    "Not opened: montrealgazette.com original on SSENSE (seen via beloud.com and wisevoter.com), businessoffashion.com Vinted article (fetch failed; Vinted €16bn talks left out as unverified/undated), menafn.com Profound press release (fetch not approved; item dropped)",
+    "Drive: reachable; created 2026/12-05 and uploaded 1 image (Kith x Birkenstock product shot)",
+    "Left out: Martine Rose at Balenciaga (TikTok 'breaking' post, but appointment dates from 6 Nov), Lectra discount data (2 Dec), Louis Vuitton CEO (30 Nov), Paul Smith estate pledge (3 Dec), Actors Night by ELLE red carpet (no news write-up opened), DRESSX x Rakuten (3 Dec company release)"
+  ],
+  "tiktok_search_insights": {
+    "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords; Creator Search Insights not available on the signed-in desktop account",
+    "trending_keywords": [
+      {
+        "keyword": "235-hour tambour-embroidered leopard tank top",
+        "category": "Beauty & Style (couture/sewing)",
+        "metric": "1.4M views, 289K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      },
+      {
+        "keyword": "Outfit made from Lego and Ikea bags (episode 3)",
+        "category": "Beauty & Style (DIY fashion)",
+        "metric": "1.3M views, 160K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      },
+      {
+        "keyword": "Victorian fashion: split drawers explainer",
+        "category": "Beauty & Style (fashion history)",
+        "metric": "3M views, 198K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      },
+      {
+        "keyword": "UNESCO adds Chud Thai national dress (CNN)",
+        "category": "Beauty & Style (culture)",
+        "metric": "1M views, 148K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      },
+      {
+        "keyword": "Crochet bag from leftover yarn",
+        "category": "Beauty & Style (knitting/crochet)",
+        "metric": "938K views, 32K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      },
+      {
+        "keyword": "Fashion police at Le Bal des Débutantes 2026",
+        "category": "Beauty & Style (couture)",
+        "metric": "750K views, 53K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      },
+      {
+        "keyword": "Nike mystery box",
+        "category": "Beauty & Style (sneakers)",
+        "metric": "471K views, 8.5K likes",
+        "source": "TikTok Studio Inspiration trending post"
+      }
+    ],
+    "content_gaps": []
+  },
+  "items": [
+    {
+      "id": "2026-12-05-dior-pre-fall-2027-dublin",
+      "rank": 1,
+      "category": "Brands, launches & deals",
+      "headline": "Dior takes Jonathan Anderson's pre-fall 2027 show to Trinity College Dublin's Long Room, a collection built on Irish craft",
+      "summary": "On 4 December Jonathan Anderson showed Dior's co-ed pre-fall 2027 collection in the Long Room of Trinity College Dublin's Old Library, his first Dior show in Ireland. WWD and Who What Wear describe a 'celebration of Irish craft': Donegal tweed (including a Bar Jacket dress), locally made Carrickmacross lace and Irish crochet, toile de Jouy traced back to the 18th-century Irish printer Francis Nixon, and references to Carmel Snow and Sybil Connolly. Accessories included rabbit-motif minaudières, Cigale bags, fishnet-textured pumps and heeled thong sandals. Dior also made a donation to the library's restoration, Anderson posted a 'Dear Dublin' letter as a city-centre billboard, and pubs held watch parties.",
+      "why_it_matters": "Craft-heavy textiles (tweed, lace, crochet) are exactly where generated product imagery tends to fail; a good stress test to show On-Model's fabric fidelity.",
+      "influence_score": 9,
+      "engagement": {
+        "x_outlander_magazine_post": {
+          "views": 111469,
+          "likes": 1912,
+          "reposts": 280
+        },
+        "x_bbc_world_post": {
+          "views": 61750,
+          "likes": 47
+        },
+        "x_the_cut_post": {
+          "views": 25360,
+          "likes": 283
+        },
+        "tiktok": "Vogue, The Cut, GQ Italia, Vanity Fair Italia, Paris Match and RTÉ Lifestyle all posted show videos within ~10 h (view counts not shown)"
+      },
+      "entities": {
+        "brands": [
+          "Dior"
+        ],
+        "people": [
+          "Jonathan Anderson",
+          "Delphine Arnault"
+        ],
+        "companies": [
+          "LVMH",
+          "Christian Dior Couture"
+        ],
+        "events": [
+          "Dior Pre-Fall 2027 show, Trinity College Dublin"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/",
+        "https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review",
+        "https://www.irishexaminer.com/lifestyle/fashionandbeauty/arid-41942859.html",
+        "https://x.com/StreetFashion01/status/2128900545163165703",
+        "https://x.com/BBCWorld/status/2128913279367995659"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/dior-pre-fall-2027-rtw-GG-01.jpg",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/dior-pre-fall-2027-rtw-GG-01.jpg",
+        "width": 1332,
+        "height": 2000,
+        "bytes": null
+      },
+      "published_at": "2026-12-04T22:19:00Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-sabrina-carpenter-dior-dublin",
+      "rank": 2,
+      "category": "Celebrity & red carpet",
+      "headline": "Sabrina Carpenter's first front row as Dior global ambassador: cable knit, wine hot pants and fishnet-effect boots in Dublin",
+      "summary": "Carpenter, named a Dior global ambassador on 2 December, wore a Dior fall 2027 look to the Dublin show: a white cable-knit sweater over an ivory pussy-bow blouse, wine-coloured hot pants, neutral over-the-knee boots with a fishnet-like mesh and high heels, a wide retro white headband and a fringed Dior monogram hobo bag (USA Today via Yahoo; Who What Wear compares the knit to Billy Crystal's in When Harry Met Sally). Front-row guests also included Josh O'Connor (in a shamrock sweater, per Who What Wear), Mia Goth, Ruth Negga, Sharon Horgan, Greta Lee, Cailee Spaeny, Drew Starkey, Ruth Wilson and Luca Guadagnino. Her arrival was the most-shared moment of the show on X and TikTok.",
+      "why_it_matters": null,
+      "influence_score": 8,
+      "engagement": {
+        "x_carpenterfiles_post": {
+          "views": 293131,
+          "likes": 15193,
+          "reposts": 1438
+        },
+        "x_21metgala_post": {
+          "views": "253K",
+          "likes": "10K",
+          "reposts": "2K"
+        },
+        "x_dior_josh_oconnor_post": {
+          "views": "22K",
+          "likes": 599
+        },
+        "tiktok": "Vogue, Gala, Vogue Italia, RTÉ Lifestyle posts within ~10 h (view counts not shown)"
+      },
+      "entities": {
+        "brands": [
+          "Dior"
+        ],
+        "people": [
+          "Sabrina Carpenter",
+          "Josh O'Connor",
+          "Mia Goth",
+          "Ruth Negga",
+          "Sharon Horgan",
+          "Greta Lee",
+          "Cailee Spaeny",
+          "Luca Guadagnino"
+        ],
+        "companies": [],
+        "events": [
+          "Dior Pre-Fall 2027 show, Trinity College Dublin"
+        ]
+      },
+      "source_urls": [
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-makes-case-hot-190651032.html",
+        "https://www.whowhatwear.com/fashion/runway/dior-pre-fall-27-review",
+        "https://wwd.com/runway/pre-fall-2027/paris/christian-dior/review/",
+        "https://x.com/carpenterfiles/status/2128903676559515770",
+        "https://www.tiktok.com/@voguemagazine/video/7715499137965247758"
+      ],
+      "image": null,
+      "published_at": "2026-12-04",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-ssense-pauses-ai-imagery",
+      "rank": 3,
+      "category": "Fashion tech & AI",
+      "headline": "Update: SSENSE has reportedly paused AI-generated images in its product listings after designer complaints",
+      "summary": "The Montreal Gazette reports, as republished by Beloud and summarised by WiseVoter on 3-4 December, that SSENSE paused AI-generated images in product listings in mid-November, a day after designers such as Reese Cooper and Sage Toda-Nation publicly flagged distorted products (an oversized hook, flipped embroidery, trousers shortened to capris). No new SSENSE statement is quoted; the retailer has previously said it tightened quality controls and is moving to virtual try-on. We could not open the Gazette original, so the pause is second-hand.",
+      "why_it_matters": "The clearest market signal yet that inaccurate generative product images get pulled; garment fidelity and QA are the selling point, not volume.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "SSENSE",
+          "RCOS"
+        ],
+        "people": [
+          "Reese Cooper",
+          "Sage Toda-Nation"
+        ],
+        "companies": [
+          "SSENSE"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.beloud.com/news/150688250",
+        "https://wisevoter.com/world/2026/12/04/ssense-pauses-ai-product-imagery-designer-complaints"
+      ],
+      "image": null,
+      "published_at": "2026-12-04",
+      "verified": false,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-05-authentic-true-religion",
+      "rank": 4,
+      "category": "Brands, launches & deals",
+      "headline": "Authentic Brands Group is in exclusive talks to buy True Religion in a deal valued at $800M-$1B",
+      "summary": "WWD reports, citing sources, that Authentic Brands Group and True Religion are in exclusive negotiations, with JPMorgan and Cascadia Capital advising and a deal possible in January. True Religion reportedly makes about $550M in revenue and $150M EBITDA; it is controlled by Acon Investments and SB360 Capital Partners. Authentic would buy the IP and line up an operating partner, its usual model; it owns 50+ brands including Reebok, Champion and Brooks Brothers and bought O'Neill last week. Neither company commented.",
+      "why_it_matters": "Brand-licensing models multiply the number of licensees producing imagery for one brand; consistent on-model content across partners is a recurring need.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "True Religion",
+          "Reebok",
+          "Champion",
+          "Brooks Brothers",
+          "O'Neill"
+        ],
+        "people": [],
+        "companies": [
+          "Authentic Brands Group",
+          "Acon Investments",
+          "SB360 Capital Partners",
+          "JPMorgan Chase",
+          "Cascadia Capital"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/business-news/mergers-acquisitions/authentic-brands-group-purchase-true-religion-michael-buckley-1239480618/"
+      ],
+      "image": null,
+      "published_at": "2026-12-04T16:38:31Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-moodys-downgrades-nike",
+      "rank": 5,
+      "category": "E-commerce & retail business",
+      "headline": "Moody's downgrades Nike to A3 with a negative outlook, expecting revenue and earnings to fall in fiscal 2027 and 2028",
+      "summary": "Moody's cut Nike's senior unsecured rating one notch to A3 (commercial paper to Prime-2) on 3 December and kept a negative outlook, saying the turnaround will take longer. It projects revenue and earnings declines in fiscal 2027 and 2028 as Nike cuts supply of big Sportswear franchises and resets digital distribution in Greater China, and expects free cash flow after dividends to stay negative by roughly $0.8-1.2B a year through fiscal 2029. It credits progress in performance product and wholesale relationships.",
+      "why_it_matters": null,
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Nike"
+        ],
+        "people": [],
+        "companies": [
+          "Nike",
+          "Moody's"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html"
+      ],
+      "image": null,
+      "published_at": "2026-12-04T02:48:30Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-gap-devin-ai-agent",
+      "rank": 6,
+      "category": "Fashion tech & AI",
+      "headline": "Gap Inc. uses Cognition's Devin AI agent to find and fix e-commerce bugs during peak trading",
+      "summary": "Sourcing Journal's AI column details how Gap Inc. uses Devin, an AI software-engineering agent from Cognition, to scan its sites for bugs, trace root causes and propose tested code fixes that engineers review and publish, across inventory, discovery, payment and checkout. Gap says issues that took days are now fixed much faster and estimates it has recovered millions in otherwise lost sales; at its 2025 holiday peak it processed more than 1,500 orders a minute. The column also notes N Brown (JD Williams, Simply Be) picking India's Fynd for workflow automation.",
+      "why_it_matters": "Large apparel retailers are now putting AI agents into production behind the storefront, which makes buying AI for content production an easier sell.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Gap",
+          "JD Williams",
+          "Simply Be"
+        ],
+        "people": [
+          "Sven Gerjets"
+        ],
+        "companies": [
+          "Gap Inc.",
+          "Cognition",
+          "Fynd",
+          "N Brown"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/sourcing-journal/industry-news/gap-devin-ai-agent-fynd-samsung-1239479059/"
+      ],
+      "image": null,
+      "published_at": "2026-12-04T15:12:00Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-victorias-secret-adore-me",
+      "rank": 7,
+      "category": "E-commerce & retail business",
+      "headline": "Victoria's Secret raises its outlook on an 11% Q3 sales jump and will shut DTC lingerie brand Adore Me",
+      "summary": "Victoria's Secret & Co. reported Q3 net sales up 11% to $1.64B with comparable sales up 10%, and now guides to $7.20-7.24B for the year. On the 3 December call it said it will wind down Adore Me (bought four years ago) by mid-2027 rather than sell it, and is reviewing Daily Look, its styling-box service; together they bring in about $160M a year. Retail Dive reads it as another sign that DTC challenger brands have faded.",
+      "why_it_matters": null,
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Victoria's Secret",
+          "Pink",
+          "Adore Me",
+          "Daily Look"
+        ],
+        "people": [
+          "Scott Sekella"
+        ],
+        "companies": [
+          "Victoria's Secret & Co."
+        ],
+        "events": [
+          "Victoria's Secret Q3 2026 results"
+        ]
+      },
+      "source_urls": [
+        "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246/",
+        "https://retailslop.substack.com/p/retail-around-the-world-4-december"
+      ],
+      "image": null,
+      "published_at": "2026-12-04",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-toms-american-exchange-iconix",
+      "rank": 8,
+      "category": "Brands, launches & deals",
+      "headline": "Allbirds owner American Exchange Group buys Toms in a joint venture with Iconix",
+      "summary": "American Exchange Group, which owns Allbirds, has acquired Toms through a brand-management joint venture with Iconix, announced on 2 December; CEO Alen Mamrout says the partnership will take the footwear brand into new categories and markets. Toms, which dropped its one-for-one giving model in 2019 and was handed to creditors that year, had about 130 staff at the end of fiscal 2025. Terms were not disclosed.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Toms",
+          "Allbirds"
+        ],
+        "people": [
+          "Alen Mamrout",
+          "Jessica Alsing"
+        ],
+        "companies": [
+          "American Exchange Group",
+          "Iconix"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268/"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-kith-birkenstock-drops",
+      "rank": 9,
+      "category": "Brands, launches & deals",
+      "headline": "Drops: Kith x Birkenstock shearling clogs for Kithmas, BAPE and HUF Doctor Doom capsules, Carhartt WIP holiday",
+      "summary": "Kith and Birkenstock released the Boston Woven Shearling (suede with hand-braided nubuck, marking the Boston's 50th year) and a new Amsterdam Shearling slip-on in Mink, Black and Rabbit Gray on 4 December for Kithmas (WWD). BAPE and HUF both launched Avengers: Doomsday capsules around Doctor Doom: BAPE with green COLOR CAMO and a silver BAPE STA, HUF with studded hoodies and blind-bag skate decks at $4-$130 (Hypebeast). Carhartt WIP's Holiday 2026 collection leads with an insulated Dearborn Canvas Santa Fe Cold Jacket.",
+      "why_it_matters": "Holiday collab drops need fast, consistent product and on-figure imagery across several retailers' sites.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Kith",
+          "Birkenstock",
+          "BAPE",
+          "HUF",
+          "Marvel",
+          "Carhartt WIP"
+        ],
+        "people": [],
+        "companies": [],
+        "events": [
+          "Kithmas 2026"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-kith-collaboration-details-boston-amsterdam-1239482142/",
+        "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-a-bathing-ape-bape-collaboration-collection-release-info",
+        "https://hypebeast.com/2026/12/huf-marvel-avengers-doomsday-collaboration-release-info",
+        "https://hypebeast.com/2026/12/carhartt-wip-bridges-peak-winter-and-early-spring-with-its-holiday-2026-collection"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-05/kith-birkenstock-shearling-clogs.jpg",
+        "drive_url": "https://drive.google.com/file/d/1Gpc5b-vsvnpQWrJyqQv1jtBAujURncTN/view?usp=drivesdk",
+        "drive_file_id": "1Gpc5b-vsvnpQWrJyqQv1jtBAujURncTN",
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/Kith.jpg",
+        "image_link": null,
+        "width": 1200,
+        "height": 741,
+        "bytes": 489164
+      },
+      "published_at": "2026-12-04T21:43:09Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-05-tiktok-craft-trending",
+      "rank": 10,
+      "category": "Social trends (X/TikTok)",
+      "headline": "TikTok's trending Beauty & Style posts lean on craft and fashion history: a 235-hour embroidered tank, a Lego-and-Ikea-bag outfit",
+      "summary": "In TikTok Studio's Inspiration > Trending list (Beauty & Style, all regions) tonight, the fashion posts were mostly about making and history: a leopard tank top said to take 235 hours of tambour embroidery (1.4M views, 289K likes), a creator building an awards outfit from Lego and Ikea bags (1.3M, 160K), a Victorian-fashion explainer (3M, 198K), a crochet bag from leftover yarn (938K, 32K) and 'fashion police' at Le Bal des Débutantes 2026 (750K, 53K). A CNN post on UNESCO listing Thailand's Chud Thai national dress drew 1M views. These are trending posts, not search keywords; claims in the posts weren't checked.",
+      "why_it_matters": "Process and craft stories drive attention on TikTok; behind-the-scenes 'how this image was made' content could suit On-Model's channels.",
+      "influence_score": 4,
+      "engagement": {
+        "embroidered_leopard_tank": {
+          "views": "1.4M",
+          "likes": "289K"
+        },
+        "lego_ikea_outfit": {
+          "views": "1.3M",
+          "likes": "160K"
+        },
+        "victorian_fashion": {
+          "views": "3M",
+          "likes": "198K"
+        },
+        "chud_thai_unesco_cnn": {
+          "views": "1M",
+          "likes": "148K"
+        }
+      },
+      "entities": {
+        "brands": [
+          "Lego",
+          "Ikea"
+        ],
+        "people": [],
+        "companies": [
+          "TikTok",
+          "CNN"
+        ],
+        "events": [
+          "Le Bal des Débutantes 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.tiktok.com/tiktokstudio/inspiration"
+      ],
+      "image": null,
+      "published_at": "2026-12-05",
+      "verified": false,
+      "is_update": false
+    }
+  ]
+}
