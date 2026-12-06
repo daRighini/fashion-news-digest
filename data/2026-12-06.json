@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T04:05:00+01:00",
+  "drive_day_folder_url": "https://drive.google.com/drive/folders/19eNZ60octiI-7GV5fxoT_a9sF6k3Glki",
+  "sources_checked": [
+    "x.com: signed in (as @call_davide); Explore/trending (Italy, no fashion topics), home timeline, searches: fashion news, AI fashion/virtual try-on, red carpet, fashion week, fashion tech/AI models, Hitmakers outfits, Art Basel fashion, Vinted/Shein/Zara, fashion min_faves:2000, Zendaya Berlin premiere, Dune Berlin premiere",
+    "tiktok.com: signed in; searches: fashion news, hitmakers brunch, red carpet outfit, dior dublin, AI fashion, virtual try on; no screen-time screen",
+    "TikTok Creator Search Insights: not found (search for 'Creator Search Insights' shows only users/videos, no official 'View' banner; Studio Inspiration still only Trending / Recommended / My inspiration); used Studio Inspiration > Trending > Beauty & Style stand-in",
+    "theinterline.com (homepage: nothing new since 3 Dec)",
+    "businessoffashion.com (news page: Kering/China piece is 3 Dec, paywalled), vogue.com / voguebusiness.com (homepage, celebrity style, Zendaya Berlin), wwd.com (business, technology, Sourcing Journal, Footwear News)",
+    "retaildive.com, modernretail.co, techcrunch.com (fashion tag: nothing new), just-style.com, drapersonline.com (paywalled; headlines and dates only), fashionunited.com/.uk (listings; Gap and Mango articles paywalled), hypebeast.com, complex.com, sneakernews.com, justjared.com, nationthailand.com, retailtechinnovationhub.com",
+    "WebFetch needed approvals unattended, so articles were read in the browser instead",
+    "Images: Drive reachable; created 2026/12-06 and uploaded 1 image (Balun Speedy 01 product shot); 5 link-only images (Zendaya, Cardi B, Lisa, Emma Watson, Moncler campaign models)",
+    "Left out: Mango's Rilly by Mango teen line (4 Dec; Drapers/FashionUnited paywalled, no details readable), Rhone names Simon Kendall president (minor), Kering 'soft luxury' warning (3 Dec, paywalled), Pantone Aqua Splash and McQueen/Burlina (covered 2 Dec), Riyadh Fashion Week Georgina clips (date unclear), TikTok trending repeats from 5 Dec (leopard tank, Lego/Ikea outfit, Chud Thai)"
+  ],
+  "tiktok_search_insights": {
+    "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords",
+    "trending_keywords": [
+      {
+        "keyword": "235-hour tambour-embroidered leopard tank top",
+        "category": "Beauty & Style",
+        "metric": "1.5M views, 291K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Outfit made from Lego and Ikea bags (episode 3)",
+        "category": "Beauty & Style",
+        "metric": "1.7M views, 209K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "UNESCO adds Chud Thai national dress (CNN)",
+        "category": "Beauty & Style",
+        "metric": "1.1M views, 157K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Wedding dress alteration (making a dress bigger)",
+        "category": "Beauty & Style",
+        "metric": "806K views, 73K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Crochet bag from leftover yarn",
+        "category": "Beauty & Style",
+        "metric": "995K views, 34K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "IShowSpeed releasing his own shoe",
+        "category": "Beauty & Style",
+        "metric": "488K views, 48K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Nike mystery box",
+        "category": "Beauty & Style",
+        "metric": "477K views, 8.6K likes",
+        "source": "TikTok Studio Inspiration"
+      }
+    ],
+    "content_gaps": []
+  },
+  "items": [
+    {
+      "id": "2026-12-06-zendaya-mugler-dune-berlin",
+      "category": "Celebrity & red carpet",
+      "headline": "Dune: Part Three Berlin premiere: Zendaya in custom Mugler by Miguel Castro Freitas, Anya Taylor-Joy in archival Gareth Pugh",
+      "summary": "At the Berlin premiere at the Zoo Palast on 5 December, Zendaya wore a custom Mugler gown in sand-toned taupe leather: high neck, a single billowing sleeve, a thigh-high slit and a tubular, metal-supported shoulder structure that curls over the bare shoulder. Mugler creative director Miguel Castro Freitas told Vogue he imagined 'Bob Mackie and Cher lost in the desert'. Stylist Law Roach also put Anya Taylor-Joy in archival Gareth Pugh spring 2013 with Tiffany & Co. jewellery; Florence Pugh attended too. It follows the LA premiere covered on 4 December, where Zendaya wore Jean Paul Gaultier.",
+      "why_it_matters": "Method dressing keeps turning press tours into the most-shared fashion content online; sculpted leather and draping are a good showcase for how accurately generated imagery handles complex garments.",
+      "influence_score": 9,
+      "engagement": {
+        "x_law_roach_zendaya_post": {
+          "views": 102264,
+          "likes": 8888,
+          "reposts": 1157
+        },
+        "x_updatedzendaya_arrival_post": {
+          "views": 837175,
+          "likes": 565,
+          "reposts": 166
+        },
+        "x_filmupdates_anya_taylor_joy_post": {
+          "views": 361647,
+          "likes": 27014,
+          "reposts": 2056
+        },
+        "x_filmupdates_florence_pugh_post": {
+          "views": 241205,
+          "likes": 12433,
+          "reposts": 1044
+        },
+        "x_law_roach_anya_taylor_joy_post": {
+          "views": "83K",
+          "likes": "5.4K",
+          "reposts": 662
+        }
+      },
+      "entities": {
+        "brands": [
+          "Mugler",
+          "Gareth Pugh",
+          "Tiffany & Co.",
+          "Christian Louboutin",
+          "Givenchy"
+        ],
+        "people": [
+          "Zendaya",
+          "Miguel Castro Freitas",
+          "Law Roach",
+          "Anya Taylor-Joy",
+          "Florence Pugh"
+        ],
+        "companies": [],
+        "events": [
+          "Dune: Part Three Berlin premiere"
+        ]
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/zendaya-dune-part-three-berlin-custom-mugler-2026-12-05",
+        "https://x.com/LUXURYLAW/status/2129298919246950870",
+        "https://x.com/LUXURYLAW/status/2129279940931596649",
+        "https://x.com/UpdatedZendaya/status/2129280222889718049",
+        "https://x.com/FilmUpdates/status/2129277577449881960"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://assets.vogue.com/photos/6b147b4269fd6aa6f0319e37/master/w_960,c_limit/2308438564",
+        "image_link": "https://assets.vogue.com/photos/6b147b4269fd6aa6f0319e37/master/w_960,c_limit/2308438564",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-05",
+      "verified": true,
+      "is_update": true,
+      "rank": 1
+    },
+    {
+      "id": "2026-12-06-variety-hitmakers-brunch-looks",
+      "category": "Celebrity & red carpet",
+      "headline": "Variety's 10th Hitmakers Brunch: Cardi B in Chung Thanh Phong, Rosalía in Torishéju, KATSEYE in Rahul Mishra Couture",
+      "summary": "Variety's Hitmakers Brunch at NYA West in Hollywood on 5 December drew a dense carpet of music stars. Per Just Jared: Cardi B (Global Innovator of Hip-Hop, Fashion and Culture) wore Chung Thanh Phong; Rosalía (Masterpiece of the Decade) a Torishéju look with FerriFirenze jewellery; Raye (Hitmaker of the Year) Montsand; Hilary Duff (Generational Icon) Saint Laurent; Kesha a Lily Phellera dress with a Dawid Tomaszewski coat and Louboutins; Sienna Spiro Alaïa with a Tiffany & Co. cuff; KATSEYE's Lara Raj and Megan Skiendiel matching Rahul Mishra Couture. Fan accounts also credit Tinashe in Luar SS27 (not confirmed by an outlet). Olivia Rodrigo took Songwriter of the Year; Justin and Hailey Bieber made a surprise appearance.",
+      "why_it_matters": "Lots of emerging and Global South designers (Chung Thanh Phong, Torishéju, Rahul Mishra) getting a big carpet: the kind of smaller labels that need affordable on-model imagery to convert the attention.",
+      "influence_score": 8,
+      "engagement": {
+        "x_rosalia_update_post": {
+          "views": 13372,
+          "likes": 1048,
+          "reposts": 128
+        },
+        "x_lara_raj_room_post": {
+          "views": 2754,
+          "likes": 112
+        },
+        "x_cardi_b_commentary_post": {
+          "views": 1538,
+          "likes": 102
+        },
+        "tiktok": "ET, Extra, HELLO! Canada, Fashion Bomb Daily and Variety's Tomás Mier posted brunch videos within ~5 h (view counts not shown)"
+      },
+      "entities": {
+        "brands": [
+          "Chung Thanh Phong",
+          "Torishéju",
+          "FerriFirenze",
+          "Montsand",
+          "Saint Laurent",
+          "Lily Phellera",
+          "Dawid Tomaszewski",
+          "Christian Louboutin",
+          "Alaïa",
+          "Tiffany & Co.",
+          "Rahul Mishra",
+          "Luar"
+        ],
+        "people": [
+          "Cardi B",
+          "Rosalía",
+          "Raye",
+          "Hilary Duff",
+          "Kesha",
+          "Sienna Spiro",
+          "Lara Raj",
+          "Megan Skiendiel",
+          "Olivia Rodrigo",
+          "Tinashe"
+        ],
+        "companies": [
+          "Variety",
+          "TikTok"
+        ],
+        "events": [
+          "Variety Hitmakers Brunch 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.justjared.com/2026/12/05/hilary-duff-meets-up-with-kesha-at-varietys-hitmakers-brunch-plus-dozens-more-celebs-in-attendance/",
+        "https://x.com/updaterosalia/status/2129303344716152891",
+        "https://x.com/thelarajroom/status/2129305250075156661",
+        "https://x.com/SinnamonCouture/status/2129388171272360305",
+        "https://www.tiktok.com/@thefashionbombdaily/video/7715916430641810701"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://www.justjared.com/wp-content/uploads/2026/12/variety-hitmakers-brunch-01.jpg",
+        "image_link": "https://www.justjared.com/wp-content/uploads/2026/12/variety-hitmakers-brunch-01.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-05",
+      "verified": true,
+      "is_update": false,
+      "rank": 2
+    },
+    {
+      "id": "2026-12-06-gap-ai-referred-traffic-8x",
+      "category": "Fashion tech & AI",
+      "headline": "Gap Inc.: traffic from AI platforms rose about eightfold over Black Friday weekend, and those shoppers spend 13% more per visit",
+      "summary": "Gap Inc. said visits to its US sites coming from AI-powered platforms rose around eight times year on year over the Black Friday weekend, and that AI-referred shoppers convert better and spend 13% more per visit, according to FashionUnited. Gap stressed that AI-referred visits are still a small share of its total digital traffic. The data covers the group's Old Navy, Gap, Banana Republic and Athleta sites. FashionUnited's full article is paywalled; figures are from its headline and summary.",
+      "why_it_matters": "A large apparel group confirming AI-referred shoppers are worth more per visit; the product images those assistants surface are now a revenue lever.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Old Navy",
+          "Gap",
+          "Banana Republic",
+          "Athleta"
+        ],
+        "people": [],
+        "companies": [
+          "Gap Inc."
+        ],
+        "events": [
+          "Black Friday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/business/gap-inc-ai-referred-shoppers-convert-better-and-spend-13-percent-more-per-visit/2026120476143",
+        "https://fashionunited.uk/news/business/gap-inc-ai-referred-shoppers-convert-better-and-spend-13-percent-more-per-visit/2026120491719"
+      ],
+      "image": null,
+      "published_at": "2026-12-04",
+      "verified": true,
+      "is_update": false,
+      "rank": 3
+    },
+    {
+      "id": "2026-12-06-openai-dots-uk-john-lewis-ms-jd",
+      "category": "Fashion tech & AI",
+      "headline": "OpenAI launches its 'dots' shopping assistant in the UK with John Lewis, M&S and JD Sports among launch partners",
+      "summary": "OpenAI is rolling out dots, the personal assistant inside ChatGPT, to UK Plus and Pro subscribers aged 18+, with Tesco, John Lewis, Marks & Spencer, JD Sports, OpenTable and others as launch partners. John Lewis digital chief Dom McBrien says a user's dot can help find a party outfit or gift ideas; JD Sports' Jetan Chowk calls agentic commerce 'still early'. Announced 2 December; not covered in earlier digests.",
+      "why_it_matters": "Major UK fashion retailers are now feeding product catalogues into agent shopping; consistent, accurate product imagery becomes what the agent shows.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "John Lewis",
+          "Marks & Spencer",
+          "JD Sports"
+        ],
+        "people": [
+          "Elke Karskens",
+          "Dom McBrien",
+          "Jetan Chowk"
+        ],
+        "companies": [
+          "OpenAI",
+          "Tesco",
+          "JD Sports Fashion"
+        ],
+        "events": [
+          "dots UK launch"
+        ]
+      },
+      "source_urls": [
+        "https://retailtechinnovationhub.com/home/2026/12/2/tesco-john-lewis-mands-and-jd-sports-among-launch-partners-as-openai-goes-live-in-uk-with-dots",
+        "https://fashionunited.uk/news/business/john-lewis-m-s-and-jd-sports-join-openais-dots-ai-assistant-launch-in-the-uk/2026120391707",
+        "https://www.drapersonline.com/news/john-lewis-and-ms-strike-deal-with-open-ais-new-shopping-tool"
+      ],
+      "image": null,
+      "published_at": "2026-12-02",
+      "verified": true,
+      "is_update": false,
+      "rank": 4
+    },
+    {
+      "id": "2026-12-06-vinted-16bn-valuation-talks",
+      "category": "E-commerce & retail business",
+      "headline": "Vinted is in talks to raise money at a €16bn valuation, double its April price",
+      "summary": "Bloomberg reported on 3 December, citing people familiar, that the Lithuanian resale marketplace is negotiating a funding round valuing it at €16bn (about $17.3bn); the amount and terms could still change. In April Vinted completed an €880M secondary share sale at an €8bn valuation, so the price would double in about seven months. FashionUnited cites Refashion data that Vinted handles just over a quarter of French second-hand volumes. Yesterday's digest held this back as unverified; FashionUnited and Drapers now confirm the report.",
+      "why_it_matters": "Resale is scaling on photos shot by individual sellers; better automated listing imagery is an obvious next battleground for marketplaces like Vinted.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Vinted"
+        ],
+        "people": [],
+        "companies": [
+          "Vinted",
+          "Bloomberg",
+          "Refashion"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://fashionunited.com/news/business/vinted-in-talks-for-fundraising-round-valuing-company-at-16-billion-euros/2026120376114",
+        "https://www.drapersonline.com/news/vinted-targets-e16bn-valuation-in-new-fundraising"
+      ],
+      "image": null,
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false,
+      "rank": 5
+    },
+    {
+      "id": "2026-12-06-ishowspeed-balun-speedy-01",
+      "category": "Brands, launches & deals",
+      "headline": "IShowSpeed launches footwear brand Balun; the $59.99 Speedy 01 foam slip-on drops 7 December",
+      "summary": "Streamer IShowSpeed (180M+ combined followers, per Sneaker News) unveiled Balun on 2 December, named after the Ballon d'Or. Its first product, the Speedy 01, is an EVA-foam slip-on in the Foam Runner/Crocs lane, priced at $59.99 in every country; he says it took four years and 40-50 prototypes. Sneaker News reports the first colourways release on 7 December on balun.com. A TikTok post on the shoe is trending in Studio's Beauty & Style list.",
+      "why_it_matters": "Creator-led brands launch with dozens of monochrome colourways and a website first; exactly the use case for generating on-foot and on-model imagery per colourway.",
+      "influence_score": 6,
+      "engagement": {
+        "tiktok_studio_trending_post": {
+          "views": 488000,
+          "likes": 48000
+        }
+      },
+      "entities": {
+        "brands": [
+          "Balun"
+        ],
+        "people": [
+          "IShowSpeed"
+        ],
+        "companies": [
+          "Balun"
+        ],
+        "events": [
+          "Speedy 01 release, 7 Dec"
+        ]
+      },
+      "source_urls": [
+        "https://sneakernews.com/2026/12/02/ishowspeed-balun-footwear-brand/",
+        "https://www.complex.com/sneakers/a/alex-ocho/ishowspeed-launches-balun-sportswear"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-06/balun-speedy-01.jpg",
+        "drive_url": "https://drive.google.com/file/d/1-90OHTtQ9kFjPM9ApadF9zgF1zYZU0AI/view?usp=drivesdk",
+        "drive_file_id": "1-90OHTtQ9kFjPM9ApadF9zgF1zYZU0AI",
+        "original_url": "https://sneakernews.com/wp-content/uploads/2026/12/ishowspeed-balun-footwear-brand-3.jpg",
+        "image_link": null,
+        "width": 1200,
+        "height": 840,
+        "bytes": 65429
+      },
+      "published_at": "2026-12-02",
+      "verified": true,
+      "is_update": false,
+      "rank": 6
+    },
+    {
+      "id": "2026-12-06-lisa-nike-moon-shoe-bangkok",
+      "category": "Social trends (X/TikTok)",
+      "headline": "Lisa draws a crowd at Nike's 'Sala Moon' Moon Shoe event at Bangkok's Siam Paragon",
+      "summary": "Siam Paragon's official X account posted clips of Lisa attending the Nike Sala Moon event in the mall's Fashion Hall on 5 December. She fronts Nike's global campaign for the returning Moon Shoe, the 1972 waffle-sole running shoe, priced at 3,700 baht in Thailand (Nation Thailand). In the clip she wears a white long-sleeve mini dress with a cut-out, white knee socks and pale pink shoes.",
+      "why_it_matters": "Heritage-shoe relaunches lean on one celebrity image for weeks; brands then need many on-model variants across markets.",
+      "influence_score": 6,
+      "engagement": {
+        "x_siam_paragon_post": {
+          "views": 66524,
+          "likes": 4090,
+          "reposts": 2683
+        }
+      },
+      "entities": {
+        "brands": [
+          "Nike"
+        ],
+        "people": [
+          "Lisa"
+        ],
+        "companies": [
+          "Nike",
+          "Siam Paragon"
+        ],
+        "events": [
+          "Nike Sala Moon, Siam Paragon"
+        ]
+      },
+      "source_urls": [
+        "https://x.com/Siam_Paragon/status/2129105116313919637",
+        "https://www.nationthailand.com/life/40071763"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://pbs.twimg.com/amplify_video_thumb/2129105065437003776/img/XM0dUEORVdrXaJ2E?format=jpg&name=orig",
+        "image_link": "https://pbs.twimg.com/amplify_video_thumb/2129105065437003776/img/XM0dUEORVdrXaJ2E?format=jpg&name=orig",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-05",
+      "verified": true,
+      "is_update": false,
+      "rank": 7
+    },
+    {
+      "id": "2026-12-06-vogue-china-editor-internship",
+      "category": "Brands, launches & deals",
+      "headline": "Vogue China editor leaves after mocking a student's internship request; editorial director Rocco Liu apologises",
+      "summary": "WWD reports that a Vogue China social media editor posted a student's cold email asking for an internship with a caption read as 'poverty alleviation in progress', triggering a wave of criticism on Chinese social media. The editor, who had joined about five months earlier, has left Condé Nast China, and both editorial director Rocco Liu and the company apologised publicly.",
+      "why_it_matters": "",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Vogue China"
+        ],
+        "people": [
+          "Rocco Liu"
+        ],
+        "companies": [
+          "Condé Nast China"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/business-news/media/vogue-china-editor-internship-request-mishandling-1239482539/"
+      ],
+      "image": null,
+      "published_at": "2026-12-05",
+      "verified": true,
+      "is_update": false,
+      "rank": 8
+    },
+    {
+      "id": "2026-12-06-archivo-ai-app-stylists",
+      "category": "Fashion tech & AI",
+      "headline": "Archivo, an AI app built by a celebrity stylist, automates pulls, receipts and returns for stylists",
+      "summary": "Stylist David Gangel launched Archivo in November after 12 years in celebrity, editorial and commercial styling. The app tracks pull sheets, shipments, purchases and return deadlines, reads receipts from photos or email and checks them against about 2,000 store return policies, then produces wrap reports. About 65 users tested the final beta; a 12-person team works on it with LA developer Rootstrap, and it has no outside funding. Users include stylist Candice Lambert McAndrews.",
+      "why_it_matters": "AI is reaching the unglamorous admin around fashion imagery production; same buyer persona (stylists, shoot producers) On-Model sells to.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Archivo"
+        ],
+        "people": [
+          "David Gangel",
+          "Candice Lambert McAndrews"
+        ],
+        "companies": [
+          "Archivo",
+          "Rootstrap"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/business-news/technology/archivo-ai-app-fashion-stylists-1239479076/"
+      ],
+      "image": null,
+      "published_at": "2026-12-04",
+      "verified": true,
+      "is_update": false,
+      "rank": 9
+    },
+    {
+      "id": "2026-12-06-moncler-gods-true-cashmere",
+      "category": "Brands, launches & deals",
+      "headline": "Moncler x God's True Cashmere: Brad Pitt's label does its first collaboration, five down-filled cashmere shirts",
+      "summary": "God's True Cashmere, co-founded by Sat Hari Khalsa and Brad Pitt, reworked five signature shirts with Moncler: gender-neutral, lightly down-filled woven cashmere in navy, grey and three tartans (one exclusive to New York and Paris), with labradorite, lapis or rose-quartz buttons and Moncler rooster snaps. It launched on 3 December at Moncler's Fifth Avenue, Montenapoleone, Champs-Élysées, New Bond Street and Ginza stores, plus GTC's site and Seoul flagship.",
+      "why_it_matters": "",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Moncler",
+          "God's True Cashmere"
+        ],
+        "people": [
+          "Brad Pitt",
+          "Sat Hari Khalsa"
+        ],
+        "companies": [
+          "Moncler"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://fashionunited.uk/news/fashion/brad-pitts-gods-true-cashmere-launches-first-clothing-collaboration-with-moncler/2026120391709"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://r.fashionunited.com/gOWHmZk3Fgicu6Ve4wZ9QiDhgXO_kmCzeIZ4iRBW5G8/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDMvY2FzaC1mOHRpZzFnZS0yMDI2LTEyLTAzLmp4bA.jpeg",
+        "image_link": "https://r.fashionunited.com/gOWHmZk3Fgicu6Ve4wZ9QiDhgXO_kmCzeIZ4iRBW5G8/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDMvY2FzaC1mOHRpZzFnZS0yMDI2LTEyLTAzLmp4bA.jpeg",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-03",
+      "verified": true,
+      "is_update": false,
+      "rank": 10
+    },
+    {
+      "id": "2026-12-06-emma-watson-jacquemus-walk-of-fame",
+      "category": "Celebrity & red carpet",
+      "headline": "Emma Watson repeats striped Jacquemus Tourni heels for Chris Columbus's Walk of Fame ceremony",
+      "summary": "In a rare public appearance on 4 December, Emma Watson spoke at director Chris Columbus's Hollywood Walk of Fame ceremony wearing Jacquemus Tourni pumps (black-and-white striped faux-raffia, twisted three-inch heel, small bow) with an asymmetric black leather midi skirt, black leather jacket and crisp white shirt. She wore the same heels to GQ's Men of the Year party in November.",
+      "why_it_matters": "",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Jacquemus"
+        ],
+        "people": [
+          "Emma Watson",
+          "Chris Columbus"
+        ],
+        "companies": [],
+        "events": [
+          "Chris Columbus Hollywood Walk of Fame ceremony"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/footwear-news/shoe-trends/emma-watson-jacquemus-heels-harry-potter-chris-columbus-1239480764/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/emma-watson-jaquemus.jpg?w=1000&h=563&crop=1",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/emma-watson-jaquemus.jpg?w=1000&h=563&crop=1",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-04",
+      "verified": true,
+      "is_update": false,
+      "rank": 11
+    }
+  ]
+}
