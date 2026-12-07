@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:53:28+01:00",
+  "drive_day_folder_url": "https://drive.google.com/drive/folders/1kQRoTh8XetkPgoIshu8rCDfUgApAYgpm",
+  "sources_checked": [
+    "x.com: signed in; home timeline, Explore/trending (no topics rendered), searches: fashion min_faves:2000, red carpet, AI fashion/virtual try-on/AI models, AI brand photos, fashion tech/AI shopping, Shein/Zara/Vinted/Temu, 'wearing custom', Tzuyu and Wonyoung AAA, Kennedy Center Honors (nothing relevant), Zendaya Dune, Kim Kardashian Abu Dhabi, Olivia Rodrigo Prada",
+    "tiktok.com: signed in; For You feed (briefly), searches: fashion news, AAA 2026 red carpet, red carpet outfit, AI fashion (search cards showed no view counts); no screen-time screen",
+    "TikTok Creator Search Insights: not found (no official 'View' banner in search, nothing in the More menu, Studio Inspiration still Trending / Recommended / My inspiration, Analytics still Overview / Content / Viewers / Followers); used the Studio Inspiration stand-in",
+    "theinterline.com (homepage: nothing new since 3 Dec)",
+    "businessoffashion.com (homepage and news; Ortega and Lululemon week-ahead pieces paywalled), vogue.com / voguebusiness.com, wwd.com (homepage, technology), fashionunited.com (listing; Gemell article paywalled), theverge.com, hypebeast.com, retaildive.com, modernretail.co, just-style.com, drapersonline.com (headlines only), techcrunch.com (fashion tag: nothing new), highsnobiety.com (listing didn't render)",
+    "seattletimes.com, modaes.com, theindustry.fashion, taikermagazine.com, starnewskorea.com, k-popit.com, isplus.com, soleretriever.com, finsmes.com, startuprise.co.uk, relevantaudience.com, milanofashionworld.com (La Scala date and time)",
+    "Images: Drive reachable; created 2026/12-07 and uploaded 1 image (Tekken x Nike product shot); 6 link-only images (Tzuyu, Kim Kardashian, Karina, Olivia Rodrigo, Dakota Johnson, Meghan). Vogue's Kardashian arrival photos include her children, so a photo without them is linked instead",
+    "Left out: Amazon's roughly 300 job cuts (not fashion-specific), Khy Studio holiday collection (4 Dec, light), Lectra on sizing and returns (3 Dec, vendor analysis), TikTok Shop Black Friday (1 Dec, no official figures), BoF AI visibility report (October)"
+  ],
+  "tiktok_search_insights": {
+    "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords",
+    "trending_keywords": [
+      {
+        "keyword": "Outfit made from Lego and Ikea bags (episode 3)",
+        "category": "Beauty & Style",
+        "metric": "2M views, 247K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "UNESCO adds Chud Thai national dress",
+        "category": "Beauty & Style",
+        "metric": "1.1M views, 160K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Wedding dress alteration (making a dress bigger)",
+        "category": "Beauty & Style",
+        "metric": "843K views, 75K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Zack Bia's Audemars Piguet Royal Oak in white ceramic",
+        "category": "Beauty & Style",
+        "metric": "822K views, 51K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "IShowSpeed releasing his own shoe",
+        "category": "Beauty & Style",
+        "metric": "570K views, 53K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Christmas tree made from old clothes",
+        "category": "Beauty & Style",
+        "metric": "496K views, 6K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Designer's sneak peek: gold crystal organza robe",
+        "category": "Beauty & Style",
+        "metric": "385K views, 32K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Nike mystery box",
+        "category": "Beauty & Style",
+        "metric": "248K views, 3.6K likes",
+        "source": "TikTok Studio Inspiration"
+      }
+    ],
+    "content_gaps": []
+  },
+  "items": [
+    {
+      "id": "2026-12-07-ssense-trust-online-product-images",
+      "rank": 1,
+      "category": "Fashion tech & AI",
+      "headline": "Update: the SSENSE product-image row goes mainstream as a newspaper feature asks whether shoppers can trust clothes photos online",
+      "summary": "The Seattle Times ran a feature on 6 December, with SSENSE's statement given to The New York Times, on designers who say the retailer's 'virtual try-on' images misrepresented their clothes. Reese Cooper says a logo-like hook on his RCOS puffer was shown far too large; Sage Toda-Nation says his trousers looked cropped and less voluminous. SSENSE says some recent imagery fell below its standards but won't give the cause or say whether AI was involved, and confirms it laid off visuals staff over the summer. Toda-Nation is not against AI as such, and Cooper calls e-commerce photography 'the touchpoint'.",
+      "why_it_matters": "The complaint is about garment accuracy more than AI itself: hook size, trouser volume, hem length. That is the case for fidelity checks and brand sign-off before AI images go live.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "SSENSE",
+          "RCOS",
+          "Sage Nation"
+        ],
+        "people": [
+          "Reese Cooper",
+          "Sage Toda-Nation",
+          "Daina Burnes"
+        ],
+        "companies": [
+          "SSENSE",
+          "Bold Metrics"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.seattletimes.com/business/can-you-trust-the-clothes-you-see-when-shopping-online/"
+      ],
+      "image": null,
+      "published_at": "2026-12-06T14:00:04Z",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-07-meta-ai-label-photorealistic-images",
+      "rank": 2,
+      "category": "Fashion tech & AI",
+      "headline": "Instagram and Facebook stop recommending unlabelled realistic AI posts, and photorealistic AI images now need a label",
+      "summary": "Meta announced on 2 December that its AI disclosure rule, until now for realistic video and audio, also covers photorealistic images, and that unlabelled realistic AI content can no longer appear in recommendations. Repeat offenders can have their whole profile excluded; minor AI edits and clearly stylised content need no label. Facebook Pages that regularly feature an AI-generated person need an 'AI-generated Page' label or may lose reach. Detection relies partly on C2PA and IPTC signals, and The Verge notes Meta's labelling has been unreliable. Agency Relevant Audience points out that the posts don't mention paid ads. Not covered in earlier digests.",
+      "why_it_matters": "Directly affects brands posting AI on-model images organically: label them or lose reach. A short customer guide on labelling would be useful now.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Instagram",
+          "Facebook"
+        ],
+        "people": [],
+        "companies": [
+          "Meta"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "https://www.relevantaudience.com/meta/facebook-instagram-unlabelled-ai-content-recommendations/"
+      ],
+      "image": null,
+      "published_at": "2026-12-02T16:00:00Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-tzuyu-louis-vuitton-aaa",
+      "rank": 3,
+      "category": "Celebrity & red carpet",
+      "headline": "Asia Artist Awards: Tzuyu wears a custom Louis Vuitton couture gown that took eight artisans 1,310 hours",
+      "summary": "TWICE's Tzuyu, who hosted the two-day awards in Kaohsiung, wore a pale powder-blue silk-tulle gown from Louis Vuitton's Atelier Rare & Exceptionnel on day two (6 December): thin straps, waist cut-outs and fine pleat-like relief, embroidered entirely by hand with the Aari technique. Taiker Magazine reports white satin LV 6AM heels and high jewellery worth close to NT$32M, including layered Galaxie Monogram diamond necklaces. Her red carpet clips were among the most-viewed fashion posts on X that day.",
+      "why_it_matters": "Dense hand embroidery and cut-outs are the textures where generated imagery most often slips; a good reference for detail fidelity.",
+      "influence_score": 8,
+      "engagement": {
+        "x_godmitzu_arrival_video": {
+          "views": 984271,
+          "likes": 22163,
+          "reposts": 5049
+        },
+        "x_godmitzu_dress_details_post": {
+          "views": 261953,
+          "likes": 21369,
+          "reposts": 4486
+        }
+      },
+      "entities": {
+        "brands": [
+          "Louis Vuitton"
+        ],
+        "people": [
+          "Tzuyu"
+        ],
+        "companies": [
+          "LVMH"
+        ],
+        "events": [
+          "Asia Artist Awards 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.taikermagazine.com/post/ffp-vol-54-tzuyu-louis-vuitton-aaa-2026",
+        "https://x.com/godmitzu/status/2129506114597527696",
+        "https://x.com/godmitzu/status/2129486458771984693",
+        "https://www.starnewskorea.com/en/music/2026/12/06/2026120621074784149"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://static.wixstatic.com/media/b97c05_a0ce5edb62c74c5aba18618c9843b448~mv2.jpg/v1/fill/w_640,h_960,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/b97c05_a0ce5edb62c74c5aba18618c9843b448~mv2.jpg",
+        "image_link": "https://static.wixstatic.com/media/b97c05_a0ce5edb62c74c5aba18618c9843b448~mv2.jpg/v1/fill/w_640,h_960,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/b97c05_a0ce5edb62c74c5aba18618c9843b448~mv2.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-06T10:17:17Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-kim-kardashian-rick-owens-abu-dhabi",
+      "rank": 4,
+      "category": "Celebrity & red carpet",
+      "headline": "Kim Kardashian wears custom Rick Owens to the F1 season finale in Abu Dhabi",
+      "summary": "Kardashian came to the Yas Marina Circuit on 6 December to support Lewis Hamilton in a custom grey Rick Owens halter gown with ruching down the front, plus stacked chunky bangles from the DW by Kanye West line, Vogue reports. Clips of Hamilton helping her into his Ferrari SF-26 spread widely on X, with one post passing 670K views. A fan clip also places her at the Skims store in Abu Dhabi (unverified social claim).",
+      "why_it_matters": null,
+      "influence_score": 8,
+      "engagement": {
+        "x_mamboitaliano_ferrari_clip": {
+          "views": 674589,
+          "likes": 4677,
+          "reposts": 425
+        },
+        "x_splashnews_arrival_post": {
+          "views": 401270,
+          "likes": 2243,
+          "reposts": 164
+        },
+        "x_deepu_drops_post": {
+          "views": 157107,
+          "likes": 1226,
+          "reposts": 63
+        }
+      },
+      "entities": {
+        "brands": [
+          "Rick Owens",
+          "DW by Kanye West",
+          "Ferrari",
+          "Skims"
+        ],
+        "people": [
+          "Kim Kardashian",
+          "Lewis Hamilton"
+        ],
+        "companies": [],
+        "events": [
+          "Abu Dhabi Grand Prix 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/kim-kardashian-lewis-hamilton-f1-abu-dhabi-2026-12-06",
+        "https://x.com/mamboitaliano__/status/2129563254137430138",
+        "https://x.com/deepu_drops/status/2129621699767521648",
+        "https://x.com/laahlaah2023/status/2129520987301626130"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://pbs.twimg.com/media/HY3vikeasAAxqKT?format=jpg&name=orig",
+        "image_link": "https://pbs.twimg.com/media/HY3vikeasAAxqKT?format=jpg&name=orig",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-06T18:38:49Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-ortega-overtakes-arnault",
+      "rank": 5,
+      "category": "E-commerce & retail business",
+      "headline": "Zara founder Amancio Ortega overtakes Bernard Arnault as Europe's richest person",
+      "summary": "The Bloomberg Billionaires Index put Ortega 12th worldwide on 4 December with an estimated $135bn, one place ahead of the LVMH chief. Modaes links the switch to Inditex's share price: nine-month sales rose 8.4% to €30.5bn, third-quarter sales rose 9.7%, and sales from 1 to 28 November were up 8% at constant currency. Inditex's market value has passed Hermès and is closing in on LVMH. The ranking moves daily with share prices.",
+      "why_it_matters": "Money is moving from luxury to fast, high-volume fashion, where the number of new products, and so product images, is highest.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Zara",
+          "Louis Vuitton",
+          "Hermès"
+        ],
+        "people": [
+          "Amancio Ortega",
+          "Bernard Arnault"
+        ],
+        "companies": [
+          "Inditex",
+          "LVMH"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.modaes.com/global/companies/inditex-gains-ground-on-the-luxury-sector-ortega-overtakes-arnault-on-the-list-of-the-worlds-richest-people",
+        "https://www.theindustry.fashion/zara-founder-overtakes-bernard-arnault-as-europes-richest-person/",
+        "https://www.businessoffashion.com/news/retail/zara-founder-ortega-becomes-richer-than-arnault-on-luxury-slump/"
+      ],
+      "image": null,
+      "published_at": "2026-12-04",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-karina-kathy-atelier-santa-dress",
+      "rank": 6,
+      "category": "Social trends (X/TikTok)",
+      "headline": "A fancam turns Karina's one-off stage dress into a product: Vietnam's KATHY Atelier opens pre-orders",
+      "summary": "The red velvet mini dress with white fluffy trim that aespa's Karina wore at a Seoul fan meeting on 28-29 November was custom-made for the stage. After fan-shot videos spread and buyers in Korea and abroad asked for it, Vietnamese label KATHY Atelier began taking pre-orders at about 170,000 won, with international shipping extra, according to K-popit and Ilgan Sports. Sources differ on whether the notice went up on 5 or 7 December. An X post puts one fancam at 9.5M views (unverified social claim).",
+      "why_it_matters": "Small labels get days to turn a viral moment into a product page; on-model images without a new shoot are what makes that possible.",
+      "influence_score": 7,
+      "engagement": {
+        "x_ayyalune_post": {
+          "views": 49532,
+          "likes": 3520,
+          "reposts": 286
+        }
+      },
+      "entities": {
+        "brands": [
+          "KATHY Atelier"
+        ],
+        "people": [
+          "Karina"
+        ],
+        "companies": [
+          "SM Entertainment"
+        ],
+        "events": [
+          "2026 aespa fan meeting"
+        ]
+      },
+      "source_urls": [
+        "https://k-popit.com/articles/2026120621132",
+        "https://isplus.com/article/view/isp202612070021",
+        "https://x.com/ayyalune/status/2129452328176783452"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://pbs.twimg.com/media/HY1VlgwbgAAEdrl?format=jpg&name=orig",
+        "image_link": "https://pbs.twimg.com/media/HY1VlgwbgAAEdrl?format=jpg&name=orig",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-06T06:55:50Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-olivia-rodrigo-prada-2001-hailey-bieber-alaia",
+      "rank": 7,
+      "category": "Celebrity & red carpet",
+      "headline": "Update: Olivia Rodrigo's Hitmakers look was Prada spring 2001, worn by Sarah Jessica Parker that year; Hailey Bieber chose Alaïa",
+      "summary": "Vogue has identified two standout looks from Variety's 5 December brunch, covered yesterday. Rodrigo wore an embroidered black bandeau top and matching skirt from Prada's spring 2001 collection with round-toe pumps, styled by Chloe and Chenelle; Parker wore the same pieces to the 2001 SAG Awards. Hailey Bieber wore an olive-green Alaïa spring 2027 dress with a ruched high neck, rolled draping at the hips and a thigh-high slit, with pointed black pumps.",
+      "why_it_matters": "Archive looks drive searches for pieces that exist only as old runway photos; resale sellers need clear modern product images to catch that demand.",
+      "influence_score": 7,
+      "engagement": {
+        "x_saintdemie_comparison_post": {
+          "views": 164742,
+          "likes": 7512,
+          "reposts": 661
+        },
+        "x_voguemagazine_bieber_post": {
+          "views": 13086,
+          "likes": 18
+        }
+      },
+      "entities": {
+        "brands": [
+          "Prada",
+          "Alaïa"
+        ],
+        "people": [
+          "Olivia Rodrigo",
+          "Sarah Jessica Parker",
+          "Hailey Bieber",
+          "Dani Michelle"
+        ],
+        "companies": [],
+        "events": [
+          "Variety Hitmakers Brunch 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/olivia-rodrigo-2001-prada-variety-brunch-2026-12-06",
+        "https://www.vogue.com/article/hailey-bieber-gives-the-party-season-thigh-slit-a-subversive-spin-2026-12-06",
+        "https://x.com/saintdemie/status/2129379174276096469"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://assets.vogue.com/photos/6b1584305661e5c58b9c6c6b/master/w_960,c_limit/GettyImages-2307889667.jpg",
+        "image_link": "https://assets.vogue.com/photos/6b1584305661e5c58b9c6c6b/master/w_960,c_limit/GettyImages-2307889667.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-06T16:27:28Z",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-07-verge-ai-shopping-agent-black-friday-test",
+      "rank": 8,
+      "category": "Fashion tech & AI",
+      "headline": "The Verge's Black Friday test: Meta's Muse agent spent 16 minutes at Walmart's checkout, and the order failed",
+      "summary": "A Verge reporter tried to delegate purchases to AI agents over the sales weekend. Muse was good at finding and comparing products on Walmart's site, but needed repeated human input at checkout and then failed; a second attempt, for AirPods through a linked Walmart account, was refused. The piece cites The New York Times: agents using Stripe's Link wallet spent about $20M from Friday to Monday, against Adobe's $48.6bn estimate for US online spending from Thanksgiving to Cyber Monday. Published 3 December; not covered before.",
+      "why_it_matters": "Agents already work for discovery and comparison, where product images and data count, long before they work for checkout.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Walmart"
+        ],
+        "people": [],
+        "companies": [
+          "Meta",
+          "Walmart",
+          "Stripe",
+          "Adobe"
+        ],
+        "events": [
+          "Black Friday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+      ],
+      "image": null,
+      "published_at": "2026-12-03T17:42:52Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-opera-coats-valentino-dolce-gabbana-scala",
+      "rank": 9,
+      "category": "Brands, launches & deals",
+      "headline": "The opera coat is the party-season piece: Dakota Johnson in Valentino, and a Dolce & Gabbana capsule timed to La Scala's opening night",
+      "summary": "Dakota Johnson presented Rosalía's award at the Hitmakers Brunch in a floor-length Valentino chenille coat by Alessandro Michele, in a marigold-and-black leopard pattern with brown shearling cuffs. WWD reports that Dolce & Gabbana is relaunching its Opera Coats, first made in 2000, as La Scala opens its season tonight (7 December) with Verdi's Otello: multicoloured brocade coats, jackets and cabans with faux-fur or non-animal shearling edges, also meant to be worn by day over jeans and a T-shirt.",
+      "why_it_matters": "Brocade, chenille and shearling trims are hard to show in a flat-lay; on-model shots sell the volume. La Scala's red carpet is tonight's story to watch.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Valentino",
+          "Dolce & Gabbana"
+        ],
+        "people": [
+          "Dakota Johnson",
+          "Alessandro Michele",
+          "Domenico Dolce",
+          "Stefano Gabbana"
+        ],
+        "companies": [],
+        "events": [
+          "Prima della Scala 2026",
+          "Variety Hitmakers Brunch 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/dakota-johnson-does-the-viral-opera-coat-her-way-2026-12-06",
+        "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-reimagine-opera-coats-la-scala-milan-1239480655/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://assets.vogue.com/photos/6b149734d7337b5bc625fd81/master/w_1280,c_limit/2307834319",
+        "image_link": "https://assets.vogue.com/photos/6b149734d7337b5bc625fd81/master/w_1280,c_limit/2307834319",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-06T17:42:00Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-drops-tekken-nike-evisu-sp5der",
+      "rank": 10,
+      "category": "Brands, launches & deals",
+      "headline": "Drops: Tekken x Nike Air Max 1 'Low Poly' with leopard print, and the first EVISU x SP5DER collection",
+      "summary": "WWD published a gallery of the Tekken x Nike Air Max 1 Low Poly, based on the wrestler King: grey mesh, slate-blue leather, leopard print and jagged red Swooshes. Sole Retriever lists it at $160 as a SNKRS pre-order on 18 December, with a matching Tech Fleece jacket ($150) and pants ($140). Separately, EVISU and SP5DER announced a 13-piece denim-led collection priced $75-$425, with a global release on 14 December and Japan exclusives at a Tokyo pop-up, per Hypebeast.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Nike",
+          "Tekken",
+          "EVISU",
+          "SP5DER"
+        ],
+        "people": [],
+        "companies": [
+          "Nike"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/footwear-news/sneaker-news/gallery/tekken-nike-air-max-1-low-poly-king-pe-photos-1239482885/",
+        "https://www.soleretriever.com/news/articles/tekken-nike-air-max-1-low-poly-combo-release-date-december-2026",
+        "https://hypebeast.com/2026/12/evisu-sp5der-collaboration-collection-release-info"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-07/tekken-nike-air-max-1.jpg",
+        "drive_url": "https://drive.google.com/file/d/1Akzz30XoLQlIKvsNx9q0RkDju2mUPenr/view?usp=drivesdk",
+        "drive_file_id": "1Akzz30XoLQlIKvsNx9q0RkDju2mUPenr",
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/nike-x-tekken-air-max-1-low-poly-king-iw1290-001-release-date.png",
+        "image_link": null,
+        "width": 1280,
+        "height": 1600,
+        "bytes": 804140
+      },
+      "published_at": "2026-12-06T17:00:26Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-gemell-textile-digital-twins-funding",
+      "rank": 11,
+      "category": "Fashion tech & AI",
+      "headline": "Dublin's Gemell raises €1.3M for fabric digital twins built from manufacturing data, not generated images",
+      "summary": "Gemell, founded in 2023 by Adam Hankin and Rathe Hollingum, closed a pre-seed round led by Wake Up Capital with Enterprise Ireland and angel investors. Its software uses game and visual-effects technology to build photorealistic yarns and fabrics from production specifications, so mills can change designs without weaving samples, which usually takes two to four weeks. Hollingum stresses that the product recreates how a material is constructed instead of generating a picture of it. Reported 3 December; not covered before.",
+      "why_it_matters": "Accurate fabric data upstream could feed better garment fidelity downstream; a possible partner type, and its 'not generated' pitch shows accuracy is now a selling point.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [
+          "Adam Hankin",
+          "Rathe Hollingum"
+        ],
+        "companies": [
+          "Gemell",
+          "Wake Up Capital",
+          "Enterprise Ireland",
+          "Dogpatch Labs"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://finsmes.com/2026/12/gemell-raises-e1-3m-in-pre-seed-funding.html",
+        "https://startuprise.co.uk/gemell-raises-e1-3mn",
+        "https://fashionunited.com/news/business/gemell-raises-1-3-million-euros-to-scale-digital-twin-technology-for-textile-makers/2026120476141"
+      ],
+      "image": null,
+      "published_at": "2026-12-03T11:04:35Z",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-x-wisdom-kaye-derek-guy",
+      "rank": 12,
+      "category": "Social trends (X/TikTok)",
+      "headline": "On X: Wisdom Kaye sets a $500,000 outfit against a $50 one with Lil Baby, and Derek Guy explains how trends die",
+      "summary": "Model and creator Wisdom Kaye's video with rapper Lil Baby, captioned as the difference between a $500,000 outfit and a $50 one, passed 445K views within about seven hours (outfit values are the caption's own claim). Menswear writer Derek Guy's long post argues that mainstream trends fade through dilution of the original idea and generational change, using Armani's soft 1980s suits and the slim-fit backlash that followed as the example.",
+      "why_it_matters": "Price-contrast styling is an easy format to copy: one garment, two stylings or price points, shown on the same model.",
+      "influence_score": 5,
+      "engagement": {
+        "x_wisdom_kaye_post": {
+          "views": 445460,
+          "likes": 13500,
+          "reposts": 1735
+        },
+        "x_derek_guy_post": {
+          "views": 263741,
+          "likes": 3784,
+          "reposts": 220
+        }
+      },
+      "entities": {
+        "brands": [
+          "Giorgio Armani"
+        ],
+        "people": [
+          "Wisdom Kaye",
+          "Lil Baby",
+          "Derek Guy"
+        ],
+        "companies": [],
+        "events": []
+      },
+      "source_urls": [
+        "https://x.com/modsiwW/status/2129647195624505440",
+        "https://x.com/dieworkwear/status/2129465819537232019"
+      ],
+      "image": null,
+      "published_at": "2026-12-06",
+      "verified": false,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-07-meghan-zara-jacket-rome",
+      "rank": 13,
+      "category": "Celebrity & red carpet",
+      "headline": "Meghan wears a cropped Zara jacket to lunch in Rome",
+      "summary": "The Duchess of Sussex was photographed on 5 December at the trattoria Pommidoro dal 1890 in a navy double-breasted Zara jacket with an oversized collar and gold buttons, over a black top, slim Frame jeans and square-toed black Neous ankle boots. Vogue notes she has also been wearing Marks & Spencer regularly.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Zara",
+          "Frame",
+          "Neous",
+          "Marks & Spencer"
+        ],
+        "people": [
+          "Meghan, Duchess of Sussex"
+        ],
+        "companies": [],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/meghan-markle-takes-her-holiday-wardrobe-on-a-roman-holiday-2026-12-06"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://assets.vogue.com/photos/6b15531d7f9d44568d0ad26c/master/w_960,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg",
+        "image_link": "https://assets.vogue.com/photos/6b15531d7f9d44568d0ad26c/master/w_960,c_limit/pommidoro_dal_1890_1796543199_4046018820438418725_22157620922.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null
+      },
+      "published_at": "2026-12-06T12:24:54Z",
+      "verified": true,
+      "is_update": false
+    }
+  ]
+}
