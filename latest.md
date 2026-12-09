@@ -1,224 +1,217 @@
-# Fashion news digest – 8 December 2026
+# Fashion news digest – 9 December 2026
 
-_15 items, 4 of them fashion tech & AI. X and TikTok checked while signed in. Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 3 images stored (Drive + preview), 7 link-only images._
+_15 items, 5 of them fashion tech & AI. X and TikTok checked while signed in. Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 2 images stored (Drive + preview), 7 link-only images._
 
 ## Top of the night
 
-1. Zendaya wears 5,000 hours of copper Louis Vuitton embroidery in Paris; Anya Taylor-Joy goes 'blood-splattered' in Robert Wun.
-2. 74% of US consumers want AI in ads disclosed, and misrepresented products drive the backlash.
-3. AI agents made well under 1% of Cyber Week purchases, while AI-generated searches rose 81% on Algolia.
+1. Google's Nano Banana 3 adds layers, cut-outs and exact recolouring, and names catalogues and virtual try-on as uses.
+2. Vestiaire Collective's trial: better main photos sold 5% more often.
+3. Lululemon drops footwear as revenue falls 9% and warns of a weak holiday quarter.
 
 ## Fashion tech & AI
 
-### 2. AI in fashion ads: 74% of US consumers want disclosure, and the backlash is about misrepresented products and hidden use
+### 1. Google launches Nano Banana 3: layers, cut-outs and exact hex-code recolouring, with catalogues and virtual try-on named as uses
 
-A FashionUnited guide published on 7 December argues that brands get into trouble when AI distorts the product, is hidden, or replaces people without consent, more than for using it at all. It cites an August survey by Cint of about 1,000 US consumers: 74% want AI use in ads disclosed, and AI-generated people are the most disliked AI visual (46%). Suspicion now hits hand-made work too: Dior's hand-drawn holiday film was accused of being AI over a six-fingered hand, which its director denied. The guide also covers EU labelling, New York's written-consent rule for model replicas and the UK ad watchdog's view that AI product images altering seams, zips or prints can be misleading.
+The new image model, released on 8 December, can edit one object while leaving the rest alone, split a flat picture into layers, recolour items by hex code and output transparent backgrounds. Google Cloud lists product catalogues and virtual try-on among the uses, quotes Shopify, Klarna and fashion studio Prompt Couture, and keeps the price at $0.034 per 1K image, the same as Nano Banana 2.1. Images are generated at 1K or 2K, with upscaling to 4K and 8K, and carry a SynthID watermark and C2PA credentials. Early reactions on X are split: one creator with a widely seen demo praised the editing, then said the faces still look AI-generated.
 
-**Why it matters for On-Model/PiktID:** A ready-made checklist for On-Model customers: accurate garment, clear label, consent for any real likeness. The 46% figure is the objection sales will hear.
+**Why it matters for On-Model/PiktID:** General models now offer cut-outs, recolouring and layers cheaply. On-Model should test it on real garments this week and lead with what it must beat: garment accuracy, natural faces, consistent sets.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/fashion/ai-in-fashion-advertising-when-to-use-it-how-to-disclose-it-and-how-to-avoid-a-backlash/2026120776184)
+Sources: [cloud.google.com](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3) · [blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [techcrunch.com](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/) · [theverge.com](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator) · [x.com](https://x.com/GoogleDeepMind/status/2130347348953845824) · [x.com](https://x.com/javilopen/status/2130459469553545235)
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-07
+Influence score: 9/10 · Engagement seen: x googledeepmind launch: 4,117,610 views, 28,754 likes, 4,426 reposts · Published: 2026-12-08
 
-### 3. Cyber Week reality check: AI helps shoppers search, but agents made well under 1% of purchases
+### 2. Vestiaire Collective trial: better main photos sold 5% more often, while livestreams take 90% of pre-owned luxury spend on TikTok Shop UK
 
-Sourcing Journal's 7 December review says shoppers use AI for research but don't trust it to pay. Algolia, which powers search for more than 18,000 brands, counted 621.4 million AI-generated queries over the weekend, up 81% but still under 2% of its 33.5 billion total. Forrester analysts said agentic commerce was less influential than many expected. At Fortune Brainstorm AI the same day, Accenture Song CEO Ndidi Oteh put agent purchases below 1% of US Black Friday and Cyber Monday buying and forecast about 10% next year; payments firm Adyen saw under 0.5% of its volume.
+In a randomised trial, Vestiaire listings whose main photo was edited with Photoroom sold at a 5% higher rate than those edited with its previous in-house tool, and drew 3-7% more unique page views, with bags and shoes gaining most. Authentication from photos was unaffected. FashionNetwork also cites TikTok Shop's first UK live shopping report: livestreams took 90p of every £1 spent on pre-owned luxury in the year to August, with their sales value up 60%. The article leans on Photoroom, whose CEO is quoted; we found no independent write-up of the trial.
 
-**Why it matters for On-Model/PiktID:** For now the gain is in discovery: complete product data and clear images that assistants can read and shoppers can judge.
+**Why it matters for On-Model/PiktID:** Rare controlled evidence that product photos move sales, and the pitch is 'the tool that doesn't change the product'. On-Model needs an equivalent A/B result with a customer.
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/cyber-week-agentic-commerce-black-friday-sales-1239480868/) · [fortune.com](https://fortune.com/2026/12/07/ai-shopping-agents-black-friday-accenture-song-oteh-arm-badani-brainstorm-ai)
+Image (link only): [woman holding a pink quilted handbag](https://media.fashionnetwork.com/cdn-cgi/image/fit=cover,width=600,height=600,format=auto/m/c399/d959/4b5b/a6d3/5c27/4eb2/6437/cb3d/69db/a0d6/a0d6.png)
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-07
+Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Livestreams-account-for-90-of-pre-owned-luxury-sales-by-value-on-tiktok-shop,1891634.html)
 
-### 9. Bloomberg Opinion: $14 a month gives China's smallest online shops the AI tools of big sellers
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-08
 
-A 7 December column argues that building AI favours giants but using it can help small firms compete. Its example is one of the world's largest online marketplaces, a Chinese e-commerce group that put AI into the software merchants use to run their shops. Since 2024 sellers have been able to get it for $14 a month after a free month, tailored with each store's own sales and customer-service records. Only the opening is readable without a subscription, so the results it reports are not covered here.
+### 8. Lotte's Calibers builds its own virtual try-on model: about 10 seconds per image, no 3D garments needed
 
-**Why it matters for On-Model/PiktID:** Marketplaces are bundling AI tools at very low prices; specialist tools have to win on image quality, garment accuracy and brand control.
+Lotte Innovate said on 9 December that its subsidiary has replaced external AI services with a lightweight in-house model for AI Styling Shop 2.0. Shoppers set height, weight and body type or upload a photo, then mix tops and bottoms. Products come in automatically through a shop's product API, so brands no longer make a 3D model of each item. The service has been in the Lotte On app since July, and Calibers now plans to sell it to fashion brands and platforms outside the group. The speed is the company's own figure.
 
-Sources: [bloomberg.com](https://www.bloomberg.com/opinion/articles/2026-12-07/for-14-a-month-ai-lets-china-s-smallest-shops-sell-big)
+**Why it matters for On-Model/PiktID:** A retail group's in-house tool is becoming a product for other brands. The 'connect your product feed' onboarding is the part to match.
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-07
+Sources: [en.edaily.co.kr](https://en.edaily.co.kr/news/eda202612095130/)
 
-### 14. Sourcing Journal: Nvidia's security crisis could make apparel companies pause new AI spending
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-09
 
-After last week's Senate hearing, where Nvidia CEO Jensen Huang acknowledged leaks in the chip supply chain, the trade title says analysts expect apparel CIOs to consider holding back new AI investments. The concerns are hardware shortages, compliance audits of Southeast Asian cloud providers and the exposure of unreleased designs and supplier data through third-party AI platforms. It advises vetting AI vendors as carefully as factories. No brand is reported to have paused spending. It also lists Adidas and Amiri among Nvidia-based users for 3D product imagery and virtual try-on.
+### 9. Jewellers turn 'ugly' smart rings into a business: one label's sales are up 502% after launching Oura covers
 
-**Why it matters for On-Model/PiktID:** Expect more security questions from enterprise buyers: where images are processed, who can see unreleased products, how long data is kept.
+Vogue Business looks at independent designers selling decorative covers for Oura rings and charms for Whoop bands, without formal deals with the tech companies. Toronto's Steff Eleoff took 1,000 pre-orders in 24 hours and later 3,500 orders in one day after a viral video; she says sales are up 502% on last December. Billie Simone's covers are now at Anthropologie, Suzanne Kalan's at Harrods and Mytheresa, and Lil Milan's at Selfridges. Sales figures come from the brands.
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/)
+**Why it matters for On-Model/PiktID:** Small, reflective accessories shown on hands are a growing product-photo need; on-hand jewellery shots could be a useful On-Model demo.
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-07
+![Steff Eleoff smoky quartz smart ring cover](images/2026/12-09/smart-ring-cover.jpg)
+
+[Full resolution](https://drive.google.com/file/d/1tKCtYcMoprwTuum1HTEYFoi2NwheTHC6/view?usp=drivesdk) · Steff Eleoff smoky quartz smart ring cover · source: [assets.vogue.com](https://assets.vogue.com/photos/6b16e2a812af16dbf4e1ec93/master/w_2560%2Cc_limit/12-08-26-SMART-TECH-JEWELLERY-story.jpg)
+
+Sources: [vogue.com](https://www.vogue.com/article/can-these-jewelry-designers-finally-make-wearable-tech-cool)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-08
+
+### 10. Payments firm claims 40-50% of purchases by Meta's Muse agent fail because shops don't tell it how to buy
+
+Ixopay's technology chief told Sourcing Journal that most online shops aren't built for AI agents, which struggle to find a merchant, read its catalogue or complete a payment. The company sells a fix: tools that explain a site to agents, connect them to existing payment systems and keep a record of each transaction. It is still in testing, with a January launch planned with merchants in Latin America. The failure rate is a vendor's estimate, with no data published in the article.
+
+**Why it matters for On-Model/PiktID:** Same message as last week's failed Black Friday test: machine-readable catalogues, images included, are becoming basic shop hygiene.
+
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/ixopay-agentic-commerce-artificial-intelligence-1239484712/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-08 · Unverified vendor claim
 
 ## E-commerce & retail business
 
-### 7. Authentic Brands, owner of Reebok, Champion and Guess, lines up banks for a New York IPO at $25-30B
+### 3. Lululemon's new CEO drops footwear as quarterly revenue falls 9% and the holiday outlook is cut
 
-Sky News reported on Sunday that the brand-licensing group is choosing banks for a listing in the first half of 2027, with Goldman Sachs and JPMorgan the front-runners, according to Modaes and Reuters. The valuation is not final. Authentic filed to go public in 2021 and withdrew in January 2022. It owns more than 50 brands and works with over 1,700 licensees and partners in 150 countries. It is also in talks to buy True Religion, as covered on 5 December.
+On her first earnings call as CEO, Nike veteran Heidi O'Neill said Lululemon will stop selling shoes in the first half of 2027, at a cost of $30-35M. Third-quarter revenue fell 9% to $2.3B, with the Americas down 16% and net income down 37.6% to $191.5M. Fourth-quarter revenue could fall by as much as 17%, after a soft Cyber Five. Shares lost about 6% after hours. A three-year plan is due in March.
 
-**Why it matters for On-Model/PiktID:** Licensing groups need one consistent brand look across many licensees; shared AI model and scene templates fit that problem well.
+**Why it matters for On-Model/PiktID:** A large activewear brand is resetting its range and leadership, and is looking for a chief technology officer: worth a place on the sales watchlist.
 
-![Blue Champion hoodie, an Authentic Brands label (Modaes)](images/2026/12-08/authentic-brands-champion-hoodie.jpg)
+![Lululemon's first women's shoe, launched in 2022](images/2026/12-09/lululemon-footwear.jpg)
 
-[Full resolution](https://drive.google.com/file/d/1nYNnIJgvUNM5xGBfLyPOa_3XUCTRg80K/view?usp=drivesdk) · [original](https://www.modaes.com/global/thumb/eyJ0IjoiZCIsInciOjEyMDAsImgiOjY3NSwibSI6MSwibG0iOjE3OTY2NTY3NzV9/files/2026/15-redaccion-empresas/champion-sudadera-1200.jpg)
+[Full resolution](https://drive.google.com/file/d/1_YvL4gwQNdptrLG-0Qh8VC2Vii90Hler/view?usp=drivesdk) · Lululemon's first women's shoe, launched in 2022 · source: [wwd.com](https://wwd.com/wp-content/uploads/2022/03/lululemon-Footwear_Behind-the-Design-4.jpg)
 
-Sources: [modaes.com](https://www.modaes.com/global/companies/authentic-brands-is-preparing-for-its-ipo-with-a-valuation-of-up-to-30000-million) · [businessoffashion.com](https://www.businessoffashion.com/news/retail/report-authentic-brands-lines-up-banks-for-new-york-ipo/)
+Sources: [wwd.com](https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926/) · [retaildive.com](https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/) · [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-details-ceo-heidi-oneill-1239486022/) · [x.com](https://x.com/KobeissiLetter/status/2130418390858871180)
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-07
+Influence score: 8/10 · Engagement seen: x kobeissiletter: 366,792 views, 2,192 likes, 223 reposts; x zerohedge: 125,880 views, 543 likes, 39 reposts · Published: 2026-12-08
 
-### 10. Uber Eats adds more than 20 fashion and lifestyle brands through store operator Leap
+### 11. H&M's first EU disclosure: 2.1M garments discarded in a year, 838,000 of them damaged or faulty returns
 
-Uber announced on 7 December that shoppers in 11 US markets can order from nearly 50 Leap-run stores, with brands including Djerf Avenue, Bombas, Naadam, Set Active, JW Pei, Tony Bianco and Von Dutch. Leap runs physical shops on behalf of brands and says the integration needs no work from them. Uber added Kohl's, Foot Locker and Champs Sports earlier this year.
+The filing under the EU ecodesign rules covers 26 EU countries and the UK for the year to November 2025. Transport, handling or storage damage accounted for about 1.1 million garments. H&M stresses that 'discarded' does not mean destroyed: of all 3.14 million items, 61% were prepared for reuse, 12% recycled, 21% went to other recovery, including energy, and 4.5% to disposal. The disclosure came out in November; Sourcing Journal analysed it on 8 December.
 
-**Why it matters for On-Model/PiktID:** Another sales channel that needs clean, consistent product images at thumbnail size.
+**Why it matters for On-Model/PiktID:** Returns now appear in public waste filings. Accurate product images that prevent wrong purchases have a compliance argument too, though this filing doesn't link returns to photos.
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/leap-uber-eats-partnership-von-dutch-bombas-1239483800/)
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/hm-unsold-clothing-espr-disclosure-1239485235/)
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-07
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-08
 
-### 11. Lyst's Year in Fashion: AI-assistant traffic quadrupled, sneakers fell 28% and toes are the 'body part of the year'
+### 12. Istanbul's Hiccup raises $42M to sell fashion brands abroad, with AI preparing listings, images and prices
 
-WWD's 7 December piece on the report says searches for 'barefoot' rose 48% after Chanel's near-soleless cruise shoe, and demand for jelly shoes rose 154%. A 3 December summary by OuiSpeakFashion adds that traffic to Lyst from AI assistants quadrupled, full-price luxury sales rose 34% in value, sneaker demand fell 28% and boots rose 11%. Searches containing a brand name fell 3%, while 'minimalist Scandi' rose 66% and 'handmade' 136%. The report itself was not opened.
+Balderton and Bek Ventures led the round. Hiccup began as a fashion label in 2023 and opened its platform to other brands in 2025. It lists them on marketplaces, retailers and social channels in more than 30 countries, adapts product data and images to each marketplace, and handles customs, shipping and returns. It reports $100M in annualised sales value in November, more than 50 brands and a team of 30.
 
-**Why it matters for On-Model/PiktID:** Shoppers search by style more than by brand, so images and tags that show the styling matter. Barely-there shoes only make sense on a foot.
+**Why it matters for On-Model/PiktID:** A possible partner or channel: it has to adapt images for 100,000+ products to many marketplaces' rules.
 
-![Saint Laurent and Chanel runway shoes, feet only (WWD)](images/2026/12-08/lyst-toe-baring-shoes.jpg)
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/hiccup-funding-42-million-dollars-expansion-1239485611/) · [fashionunited.uk](https://fashionunited.uk/news/business/as-eu-duties-hit-low-value-parcels-hiccup-raises-42-million-dollars-to-simplify-cross-border-retail/2026120891765)
 
-[Full resolution](https://drive.google.com/file/d/1Eddj8GszPC1-uEgO-vhU-Mx2qPrWTM_C/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/10/Saint-Laurent-shoes-Chanel-shoes.jpg)
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-08
 
-Sources: [wwd.com](https://wwd.com/footwear-news/shoe-trends/lyst-year-in-fashion-2026-footwear-trend-toes-1239483517/) · [ouispeakfashion.com](https://ouispeakfashion.com/lyst-year-in-fashion-2026/)
+### 13. The Children's Place is closing all of its 500-plus stores in bankruptcy
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-07
+The US children's clothing chain, which also owns Gymboree, is running closing sales until 28 February and will shut its Alabama distribution centre, where 593 people were given notice. Its websites stay open during the wind-down. Largest shareholder Mithaq Capital has bid $31M. Bids are due on 9 December, with an auction expected on Friday and a court hearing on 15 December.
+
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/the-childrens-place-to-close-all-stores-alabama-dc-chapter-11-bankruptcy-1239486240/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-09
 
 ## Brands, launches & deals
 
-### 5. Kering confirms it took a minority stake in Willy Chavarria earlier this year
+### 14. Chanel will restage its Rome Métiers d'Art show in Bangkok on 25 May 2027
 
-Kering confirmed the investment exclusively to Vogue Business; the amount was not disclosed. Chavarria and co-founder David Ramirez remain the main shareholders, alongside earlier investors Chalhoub Group and FAE Fashion Ventures. The move follows Kering's stake in Chinese brand Icicle and its stated plan to back selected emerging labels while avoiding larger acquisitions. Chavarria, who has worked with Adidas and Zara, wants to open stores in New York, Paris, Los Angeles and Tokyo.
+The collection was first shown in Rome on 2 December. Chanel returns to the Thai capital almost nine years after restaging its 2018-19 cruise show there. Repeat shows, as in Tokyo in 2023 and Hong Kong in 2024, give the house a second round of media coverage and store events in key Asian markets. FashionNetwork reads the choice as a sign of South-East Asia's growing weight in luxury.
 
-**Why it matters for On-Model/PiktID:** A label moving from runway heat to stores and a wider range will need far more product imagery; worth watching as a prospect.
+Image (link only): [runway image used with the article](https://media.fashionnetwork.com/cdn-cgi/image/fit=cover,width=600,height=600,format=auto/m/74dd/054d/18ab/e006/9585/51de/5de8/3e19/b743/49ec/49ec.jpg)
 
-Image (link only): Models in Willy Chavarria looks (via Vogue): [view image](https://assets.vogue.com/photos/6b131b907380bea7cf8bd96e/16:9/w_1280,c_limit/WILLY-CHAVARRIA-SOCIAL.jpg)
+Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Chanel-to-stage-2027-metiers-d-art-collection-show-in-bangkok,1891536.html)
 
-Sources: [vogue.com](https://www.vogue.com/article/kering-takes-minority-stake-in-willy-chavarria) · [fashionunited.com](https://fashionunited.com/news/business/kering-buys-minority-stake-in-willy-chavarria/2026120776168)
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-08
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-07
+### 15. Adidas and Rick Owens reissue the Mastodon for its 10th anniversary, limited to 1,000 numbered pairs
 
-### 6. Update: Saint Laurent's spring 2027 campaign puts the Levi's 501 collaboration front and centre, likely Anthony Vaccarello's last
+The MSTDN Pro 10Y arrives on Friday 11 December through the Adidas Confirmed app and Rick Owens' website. It keeps the oversized midsole and leather upper of the 2016 original, in black and off-white. The two brands resumed their partnership in June after almost ten years. Kristina Nagel shot the campaign with long-time Owens collaborator Tyrone Dylan.
 
-The campaign, released on 7 December, was shot by Petra Collins in faded hotel-style interiors with Zoë Kravitz, Rosé, Charlotte Cardin, Anja Rubik, Sayyid El Alami and Wal Ruop. The Impression describes the Saint Laurent Levi's 501 as central to it, worn with satin bralettes, lace, sheer blouses and gold jewellery. W Magazine notes it is probably the last campaign of Vaccarello's work, as he has left the house. The collaboration itself was confirmed last week.
+Image (link only): [campaign image with Tyrone Dylan](https://r.fashionunited.com/-87TRl2_2GbzZ3ctg52OwKwtPU-hRGU3CeivPRf4c6s/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDgvMTItYWRpZGFzLXJpY2tvd2Vucy1uYWdlbC0wMTAtMTgyOWZpbmFsLXIyb2J5YW9jLTIwMjYtMTItMDguanhs.jpeg)
 
-**Why it matters for On-Model/PiktID:** One pair of jeans styled against lace, satin and gold: the 'same garment, several stylings' idea that on-model generation makes cheap to test.
+Sources: [fashionunited.com](https://fashionunited.com/news/fashion/adidas-and-rick-owens-reissue-mastodon-sneaker-for-its-10th-anniversary/2026120876208)
 
-Image (link only): Campaign still by Petra Collins (via The Impression): [view image](https://theimpression.com/wp-content/uploads/2026/12/Saint-Laurent-Spring-2027-Ad-Campaign-The-Impression-009-scaled-1.jpg)
-
-Sources: [theimpression.com](https://theimpression.com/saint-laurent-spring-2027-ad-campaign-review/) · [wmagazine.com](https://www.wmagazine.com/fashion/best-spring-summer-2027-campaigns) · [x.com](https://x.com/YSL/status/2129893842803630266)
-
-Influence score: 7/10 · Engagement seen: x ysl post: views 96,930, likes 2,257, reposts 1,013 · Published: 2026-12-07 · update
-
-### 8. The North Face x SKIMS returns on 10 December with an exclusive camouflage print
-
-The third collection between the two brands pairs close-fitting base layers with cropped puffers, oversized mittens and other padded pieces, in grey camouflage, plum and lavender. Jackie Nickerson shot the campaign in New Zealand. It goes on sale on 10 December at 9:00 EST through both brands, the SKIMS app and selected stores and wholesale partners, Hypebeast reports.
-
-**Why it matters for On-Model/PiktID:** On-Model's X account already posted its own take on the look on 7 December; launch day on Thursday is the moment for a follow-up.
-
-Image (link only): Five models from behind in the camouflage puffers and leggings (Hypebeast): [view image](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2FThe-North-Face-SKIMS-Winter-2026-Collaboration-collection-Release-Info.jpg?q=90&w=1600&cbr=1&fit=max)
-
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/the-north-face-skims-winter-2026-collaboration-collection-release-info)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-07
-
-### 15. Drops on 11 December: Pharrell's Adidas Jellyfish in two brown colourways, and Palace x Carhartt WIP
-
-The $300 Virginia Adistar Jellyfish arrives in Brown/Green and Brown/Yellow with glow-in-the-dark details, through the Adidas and Confirmed apps and selected retailers (WWD). Palace and Carhartt WIP release their second collection the same day in Europe and North America, and on 12 December in Asia and Australia: chore coats, Milter jackets, double-knee trousers and a duffle bag in denim and Dearborn canvas with Cordura panels (Hypebeast).
-
-![Pharrell x Adidas Jellyfish in both brown colourways (product shot, WWD)](images/2026/12-08/pharrell-adidas-jellyfish.jpg)
-
-[Full resolution](https://drive.google.com/file/d/18PzzCSqX7gY2Uzbp7CCXYdmggodGPNgu/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/adidas-x-Pharrell_Brown-pack_3_16-9.jpg)
-
-Sources: [wwd.com](https://wwd.com/footwear-news/sneaker-news/pharrell-adidas-jellyfish-brown-green-yellow-release-date-1239483923/) · [hypebeast.com](https://hypebeast.com/2026/12/palace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-07
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-08
 
 ## Celebrity & red carpet
 
-### 1. Dune: Part Three in Paris: Zendaya wears copper Louis Vuitton armour, then Schiaparelli; Anya Taylor-Joy in 'blood-splattered' Robert Wun
+### 4. Florence Pugh's off-kilter Vivienne Westwood suit at the Avengers: Doomsday photocall passes 1M views on X
 
-At the 7 December photocall Zendaya wore a custom Louis Vuitton top, leggings and boots in black silk and tulle covered in copper sequins, loosely based on Nicolas Ghesquière's spring 2007 Balenciaga. Vogue reports 26 panels, over 45,000 sequin shapes and 5,000 hours of embroidery by more than 20 artisans. She also wore a hand-woven metallic NatarGeorgiou halter dress, then a sand-coloured custom Schiaparelli gown at the Grand Rex premiere. Taylor-Joy went from a white draped Givenchy by Sarah Burton to a sheer custom Robert Wun gown and veil with red 'blood' embroidery, echoing a shot in the trailer.
+The day after her Iris van Herpen look, Pugh wore a brown Vivienne Westwood fall 2026 skirt suit to the photocall at London's Corinthia Hotel. The jacket has a crooked line of buttons, the short skirt an uneven hem, and she added the label's lace-up Ghillie platform pumps. One fan post passed 1 million views and 35,000 likes.
 
-**Why it matters for On-Model/PiktID:** Hand-cut sequins that follow the body are among the hardest surfaces to reproduce; a strong reference for showing what garment fidelity means.
+**Why it matters for On-Model/PiktID:** Deliberately crooked buttons and uneven hems are exactly what image models 'correct': a good garment-fidelity test piece.
 
-Image (link only): Zendaya in the copper-sequin Louis Vuitton set (via Vogue): [view image](https://assets.vogue.com/photos/6b16e79f24ed66bd056fa0ed/16:9/w_1280,c_limit/Zendaya%20x%20Paris%20Press%20DayMakeup%20by%20me%20using%20@louisvuitton%20Get%20the%20lookLV%20Ombres%20%E2%80%9CWalking%20Down%E2%80%9DLV.jpg)
+Image (link only): [Florence Pugh in Vivienne Westwood](https://www.redcarpet-fashionawards.com/wp-content/uploads/2026/12/florence-pugh-vivienne-westwood-avengers-doomsday-photocall-front-view.jpeg)
 
-Sources: [vogue.com](https://www.vogue.com/article/zendaya-dune-part-three-paris-premiere-louis-vuitton) · [justjared.com](https://www.justjared.com/2026/12/07/anya-taylor-joy-wears-blood-splattered-inspired-dress-to-dune-part-3-paris-premiere-alongside-timothee-chalamet-zendaya-more/) · [redcarpet-fashionawards.com](https://www.redcarpet-fashionawards.com/2026/12/07/anya-taylor-joy-turned-one-second-of-the-dune-trailer-into-a-paris-screening-look/) · [hooksmagazine.com](https://www.hooksmagazine.com/en/post/dune-part-three-the-looks-from-the-paris-premiere) · [x.com](https://x.com/archivedaya/status/2129920637170803021) · [x.com](https://x.com/21metgala/status/2130010851864105165)
+Sources: [redcarpet-fashionawards.com](https://www.redcarpet-fashionawards.com/2026/12/08/florence-pugh-and-vivienne-westwood-will-always-make-sense/) · [x.com](https://x.com/itgirlbackup/status/2130256176944173342)
 
-Influence score: 9/10 · Engagement seen: x archivedaya press tour video: views 612,829, likes 29,255, reposts 3,568; x 21metgala anya post: views 233,524, likes 7,441, reposts 1,072 · Published: 2026-12-07
+Influence score: 7/10 · Engagement seen: x itgirlbackup: 1,046,898 views, 35,594 likes, 2,769 reposts · Published: 2026-12-08
 
-### 4. Michael Jackson's 'Thriller' jacket sells for $13.3M, a record for clothing from a music video
+### 6. Taylor Swift makes a surprise appearance in black Chanel at the Academy Women's Luncheon
 
-The red and black leather jacket went to an unidentified buyer at a Julien's Auctions sale in Abu Dhabi, Rolling Stone reports, citing CNN. Costume designer Deborah Nadoolman Landis gave it exaggerated shoulders and a 'V' shape to bulk up Jackson's frame. The same jacket sold for $1.8M in 2011. The distressed version used in the zombie scenes still belongs to the Jackson estate.
+Swift joined Jessica Alba, Maggie Gyllenhaal and Eva Longoria at the Chanel-sponsored lunch in Los Angeles on 8 December. She wore a simple black Chanel midi dress with matching slingbacks, an updo and red lipstick. Fan account Swiftly Styled identifies the dress as silk from pre-fall 2025, which Chanel has not confirmed in the coverage we read. It is her second black dress in three days, after a velvet Alaïa on 6 December, as awards season builds around her Toy Story 5 song.
 
-Image (link only): Michael Jackson wearing the jacket in the 'Thriller' video (Rolling Stone): [view image](https://www.rollingstone.com/wp-content/uploads/2026/12/michael-jackson-thriller-jacket-auction.jpg)
+Image (link only): [Taylor Swift in black Chanel, with Jessica Alba](https://www.justjared.com/wp-content/uploads/2026/12/taylor-swift-academy-luncheon.jpg)
 
-Sources: [rollingstone.com](https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/) · [x.com](https://x.com/CNN/status/2129977309109055954)
+Sources: [justjared.com](https://www.justjared.com/2026/12/08/taylor-swift-makes-surprise-appearance-at-academy-womens-luncheon-in-black-chanel-dress/) · [x.com](https://x.com/Variety/status/2130469227635339347) · [x.com](https://x.com/theswiftedit/status/2130459806355878034) · [vogue.com](https://www.vogue.com/article/taylor-swift-amps-up-the-lbd-2026-12-07)
 
-Influence score: 7/10 · Engagement seen: x cnn post: views 1,089,156, likes 3,632, reposts 1,537 · Published: 2026-12-07
+Influence score: 7/10 · Engagement seen: x variety photo: 67,311 views, 1,739 likes, 154 reposts · Published: 2026-12-09
 
-### 12. Florence Pugh wears Iris van Herpen couture to the Avengers: Doomsday event in London
+### 7. Emily in Paris says goodbye: Lily Collins wears black Elie Saab to the final-season premiere in New York
 
-Two days after the Dune premiere in Berlin, Pugh wore a look from Van Herpen's fall 2025 couture collection, 'Sympoiesis', at Olympia London on 7 December. WWD describes a fitted, sheer dress with skeletal black and silver lines and a sculptural collar framing the face. Rebecca Corbin-Murray styled it. Both films open on 18 December.
+The sixth and last season premiered on 8 December. Collins wore a strapless black Elie Saab gown with a sheer embellished skirt and Chopard jewellery. Ashley Park chose Vera Wang with Chopard, Philippine Leroy-Beaulieu wore Mugler with Pomellato, and Minnie Driver wore Giorgio Armani. Clips of Driver fixing Collins's dress were shared by E! News on X and TikTok.
 
-Image (link only): Florence Pugh in the sculptural Iris van Herpen collar (WWD): [view image](https://wwd.com/wp-content/uploads/2026/12/florence-pugh-fi_c90562.jpg)
+**Why it matters for On-Model/PiktID:** One of the most product-driven shows on TV ends on 24 December: expect shop-the-look content around it.
 
-Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/florence-pugh-iris-van-herpen-avengers-doomsday-london-1239483861/)
+Image (link only): [Lily Collins in Elie Saab](https://www.justjared.com/wp-content/uploads/2026/12/emily-in-paris-s6.jpg)
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-07
+Sources: [justjared.com](https://www.justjared.com/2026/12/08/lily-collins-emily-in-paris-cast-celebrate-the-shows-final-season-at-new-york-premiere-photos/) · [x.com](https://x.com/netflix/status/2130451060267323455) · [x.com](https://x.com/enews/status/2130472084023496763) · [x.com](https://x.com/MickmickNYC/status/2130491429927686612)
 
-### 13. La Scala opening night: black velvet, sequins and 1990s Armani from the archive
-
-Milan's season opened with Verdi's Otello on 7 December, and Adnkronos describes a mostly black red carpet with a lot of sparkle. Principal dancer Nicoletta Manni wore a silver sequinned slip dress from Giorgio Armani's 1990s archive. Pierfrancesco Favino chose an Armani velvet dinner jacket, Patti Smith a black velvet tuxedo with the bow tie undone, and Roberto Bolle a tailcoat. Il Giorno puts Barbara Berlusconi in Tom Ford. #PrimaScala trended on X in Italy.
-
-**Why it matters for On-Model/PiktID:** Black velvet and sequins are a useful test pair for any image tool: one absorbs light, the other scatters it.
-
-Image (link only): Four-photo collage of guests including Patti Smith (IPA via Adnkronos): [view image](https://www.adnkronos.com/resources/02ac-22407fdd6ea3-a01574b115f4-1000/scala_look_ipa.jpeg)
-
-Sources: [adnkronos.com](https://www.adnkronos.com/spettacoli/prima-scala-look_sPrVQRTdq5uIPWbxEsxPS) · [ilgiorno.it](https://www.ilgiorno.it/milano/cultura/vip-prima-scala-ne6hb34k)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-07
+Influence score: 7/10 · Engagement seen: x netflix arrival video: 65,380 views, 694 likes, 94 reposts · Published: 2026-12-09
 
 ## Social trends (X/TikTok)
 
-No separate item tonight: the Dune looks (no. 1) led fashion on both X and TikTok.
+### 5. Pinterest Predicts 2027: 'Extradressed', 'Plaidstruck', 'Royalberry' and 'Preppy Trekker' lead the fashion trends
+
+Pinterest's yearly forecast compares searches from September 2025 to August 2026 with the year before. Its UK fashion head expects Extradressed, a return to 2010s blogger layering, to matter most commercially: searches for '2010s fashion' rose 125%. Royalberry pairs purple with ripe red ('royal purple outfit' up 245%), and Plaidstruck is about loud checks ('plaid workwear' clicks up 155%). In a study Pinterest commissioned, 72% said they resist being shaped by the same influences as everyone else.
+
+**Why it matters for On-Model/PiktID:** Ready-made styling themes for On-Model demos and templates: layered accessories, bold checks, purple with red.
+
+Image (link only): [Pinterest's Heather Clark beside a Pinterest trend image](https://r.fashionunited.com/Ut4d0ZiyFM0fIzm5djrx2plig4sVAOad2ikR4F-0fas/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDcvcGludGVyZXN0LWdqaWQ4MHp2LTIwMjYtMTItMDcuanhs.jpeg)
+
+Sources: [fashionunited.com](https://fashionunited.com/news/fashion/pinterest-predicts-2027-from-extradressed-to-plaidstruck-what-fashion-retailers-should-plan-for/2026120876192) · [wwd.com](https://wwd.com/fashion-news/fashion-trends/pinterest-2027-trends-royalberry-moss-boss-pixiedusted-1239476585/)
+
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-08
 
 ## TikTok search insights
 
-Creator Search Insights didn't appear for the signed-in desktop account (search, Studio Inspiration and Analytics checked). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**. No content-gap data. Several posts repeat from 7 December with higher counts.
+Creator Search Insights didn't appear for the signed-in desktop account (search and Studio Inspiration checked; Analytics tabs didn't load). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**. No content-gap data. Most posts repeat from 8 December with higher counts.
 
-- Adaptive design: final three prototypes for a quadriplegic teammate: 2.5M views, 227K likes
-- Outfit made from Lego and Ikea bags (episode 3): 2.1M views, 266K likes
-- UNESCO adds Chud Thai national dress: 1.1M views, 161K likes
-- Wedding dress alteration (making a dress bigger): 850K views, 76K likes
-- Zack Bia's Audemars Piguet Royal Oak in white ceramic: 846K views, 52K likes
-- IShowSpeed releasing his own shoe: 616K views, 57K likes
-- Christmas tree made from old clothes: 540K views, 6.5K likes
-- Restoring damaged Louboutins: 448K views, 72K likes
-- Sewing lesson in 60 seconds: threading a machine: 346K views, 42K likes
+- Adaptive design: final three prototypes for a quadriplegic teammate: 2.8M views, 251K likes
+- Outfit made from Lego and Ikea bags (episode 3): 2.2M views, 282K likes
+- UNESCO adds Chud Thai national dress: 1.1M views, 162K likes
+- Zack Bia's Audemars Piguet Royal Oak in white ceramic: 884K views, 54K likes
+- Wedding dress alteration (making a dress bigger): 864K views, 77K likes
+- Styling video with Lil Baby ('needed help with this one'): 853K views, 201K likes
+- IShowSpeed releasing his own shoe: 655K views, 59K likes
+- Christmas tree made from old clothes: 592K views, 7K likes
+- Restoring damaged Louboutins: 466K views, 75K likes
+- Sewing lesson in 60 seconds: threading a machine: 385K views, 48K likes
 
-**Gap On-Model content could fill:** adaptive design is near the top of the list; showing clothes on models with different bodies and abilities is a useful, under-covered angle.
+**Gap On-Model content could fill:** alteration and restoration videos keep drawing views; a short 'same garment, before and after' clip showing every seam kept intact would fit that appetite.
 
 ## Sources checked
 
-- x.com: signed in; home timeline, Explore/trending (Italy; #PrimaScala trending), Top-tab searches since 7 Dec: fashion min_faves:3000, red carpet, AI + fashion/clothing/models (nothing relevant), Fashion Awards. Latest tab not checked
-- tiktok.com: signed in; searches: zendaya paris dune look, fashion news, AI fashion, red carpet outfit (view counts mostly not shown). For You feed not read: the browser connection dropped once. No screen-time screen
-- TikTok Creator Search Insights: not found (no official 'View' banner in search; Studio Inspiration still Trending / Recommended / My inspiration; Analytics still Overview / Content / Viewers / Followers; the sidebar and More menu could not be checked); used the Studio Inspiration stand-in
+- x.com: signed in; home timeline, Top searches since 8 Dec (fashion, AI fashion / virtual try-on, Nano Banana 3, Lululemon, Taylor Swift Chanel, Emily in Paris), one Latest search (fashion AI ecommerce: nothing notable). Two red-carpet searches and the Explore trends list came back empty
+- tiktok.com: signed in; searches: fashion news, AI fashion, emily in paris premiere outfit; a few For You videos (no fashion news). No screen-time screen
+- TikTok Creator Search Insights: not found (no official 'View' banner in search; Studio Inspiration still Trending / Recommended / My inspiration; Analytics tabs didn't load; sidebar and More menu not checked); used the Studio Inspiration stand-in
 - theinterline.com (homepage: nothing new since 3 Dec)
-- businessoffashion.com (IPO article partly paywalled), vogue.com / Vogue Business, wwd.com and Sourcing Journal, fashionunited.com (RSS and articles), hypebeast.com, retaildive.com, modernretail.co, just-style.com, drapersonline.com (headlines, paywalled), theverge.com, techcrunch.com (fashion tag: nothing new), theindustry.fashion, modaes.com, highsnobiety.com (listing didn't render)
-- fortune.com, bloomberg.com (opening only), rollingstone.com, justjared.com, redcarpet-fashionawards.com, hooksmagazine.com, wmagazine.com, theimpression.com, ouispeakfashion.com, adnkronos.com, ilgiorno.it
-- Images: Drive reachable; created 2026/12-08 and uploaded 3 images (Champion hoodie, Saint Laurent/Chanel shoes, Adidas Jellyfish); 7 link-only images
-- Left out: Etsy seller boycott over AI terms (covered 3 Dec; new terms take effect on 16 Dec), Frasers reportedly considering End., Donatella Versace's Ambrogino d'Oro, Swarovski and Tiffany Paris stores, Kennedy Center Honors (no outfit details confirmed), The Verge on 'AI paranoia' around Shrek 5 (not fashion)
+- wwd.com and Sourcing Journal, vogue.com / Vogue Business, fashionunited.com and .uk, fashionnetwork.com, businessoffashion.com (headlines), retaildive.com, modernretail.co, glossy.co, just-style.com, drapersonline.com (headlines), theindustry.fashion, modaes.com, hypebeast.com, thefashionlaw.com, retailtechinnovationhub.com, techcrunch.com, theverge.com, highsnobiety.com (listing didn't render)
+- cloud.google.com, blog.google, edaily.co.kr (AI-translated article), justjared.com, redcarpet-fashionawards.com, testingcatalog.com
+- Images: Drive reachable; created 2026/12-09 and uploaded 2 images (Lululemon shoe, smart ring cover); 7 link-only images
+- Left out: Meta's Muse agent appearing in EU app stores (7 Dec, not announced by Meta), Canva's Cora design agent, UK under-16 social media rules exempting e-commerce sites, Depop CEO Peter Semple leaving, Jennifer Lawrence's Stella McCartney Falabella bag, Famous Footwear closing 50 stores, Bain on luxury footwear, LVMH family coverage
 
 ## Possible LinkedIn angles
 
-- 74% of US consumers want AI in ads disclosed: a three-point checklist for fashion brands (accurate garment, clear label, consent).
-- AI agents bought almost nothing on Black Friday, but they are already searching. Is your product page readable for them?
-- 45,000 hand-cut sequins on one outfit: what couture teaches us about garment fidelity in AI images.
+- Google can now recolour a product by hex code for about 3 cents. What is still hard in fashion images? Crooked buttons, real drape, believable faces.
+- A 5% higher sell-through from a better main photo: why every fashion brand should A/B test its product images.
+- H&M reported 838,000 damaged or faulty returned garments in one year. Returns are now a public number.
