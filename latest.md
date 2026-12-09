@@ -1,12 +1,12 @@
 # Fashion news digest – 9 December 2026
 
-_15 items, 5 of them fashion tech & AI. X and TikTok checked while signed in. Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 2 images stored (Drive + preview), 7 link-only images._
+_15 items, 4 of them fashion tech & AI. X and TikTok checked while signed in. Creator Search Insights still not available on desktop; TikTok Studio trending posts used instead. 2 images stored (Drive + preview), 7 link-only images._
 
 ## Top of the night
 
 1. Google's Nano Banana 3 adds layers, cut-outs and exact recolouring, and names catalogues and virtual try-on as uses.
-2. Vestiaire Collective's trial: better main photos sold 5% more often.
-3. Lululemon drops footwear as revenue falls 9% and warns of a weak holiday quarter.
+2. Lululemon drops footwear as revenue falls 9% and warns of a weak holiday quarter.
+3. Livestreams take 90% of pre-owned luxury spend on TikTok Shop UK.
 
 ## Fashion tech & AI
 
@@ -19,18 +19,6 @@ The new image model, released on 8 December, can edit one object while leaving t
 Sources: [cloud.google.com](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3) · [blog.google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) · [techcrunch.com](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/) · [theverge.com](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator) · [x.com](https://x.com/GoogleDeepMind/status/2130347348953845824) · [x.com](https://x.com/javilopen/status/2130459469553545235)
 
 Influence score: 9/10 · Engagement seen: x googledeepmind launch: 4,117,610 views, 28,754 likes, 4,426 reposts · Published: 2026-12-08
-
-### 2. Vestiaire Collective trial: better main photos sold 5% more often, while livestreams take 90% of pre-owned luxury spend on TikTok Shop UK
-
-In a randomised trial, Vestiaire listings whose main photo was edited with Photoroom sold at a 5% higher rate than those edited with its previous in-house tool, and drew 3-7% more unique page views, with bags and shoes gaining most. Authentication from photos was unaffected. FashionNetwork also cites TikTok Shop's first UK live shopping report: livestreams took 90p of every £1 spent on pre-owned luxury in the year to August, with their sales value up 60%. The article leans on Photoroom, whose CEO is quoted; we found no independent write-up of the trial.
-
-**Why it matters for On-Model/PiktID:** Rare controlled evidence that product photos move sales, and the pitch is 'the tool that doesn't change the product'. On-Model needs an equivalent A/B result with a customer.
-
-Image (link only): [woman holding a pink quilted handbag](https://media.fashionnetwork.com/cdn-cgi/image/fit=cover,width=600,height=600,format=auto/m/c399/d959/4b5b/a6d3/5c27/4eb2/6437/cb3d/69db/a0d6/a0d6.png)
-
-Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Livestreams-account-for-90-of-pre-owned-luxury-sales-by-value-on-tiktok-shop,1891634.html)
-
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-08
 
 ### 8. Lotte's Calibers builds its own virtual try-on model: about 10 seconds per image, no 3D garments needed
 
@@ -68,7 +56,7 @@ Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-08 
 
 ## E-commerce & retail business
 
-### 3. Lululemon's new CEO drops footwear as quarterly revenue falls 9% and the holiday outlook is cut
+### 2. Lululemon's new CEO drops footwear as quarterly revenue falls 9% and the holiday outlook is cut
 
 On her first earnings call as CEO, Nike veteran Heidi O'Neill said Lululemon will stop selling shoes in the first half of 2027, at a cost of $30-35M. Third-quarter revenue fell 9% to $2.3B, with the Americas down 16% and net income down 37.6% to $191.5M. Fourth-quarter revenue could fall by as much as 17%, after a soft Cyber Five. Shares lost about 6% after hours. A three-year plan is due in March.
 
@@ -81,6 +69,18 @@ On her first earnings call as CEO, Nike veteran Heidi O'Neill said Lululemon wil
 Sources: [wwd.com](https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926/) · [retaildive.com](https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/) · [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-details-ceo-heidi-oneill-1239486022/) · [x.com](https://x.com/KobeissiLetter/status/2130418390858871180)
 
 Influence score: 8/10 · Engagement seen: x kobeissiletter: 366,792 views, 2,192 likes, 223 reposts; x zerohedge: 125,880 views, 543 likes, 39 reposts · Published: 2026-12-08
+
+### 3. Livestreams take 90% of pre-owned luxury spend on TikTok Shop UK, because shoppers want to see the details
+
+TikTok Shop's first UK live shopping report says livestreams took 90p of every £1 spent on pre-owned luxury in the year to August, with their sales value up 60%. Reseller Fashionphile broadcasts about 35 hours a week and plans 55-60 in 2027. The appeal is being able to ask for a close-up of a scuffed corner or a clasp. The article, which quotes Photoroom's CEO, also repeats an October result: in a randomised test, Vestiaire Collective listings with a Photoroom-edited main photo sold at a 5% higher rate than with its old in-house tool. Photoroom published that test, without a sample size in the coverage we read.
+
+**Why it matters for On-Model/PiktID:** Buyers pay for visible, truthful detail. Competitor Photoroom is selling on 'the tool that doesn't change the product' with an A/B result; On-Model needs its own with a customer.
+
+Image (link only): [woman holding a pink quilted handbag](https://media.fashionnetwork.com/cdn-cgi/image/fit=cover,width=600,height=600,format=auto/m/c399/d959/4b5b/a6d3/5c27/4eb2/6437/cb3d/69db/a0d6/a0d6.png)
+
+Sources: [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/Livestreams-account-for-90-of-pre-owned-luxury-sales-by-value-on-tiktok-shop,1891634.html) · [channelx.world](https://channelx.world/2026/10/vestiaire-collective-boosts-sales-5-with-photoroom-standardised-product-shots/)
+
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-08
 
 ### 11. H&M's first EU disclosure: 2.1M garments discarded in a year, 838,000 of them damaged or faulty returns
 
@@ -206,12 +206,12 @@ Creator Search Insights didn't appear for the signed-in desktop account (search 
 - TikTok Creator Search Insights: not found (no official 'View' banner in search; Studio Inspiration still Trending / Recommended / My inspiration; Analytics tabs didn't load; sidebar and More menu not checked); used the Studio Inspiration stand-in
 - theinterline.com (homepage: nothing new since 3 Dec)
 - wwd.com and Sourcing Journal, vogue.com / Vogue Business, fashionunited.com and .uk, fashionnetwork.com, businessoffashion.com (headlines), retaildive.com, modernretail.co, glossy.co, just-style.com, drapersonline.com (headlines), theindustry.fashion, modaes.com, hypebeast.com, thefashionlaw.com, retailtechinnovationhub.com, techcrunch.com, theverge.com, highsnobiety.com (listing didn't render)
-- cloud.google.com, blog.google, edaily.co.kr (AI-translated article), justjared.com, redcarpet-fashionawards.com, testingcatalog.com
+- cloud.google.com, blog.google, edaily.co.kr (AI-translated article), justjared.com, redcarpet-fashionawards.com, testingcatalog.com, channelx.world
 - Images: Drive reachable; created 2026/12-09 and uploaded 2 images (Lululemon shoe, smart ring cover); 7 link-only images
 - Left out: Meta's Muse agent appearing in EU app stores (7 Dec, not announced by Meta), Canva's Cora design agent, UK under-16 social media rules exempting e-commerce sites, Depop CEO Peter Semple leaving, Jennifer Lawrence's Stella McCartney Falabella bag, Famous Footwear closing 50 stores, Bain on luxury footwear, LVMH family coverage
 
 ## Possible LinkedIn angles
 
 - Google can now recolour a product by hex code for about 3 cents. What is still hard in fashion images? Crooked buttons, real drape, believable faces.
-- A 5% higher sell-through from a better main photo: why every fashion brand should A/B test its product images.
+- Vestiaire Collective's October test: a better main photo, a 5% higher sale rate. Why every fashion brand should A/B test its product images.
 - H&M reported 838,000 damaged or faulty returned garments in one year. Returns are now a public number.
