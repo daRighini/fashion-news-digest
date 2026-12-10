@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-10](digests/2026/2026-12-10.md) – Princess Diana's 'revenge dress' sells for $7.2M at Sotheby's, a world auction record for any piece of clothing · [Drive images](https://drive.google.com/drive/folders/1yn_qRNwIICMccxu0E3SsRWMbMuyWpxsM)
 - [2026-12-09](digests/2026/2026-12-09.md) – Google launches Nano Banana 3: layers, cut-outs and exact hex-code recolouring, with catalogues and virtual try-on named as uses · [Drive images](https://drive.google.com/drive/folders/1uOEZ9ADuX1Gu9JqV4JN_JS_UZ_4zPtNF)
 - [2026-12-08](digests/2026/2026-12-08.md) – Dune: Part Three in Paris: Zendaya wears copper Louis Vuitton armour, then Schiaparelli; Anya Taylor-Joy in 'blood-splattered' Robert Wun · [Drive images](https://drive.google.com/drive/folders/19Q97Yn7QNx62wpTY5uvU4Y1IuA-lU6Wx)
 - [2026-12-07](digests/2026/2026-12-07.md) – Update: the SSENSE product-image row goes mainstream as a newspaper feature asks whether shoppers can trust clothes photos online · [Drive images](https://drive.google.com/drive/folders/1kQRoTh8XetkPgoIshu8rCDfUgApAYgpm)

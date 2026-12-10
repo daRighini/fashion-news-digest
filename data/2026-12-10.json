@@ -1,0 +1,545 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T04:00:00+01:00",
+ "drive_day_folder_url": "https://drive.google.com/drive/folders/1yn_qRNwIICMccxu0E3SsRWMbMuyWpxsM",
+ "sources_checked": [
+  "x.com: signed in; home timeline, Top searches since 9 Dec (fashion; Dune London premiere; AI fashion / virtual try-on / AI model; revenge dress). Explore not checked",
+  "tiktok.com: signed in; search 'diana revenge dress auction'; TikTok Studio Inspiration > Trending > Beauty & Style. No screen-time screen",
+  "TikTok Creator Search Insights: not found (no official 'View' banner when searching 'Creator Search Insights'; Studio Inspiration still Trending / Recommended / My inspiration; Analytics, sidebar and More menu not checked); used the Studio Inspiration stand-in",
+  "theinterline.com (homepage: nothing new since 3 Dec)",
+  "wwd.com and Sourcing Journal, businessoffashion.com (headlines; most bodies behind paywall), vogue.com/business, fashionunited.com, us.fashionnetwork.com, modernretail.co, glossy.co, techcrunch.com (commerce), hypebeast.com",
+  "spokesman.com (syndicated report), techstartups.com, corporate.zalando.com, yahoo.com (Newsweek op-ed)",
+  "Images: Drive reachable; created 2026/12-10 and uploaded 3 images (Tapstitch T-shirt, Goyard Anjou tote, Supreme hoodie); 3 link-only images",
+  "Left out: Zalando size advice in its assistant (announced 11 Nov, re-reported 9 Dec), Kai Cenat's Amazon deal (not fashion), Quince $10B round (March), Bangladesh order shift (late Nov), Tinker Tailor relaunch (19 Nov), Reuters AI model-contract investigation (27 Oct), Jacquemus Shanghai pop-up, Nike x NOCTA 'Marquis', Halle Bailey's Rene Caovilla sandals, Lululemon footwear follow-ups (covered 9 Dec)"
+ ],
+ "tiktok_search_insights": {
+  "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords",
+  "trending_keywords": [
+   {
+    "keyword": "Adaptive design: final three prototypes for a quadriplegic teammate",
+    "category": "Beauty & Style",
+    "metric": "3.2M views, 284K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Styling video with Lil Baby ('needed help with this one')",
+    "category": "Beauty & Style",
+    "metric": "903K views, 210K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Zack Bia's Audemars Piguet Royal Oak in white ceramic",
+    "category": "Beauty & Style",
+    "metric": "909K views, 55K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Wedding dress alteration (making a dress bigger)",
+    "category": "Beauty & Style",
+    "metric": "891K views, 79K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Christmas tree made from old clothes",
+    "category": "Beauty & Style",
+    "metric": "631K views, 7.4K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Restoring damaged Louboutins",
+    "category": "Beauty & Style",
+    "metric": "474K views, 76K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Cowboy Christmas: real vs fake cowboy (Wrangler, NFR western fashion)",
+    "category": "Beauty & Style",
+    "metric": "440K views, 23K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "Sewing invisible lace onto a scarf corner",
+    "category": "Beauty & Style",
+    "metric": "379K views, 12K likes",
+    "source": "TikTok Studio Inspiration"
+   }
+  ],
+  "content_gaps": []
+ },
+ "items": [
+  {
+   "id": "2026-12-10-diana-revenge-dress",
+   "rank": 1,
+   "category": "Celebrity & red carpet",
+   "headline": "Princess Diana's 'revenge dress' sells for $7.2M at Sotheby's, a world auction record for any piece of clothing",
+   "summary": "The black silk, off-the-shoulder Christina Stambolian dress Diana wore to the Serpentine Gallery in June 1994, the night Prince Charles's TV admission of an affair aired, sold at Sotheby's New York on Wednesday to an unnamed online bidder who plans to preserve it. The estimate was $150,000-300,000. The auctioneer called it the auction record for any fashion garment, and BoF calls it the most expensive dress ever sold at auction. Some early posts on X quoted $5.8M; most outlets report $7.2M.",
+   "why_it_matters": "Garment provenance and the story behind a look drive value; clean, accurate imagery of iconic pieces is what resale and archive sellers compete on.",
+   "influence_score": 9,
+   "engagement": {
+    "x_disclosetv": {
+     "views": 119314,
+     "likes": 999,
+     "reposts": 229
+    },
+    "x_ap": {
+     "views": 59233,
+     "likes": 76,
+     "reposts": 33
+    },
+    "tiktok_voguemagazine": {
+     "likes_shown_in_search": "62K"
+    },
+    "tiktok_sothebys": {
+     "likes_shown_in_search": "18.1K"
+    }
+   },
+   "entities": {
+    "brands": [
+     "Christina Stambolian"
+    ],
+    "people": [
+     "Princess Diana"
+    ],
+    "companies": [
+     "Sotheby's"
+    ],
+    "events": [
+     "Sotheby's New York auction"
+    ]
+   },
+   "source_urls": [
+    "https://www.spokesman.com/stories/2026/dec/09/princess-dianas-revenge-dress-sells-for-record-bre/",
+    "https://www.businessoffashion.com/news/news-analysis/princess-dianas-revenge-dress-sold-for-a-record-58-million/",
+    "https://x.com/AP/status/2130746616088776944",
+    "https://x.com/disclosetv/status/2130703011735310665",
+    "https://www.tiktok.com/@voguemagazine/video/7717354720712609038"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://thumb.spokesman.com/Ccp-B9khjZjkTqBOV4zOOiiGLfg=/2400x1260/smart/media.spokesman.com/photos/2026/12/09/6b19c13eb08a3.hires.jpg",
+    "image_link": "https://thumb.spokesman.com/Ccp-B9khjZjkTqBOV4zOOiiGLfg=/2400x1260/smart/media.spokesman.com/photos/2026/12/09/6b19c13eb08a3.hires.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null
+   },
+   "published_at": "2026-12-09",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-dune-london-premiere",
+   "rank": 2,
+   "category": "Celebrity & red carpet",
+   "headline": "Dune: Part Three London premiere: Zendaya in Lady Gaga's 'Bad Romance' McQueen with Armadillo heels; Anya Taylor-Joy in gold Scherrer couture",
+   "summary": "At Cineworld Leicester Square on Wednesday, Zendaya wore a glossy purple McQueen spring 2010 minidress with a bubble skirt, matching leggings and Armadillo heels, the same look Lady Gaga wore in the 2009 'Bad Romance' video. Anya Taylor-Joy wore a hooded, sequinned dusted-gold Jean-Louis Scherrer spring 2004 couture gown by Stéphane Rolland with Tiffany jewellery (both styled by Law Roach). Florence Pugh wore a star-dusted black Robert Wun gown with a sheer starry cape and headpiece, with Bulgari jewels. Off duty, Zendaya was seen in a pale-yellow blouse and camel draped trousers by Thai label Asava, which WWD says is now eyeing Los Angeles. The film opens on 18 December.",
+   "why_it_matters": "Archive 'method dressing' keeps pushing old runway pieces back into search; brands with archives can turn this into product pages fast.",
+   "influence_score": 8,
+   "engagement": {
+    "x_21metgala_taylor_joy": {
+     "views": 413268,
+     "likes": 21809,
+     "reposts": 2664
+    },
+    "x_21metgala_pugh": {
+     "views": 271244,
+     "likes": 13371,
+     "reposts": 1744
+    },
+    "x_variety_taylor_joy": {
+     "views": 49930,
+     "likes": 2168,
+     "reposts": 275
+    }
+   },
+   "entities": {
+    "brands": [
+     "McQueen",
+     "Jean-Louis Scherrer",
+     "Robert Wun",
+     "Tiffany & Co.",
+     "Bulgari",
+     "Asava"
+    ],
+    "people": [
+     "Zendaya",
+     "Anya Taylor-Joy",
+     "Florence Pugh",
+     "Law Roach",
+     "Lady Gaga",
+     "Rebecca Corbin-Murray",
+     "Polpat Asavaprapha"
+    ],
+    "companies": [],
+    "events": [
+     "Dune: Part Three London premiere"
+    ]
+   },
+   "source_urls": [
+    "https://wwd.com/pop-culture/celebrity-news/dune-part-three-zendaya-florence-anya-london-premiere-1239488444/",
+    "https://wwd.com/footwear-news/shoe-trends/zendaya-mcqueen-armadillo-heels-dune-premiere-1239488312/",
+    "https://wwd.com/fashion-news/designer-luxury/asava-thai-brand-zendaya-dune-tour-law-roach-1239487612/",
+    "https://x.com/21metgala/status/2130758984810344929",
+    "https://x.com/21metgala/status/2130764042398466228",
+    "https://x.com/Variety/status/2130756115868848266"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://wwd.com/wp-content/uploads/2026/12/dune-london-fi.jpg",
+    "image_link": "https://wwd.com/wp-content/uploads/2026/12/dune-london-fi.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null
+   },
+   "published_at": "2026-12-09T21:39:18Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-tapstitch-series-a",
+   "rank": 3,
+   "category": "Fashion tech & AI",
+   "headline": "Tapstitch raises $42M for AI-assisted, made-on-demand apparel, with a run rate above $150M after two years",
+   "summary": "The two-year-old company, founded by CEO Joe Zhou, combines AI-assisted design, demand data, shop software and a manufacturing network in the US and China, making garments only when orders arrive. It says it serves more than 50,000 businesses, has shipped over 6 million garments and plugs into Shopify, Etsy, TikTok Shop and others. Forerunner, HighPost Capital and others backed the Series A. Revenue is an annualised run rate; valuation and margins weren't disclosed.",
+   "why_it_matters": "Tens of thousands of small on-demand brands need product images for garments that don't exist yet: a natural channel for On-Model's flat-to-model and packshot tools.",
+   "influence_score": 7,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Tapstitch"
+    ],
+    "people": [
+     "Joe Zhou"
+    ],
+    "companies": [
+     "Forerunner",
+     "HighPost Capital",
+     "Alpaca Ventures",
+     "General Catalyst",
+     "Shopify",
+     "Etsy",
+     "TikTok Shop"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://techstartups.com/2026/12/09/tapstitch-raises-42m-in-series-a-funding-as-its-ai-powered-fashion-platform-surpasses-150m-in-annualized-revenue-in-just-over-two-years"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-10/tapstitch.jpg",
+    "drive_url": "https://drive.google.com/file/d/1SqHzYenQ5AEvph3uJSirubEgAuY0PR4J/view?usp=drivesdk",
+    "drive_file_id": "1SqHzYenQ5AEvph3uJSirubEgAuY0PR4J",
+    "original_url": "https://techstartups.com/wp-content/uploads/2026/12/TapStitch.jpg",
+    "image_link": null,
+    "width": 1088,
+    "height": 604,
+    "bytes": 26626
+   },
+   "published_at": "2026-12-09",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-accenture-comite-colbert",
+   "rank": 4,
+   "category": "E-commerce & retail business",
+   "headline": "Accenture and Comité Colbert: luxury lost about 65M aspirational buyers, but 9 in 10 who left would come back",
+   "summary": "The study, presented in Paris on Wednesday, polled 3,500 luxury shoppers in 15 countries. People who walked away blamed changes in quality or house codes (34%), unjustified price rises (30%) and a loss of identity (26%); 56% want better service and 55% more personalised recommendations. Accenture expects the personal luxury market to grow 3-5% a year from 2027 to 2030. It also tells houses to make sure LLMs reference them as AI shopping agents play a bigger role.",
+   "why_it_matters": "'Be visible to AI agents' is now in a luxury-industry report: rich, accurate product images and data are part of that.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [],
+    "people": [
+     "Amal Benichou",
+     "Bénédicte Epinay"
+    ],
+    "companies": [
+     "Accenture",
+     "Comité Colbert"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/fashion-news/fashion-features/accenture-comite-colbert-study-luxury-shopping-behavior-1239488036/"
+   ],
+   "image": null,
+   "published_at": "2026-12-09T20:04:17Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-rebag-clair-report",
+   "rank": 5,
+   "category": "E-commerce & retail business",
+   "headline": "Rebag's resale index: Goyard bags keep 121% of retail value, Hermès 120%, and The Row passes 100% for the first time",
+   "summary": "Rebag's seventh Clair Report, based on the past 12 months of primary and resale data, puts Jacquemus among brands keeping at least 85% of value. New creative directors lifted interest in classics: searches for the Lady Dior rose 216% and Chanel's Classic Vanity Case reached 217% retention. Small sizes win at Hermès (Kelly 25 at 161% vs Kelly 40 at 79%), east-west bags and brown leather are rising, and Rolex climbed to 113%.",
+   "why_it_matters": "Resale prices hinge on condition and detail shots; resale platforms are a growing buyer of consistent, accurate product imagery.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Goyard",
+     "Hermès",
+     "The Row",
+     "Jacquemus",
+     "Chanel",
+     "Dior",
+     "Celine",
+     "Balenciaga",
+     "Rolex",
+     "Van Cleef & Arpels",
+     "Cartier",
+     "Bvlgari"
+    ],
+    "people": [
+     "Charles Gorra"
+    ],
+    "companies": [
+     "Rebag"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://fashionunited.com/news/fashion/the-row-crosses-100-percent-resale-value-as-goyard-tops-rebag-ranking/2026120976212"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-10/goyard-anjou.jpg",
+    "drive_url": "https://drive.google.com/file/d/1b7yCu3Iqdr0FbGMfbNYUzexIxrww3mBI/view?usp=drivesdk",
+    "drive_file_id": "1b7yCu3Iqdr0FbGMfbNYUzexIxrww3mBI",
+    "original_url": "https://r.fashionunited.com/NS9EfF7HCilpIZ8JF5DoV8OQwNo0qvcopQ9Z-XOuiA8/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMDgvYm9yc2EtYS1tYW5vLWdveWFyZC1hbmpvdS12ZXJkZS1wZWxsZS0zMzM3OTI3Ni0xLTUtOHFxYndlZmItMjAyMy0xMC0yMy05NTA2dmFsYS0yMDI2LTEyLTA4Lmp4bA.jpeg",
+    "image_link": null,
+    "width": 946,
+    "height": 630,
+    "bytes": 98579
+   },
+   "published_at": "2026-12-09",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-archive-resale-pricing-agent",
+   "rank": 6,
+   "category": "Fashion tech & AI",
+   "headline": "Archive Resale, which runs resale sites for The North Face and Lululemon, is piloting an AI agent that suggests secondhand prices",
+   "summary": "Secondhand items have no list price, and the same jacket can sell for $25 to $60 on different sites. CEO Emily Gittins told Sourcing Journal the company has spent months testing a pricing agent that weighs the original price, wear, repairs, rarity and demand across tens of thousands of old SKUs. A person still approves each price and the brand decides. Archive Resale runs white-label resale for more than 50 brands, including New Balance.",
+   "why_it_matters": "Brand-run resale means thousands of one-off listings that each need photos; agents that price them will want images that show condition clearly.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "The North Face",
+     "Lululemon",
+     "New Balance"
+    ],
+    "people": [
+     "Emily Gittins"
+    ],
+    "companies": [
+     "Archive Resale",
+     "eBay",
+     "Poshmark",
+     "ThredUp"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/sourcing-journal/industry-news/archive-resale-thrifting-secondhand-shopping-1239488596/"
+   ],
+   "image": null,
+   "published_at": "2026-12-09T21:49:03Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-de-rigo-rayneo",
+   "rank": 7,
+   "category": "Fashion tech & AI",
+   "headline": "Eyewear group De Rigo (Police, Lozza, Chopard licence) buys into Chinese AI smart-glasses unicorn RayNeo",
+   "summary": "The Italian group joined RayNeo's Series C, which made the company a unicorn; terms weren't disclosed. Omdia says RayNeo passed one million smart glasses sold by the end of Q3 2026, second only to Meta. De Rigo wants to combine RayNeo's AR and AI hardware with its own design, manufacturing and distribution; its vice-chairman called smart glasses 'a new gateway to AI platforms'.",
+   "why_it_matters": "Traditional eyewear groups are adding tech frames to their ranges; smart glasses are hard to shoot well, which is an opening for On-Model's eyewear imagery.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Police",
+     "Lozza",
+     "Chopard",
+     "Furla",
+     "Porsche Design",
+     "RayNeo"
+    ],
+    "people": [
+     "Maurizio Dessolis"
+    ],
+    "companies": [
+     "De Rigo",
+     "RayNeo",
+     "Omdia",
+     "Meta"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://us.fashionnetwork.com/news/De-rigo-invests-in-smart-glasses-via-stake-in-chinese-unicorn-rayneo,1891888.html"
+   ],
+   "image": null,
+   "published_at": "2026-12-09T14:22:11Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-abercrombie-ruehl",
+   "rank": 8,
+   "category": "Brands, launches & deals",
+   "headline": "Abercrombie & Fitch quietly brings back Ruehl as a premium online line, with $550 leather coats and cashmere",
+   "summary": "'Ruehl by Abercrombie & Fitch' appeared on the A&F site this week as a women's-only line of finer yarns, leather and suede: a $550 cashmere-silk cardigan, a $550 belted leather coat, a $500 bomber and $250 cashmere sweaters. The original Ruehl launched in 2004, reached about 30 stores and closed in 2009. WWD reads it as a push to reach older, wealthier shoppers.",
+   "why_it_matters": "A big retailer is launching a new line online first; premium lines need premium-looking product pages from day one.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Ruehl",
+     "Abercrombie & Fitch",
+     "Hollister"
+    ],
+    "people": [],
+    "companies": [
+     "Abercrombie & Fitch Co."
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/business-news/retail/abercrombie-fitch-ruehl-revival-1239488437/"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://wwd.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-4.07.43-PM.jpg",
+    "image_link": "https://wwd.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-4.07.43-PM.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null
+   },
+   "published_at": "2026-12-09T22:15:54Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-virgil-abloh-the-codes",
+   "rank": 9,
+   "category": "Brands, launches & deals",
+   "headline": "'Virgil Abloh: The Codes' opens at The Shed in New York, with Supreme reissuing his Pan-African flag box logo as a $250 hoodie",
+   "summary": "The exhibition runs from 9 December to 18 January 2027. Supreme and the Virgil Abloh Foundation are selling a white hoodie with the box logo recoloured in the red, black and green of the Pan-African flag, a design first shown as a T-shirt at Abloh's 2019 Chicago retrospective; that tee later sold for $11.5K, according to Hypebeast. Chief Keef, who wore the original, is back in the new campaign.",
+   "why_it_matters": null,
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Supreme",
+     "Off-White"
+    ],
+    "people": [
+     "Virgil Abloh",
+     "Chief Keef",
+     "Ari Marcopoulos"
+    ],
+    "companies": [
+     "Virgil Abloh Foundation",
+     "The Shed"
+    ],
+    "events": [
+     "Virgil Abloh: The Codes"
+    ]
+   },
+   "source_urls": [
+    "https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-box-logo-the-codes-nyc"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-10/supreme-pan-african-box-logo-hoodie.jpg",
+    "drive_url": "https://drive.google.com/file/d/1oezi9Xym-YgUernL18qEzeOs8VuDsd1M/view?usp=drivesdk",
+    "drive_file_id": "1oezi9Xym-YgUernL18qEzeOs8VuDsd1M",
+    "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F09%2Fvirgil-abloh-supreme-pan-african-box-logo-the-codes-nyc-x-card.jpg?q=100",
+    "image_link": null,
+    "width": 1280,
+    "height": 640,
+    "bytes": 122305
+   },
+   "published_at": "2026-12-09T17:02:59Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-snap-winter-village",
+   "rank": 10,
+   "category": "Fashion tech & AI",
+   "headline": "Snapchat reopens its AR 'Winter Village' with Burberry, Dolce & Gabbana Beauty and Sephora",
+   "summary": "The augmented-reality shopping lens, styled on Paris and Milan arcades, runs until the end of December. Snap says last year's first edition, with Chopard, Boss and Lancôme in eight markets, logged 95 million lens plays and reached 20 million people, with about 8.5 seconds average interaction. These are Snap's own figures.",
+   "why_it_matters": "AR lenses build reach at the top of the funnel; the product page, and its images, still has to convert.",
+   "influence_score": 5,
+   "engagement": {
+    "snap_2025_edition": {
+     "lens_plays": "95M",
+     "reach": "20M"
+    }
+   },
+   "entities": {
+    "brands": [
+     "Burberry",
+     "Dolce & Gabbana Beauty",
+     "Sephora"
+    ],
+    "people": [],
+    "companies": [
+     "Snap"
+    ],
+    "events": [
+     "Snap Winter Village"
+    ]
+   },
+   "source_urls": [
+    "https://us.fashionnetwork.com/news/Snap-winter-village-is-back-in-ar-link-with-burberry-dolce-gabbana-sephora,1891774.html"
+   ],
+   "image": null,
+   "published_at": "2026-12-09T09:33:09Z",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-10-hermes-london-show",
+   "rank": 11,
+   "category": "Brands, launches & deals",
+   "headline": "Hermès will take its next 'second chapter' women's show to London on 2 June 2027",
+   "summary": "Nadège Vanhée will restage and extend her autumn/winter 2027 collection in London, a year after Hermès opened its New Bond Street megastore. It follows New York (2024), Shanghai (2025) and Los Angeles (2026), part of a push to meet top clients where they live, even as the end of tax-free shopping weighs on London sales.",
+   "why_it_matters": null,
+   "influence_score": 5,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Hermès"
+    ],
+    "people": [
+     "Nadège Vanhée",
+     "Axel Dumas"
+    ],
+    "companies": [
+     "Hermès"
+    ],
+    "events": [
+     "Hermès 'second chapter' show, London"
+    ]
+   },
+   "source_urls": [
+    "https://www.businessoffashion.com/news/luxury/hermes-to-stage-next-second-act-show-in-london-in-june/"
+   ],
+   "image": null,
+   "published_at": "2026-12-08",
+   "verified": true,
+   "is_update": false
+  }
+ ]
+}
