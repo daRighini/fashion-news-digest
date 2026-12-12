@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-12](digests/2026/2026-12-12.md) – The Interline: Nano Banana 3 puts precise editing inside the model, and a shake-out of fashion's AI photo-studio vendors may come sooner than expected · [Drive images](https://drive.google.com/drive/folders/1gjtp7jLmw6I5Z8tjEI6liPjU4C4BF_M2)
 - [2026-12-11](digests/2026/2026-12-11.md) – CFDA and OpenAI show the first results of their two-year Innovation Hub: seven designer brands paired with AI developers · [Drive images](https://drive.google.com/drive/folders/1Tcqeout9fnRktcTBke4scJ4xRHfT4E7R)
 - [2026-12-10](digests/2026/2026-12-10.md) – Princess Diana's 'revenge dress' sells for $7.2M at Sotheby's, a world auction record for any piece of clothing · [Drive images](https://drive.google.com/drive/folders/1yn_qRNwIICMccxu0E3SsRWMbMuyWpxsM)
 - [2026-12-09](digests/2026/2026-12-09.md) – Google launches Nano Banana 3: layers, cut-outs and exact hex-code recolouring, with catalogues and virtual try-on named as uses · [Drive images](https://drive.google.com/drive/folders/1uOEZ9ADuX1Gu9JqV4JN_JS_UZ_4zPtNF)

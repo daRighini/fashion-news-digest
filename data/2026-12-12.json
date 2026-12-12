@@ -1,0 +1,620 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:05:00+01:00",
+  "drive_day_folder_url": "https://drive.google.com/drive/folders/1gjtp7jLmw6I5Z8tjEI6liPjU4C4BF_M2",
+  "sources_checked": [
+    "x.com: signed in; home timeline (For you), Explore trending (no trends rendered), Top searches since 11 Dec: fashion, AI fashion / AI model / virtual try-on, red carpet (min 500 likes), premiere/gala/awards outfits (min 2,000 likes)",
+    "tiktok.com: not reachable this run (every page, including tiktok.com and TikTok Studio, timed out before loading; X and news sites loaded normally through the same browser)",
+    "TikTok Creator Search Insights: not checked (TikTok unreachable); no Studio Inspiration stand-in either",
+    "theinterline.com (homepage; 11 Dec analysis ranked #1)",
+    "wwd.com and Sourcing Journal, businessoffashion.com (headlines only, paywalled), vogue.com/business and vogue.com, techcrunch.com (commerce), modernretail.co, retaildive.com, just-style.com, hypebeast.com, theverge.com (AI), corporate.zalando.com; fashionunited.com (page didn't render)",
+    "Event coverage: parade.com and Yahoo menswear roundup ('Artificial' premiere), Forbes and France 24 (Diana dress buyer)",
+    "Images: Drive reachable; created 2026/12-12 and uploaded 2 images (Barneys at Costco stand, Stuart Weitzman x Jared Ellner shoes); 7 link-only images; other items had no usable apparel image",
+    "Left out: Depop CEO Peter Semple leaving (noted 9 Dec), Meta Muse EU launch (noted 9 Dec), Rihanna Lady Dior 2027 campaign (launched in November; Dior re-posted it on X, 117K views), Birkenstock analyst reactions (covered 11 Dec), Revlon loan, Symrise deal plans, Chanel family office promotion, OVO x NFL capsule, Sanremo red carpet (music, not fashion-led), ostrich-feather mislabelling investigation (10 Dec, paywalled)"
+  ],
+  "tiktok_search_insights": null,
+  "items": [
+    {
+      "id": "2026-12-12-interline-image-model-shakeout",
+      "rank": 1,
+      "category": "Fashion tech & AI",
+      "headline": "The Interline: Nano Banana 3 puts precise editing inside the model, and a shake-out of fashion's AI photo-studio vendors may come sooner than expected",
+      "summary": "In its weekly analysis, The Interline calls AI image generation for fashion the most crowded tech segment it has tracked, with fidelity improving only slowly. After testing Google's Nano Banana 3, it found raw generations weaker (flat compositions, rubbery skin, generic faces) but one-shot outfit swaps on existing images strong enough that more brands may try to build their own AI photo studios. It also points to Zalando's note that richer product-page content brought about 3% more bag adds, nearly 7% longer engagement and just over 2% fewer returns, and to Black Forest Labs buying Mimic Robotics as image models move toward physical AI.",
+      "why_it_matters": "Directly about On-Model's market: when editing is native to frontier models, the moat moves to garment accuracy, consistency across shots and workflow, not access to a model.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Zalando"
+        ],
+        "people": [
+          "Robin Rombach"
+        ],
+        "companies": [
+          "Google",
+          "Black Forest Labs",
+          "Mimic Robotics",
+          "Graswald",
+          "Mecka"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.theinterline.com/2026/12/11/what-if-mature-image-models-were-just-the-start-nano-banana-3-in-fashion/",
+        "https://corporate.zalando.com/en/fashion/product-page-reimagined-bringing-together-data-and-inspiration-more-personal-shopping"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://www.theinterline.com/wp-content/uploads/2026/12/Desert-After-Dark-—-Opening-shot-original.jpg",
+        "image_link": "https://www.theinterline.com/wp-content/uploads/2026/12/Desert-After-Dark-—-Opening-shot-original.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "The Interline's own AI-generated campaign test ('Desert After Dark'): three synthetic models in a plaid coat, denim jacket and black coat"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-puma-licensing-partner-loss",
+      "rank": 2,
+      "category": "E-commerce & retail business",
+      "headline": "Puma warns its 2026 operating loss will be worse than guided because US licensing partner United Legwear can't pay",
+      "summary": "Puma said one licensing partner in the US and Canada failed to meet its payment obligations, leading to an impairment of receivables that will cut 2026 operating profit by about €30 million; the previous guidance was an operating loss of €80-130 million. A spokesperson named the partner as United Legwear, with which Puma swapped a joint venture for a licence at the end of 2025. Puma expects an impact on 2027 too, and its shares fell 1.9% in Frankfurt.",
+      "why_it_matters": "Another squeeze on sportswear budgets: brands in turnaround mode look for cheaper ways to produce the same content volume.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Puma"
+        ],
+        "people": [],
+        "companies": [
+          "United Legwear"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.investing.com/news/stock-market-news/puma-warns-of-bigger-2026-operating-loss-due-to-licensing-partner-impairment-5082506",
+        "https://www.businessoffashion.com/news/sports/puma-warns-of-steeper-loss-citing-strained-licensing-partner/"
+      ],
+      "image": null,
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-tiktok-shop-bfcm-1b",
+      "rank": 3,
+      "category": "E-commerce & retail business",
+      "headline": "TikTok Shop: creators drove $1B of US sales over Black Friday-Cyber Monday, with 10M buyers and 29B livestream views",
+      "summary": "TikTok says more than 10 million customers bought through TikTok Shop over the four-day weekend, and 1.5 million hours of livestreams were viewed more than 29 billion times. Creator-driven sales rose 47% year on year, content-driven purchases grew more than 91%, and the number of US sellers passing $100,000 in sales rose 81%. Sephora, Birkenstock and Stanley 1913 are among this year's newcomers.",
+      "why_it_matters": "Content-led commerce keeps scaling: every listing needs scroll-stopping product visuals and fast variants for creators.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Sephora",
+          "Birkenstock",
+          "Stanley 1913"
+        ],
+        "people": [],
+        "companies": [
+          "TikTok",
+          "ByteDance"
+        ],
+        "events": [
+          "Black Friday / Cyber Monday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/"
+      ],
+      "image": null,
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-amal-clooney-gucci-vatican",
+      "rank": 4,
+      "category": "Celebrity & red carpet",
+      "headline": "Amal Clooney meets Pope Leo XIV in a custom black Gucci skirt suit by Demna, ten years after her Atelier Versace Vatican look",
+      "summary": "For an audience with Pope Leo XIV with George Clooney ahead of the Vatican Christmas concert, Amal Clooney wore a custom black skirt suit from Gucci's spring 2027 'Store Show' collection: notched-lapel jacket with three tonal buttons and a sculpted, gently flared waist, a narrow midcalf skirt, black pointed satin pumps, a black pillbox hat and a small Gucci Bamboo 1947 bag. WWD reads it as a sign of Demna exploring Gucci's 'bourgeois' heritage.",
+      "why_it_matters": "Heritage tailoring in all-black is hard to photograph well; a reference for how luxury houses want dark garments rendered.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Gucci"
+        ],
+        "people": [
+          "Amal Clooney",
+          "George Clooney",
+          "Demna",
+          "Pope Leo XIV"
+        ],
+        "companies": [
+          "Kering"
+        ],
+        "events": [
+          "Vatican Christmas concert"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/pop-culture/celebrity-news/amal-clooney-gucci-vatican-pope-leo-style-1239492025/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/amal-clooney-gucci-vatican-pope-leo-style.jpg",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/amal-clooney-gucci-vatican-pope-leo-style.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Amal Clooney in the custom black Gucci skirt suit with George Clooney in Vatican City (Greg Williams via WWD)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-gap-ai-traffic-threedium-myla",
+      "rank": 5,
+      "category": "Fashion tech & AI",
+      "headline": "Gap's AI-referred traffic grew nearly eightfold over Black Friday weekend; Threedium puts configurable 3D products inside shopping agents",
+      "summary": "Sourcing Journal's agentic-commerce column reports that Gap Inc. saw traffic from AI platforms to its US sites grow nearly eightfold year on year over Black Friday-Cyber Monday; still a small share, but with higher conversion, revenue per visit and order value. Meta's Muse agent has also launched in the EU. London's Threedium unveiled Project Myla, which shows live 3D products inside chatbots and agents: in its demo a shopper asks Muse for a bag, then changes colour, adds a charm and a monogram by voice before checkout.",
+      "why_it_matters": "Agents need a product representation they can show and change on request; accurate, editable product visuals become the interface.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Gap",
+          "Old Navy",
+          "Banana Republic",
+          "Athleta"
+        ],
+        "people": [
+          "Sven Gerjets",
+          "Mike Charalambous"
+        ],
+        "companies": [
+          "Gap Inc.",
+          "Meta",
+          "Threedium"
+        ],
+        "events": [
+          "Black Friday / Cyber Monday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-small-wins-gap-meta-threedium-1239491001/"
+      ],
+      "image": null,
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-rent-the-runway-cto-avatars",
+      "rank": 6,
+      "category": "Fashion tech & AI",
+      "headline": "Rent the Runway names a new CTO; its in-app avatars showing looks on a range of figures lifted outfit 'hearts' by 19%",
+      "summary": "Rent the Runway appointed Chris Teufel, ex-CIO of Thorne and a 15-year Nordstrom e-commerce veteran, as chief technology officer, the latest Nordstrom alum in its C-suite since co-founder Jennifer Hyman left in May. On her first earnings call, CEO Paige Thomas said outfit engagement in the app rose to about 42% from 35%, and that avatars added in August, which show recommended looks on different body types, raised hearting within outfits by 19%.",
+      "why_it_matters": "Hard evidence that showing clothes on diverse bodies lifts engagement: a ready sales proof point for on-model imagery.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Rent the Runway"
+        ],
+        "people": [
+          "Chris Teufel",
+          "Paige Thomas",
+          "Jennifer Hyman"
+        ],
+        "companies": [
+          "Rent the Runway",
+          "Nordstrom",
+          "Thorne"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/"
+      ],
+      "image": null,
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-google-synthid-c2pa",
+      "rank": 7,
+      "category": "Fashion tech & AI",
+      "headline": "Google's SynthID Detector now reads C2PA content credentials, and its Verify AI image API is generally available",
+      "summary": "Google's AI content detector, rolling out globally, now also shows C2PA content credentials, such as the tools used and the edit history, on top of its own SynthID watermark, which only a few companies use. C2PA is supported by Adobe Photoshop and cameras from Canon, Nikon and Sony. Google Cloud's Verify AI API, which checks pixels for generative traces and C2PA signatures, model names and edit history, became generally available for images, and HeyGen will adopt SynthID.",
+      "why_it_matters": "AI-made product images will be easier to detect and label; worth deciding now how On-Model outputs carry credentials for brands that must disclose.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [],
+        "companies": [
+          "Google",
+          "Adobe",
+          "HeyGen",
+          "OpenAI",
+          "Canon",
+          "Nikon",
+          "Sony"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      ],
+      "image": null,
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-chalamet-zendaya-mcqueen-edit",
+      "rank": 8,
+      "category": "Social trends (X/TikTok)",
+      "headline": "Update: Timothée Chalamet posts an edit of himself in Zendaya's 'Bad Romance' McQueen look, and X runs with it",
+      "summary": "Hours after the Dune: Part Three London premiere, Chalamet shared on his Instagram story a picture with his head swapped onto Zendaya's archival Alexander McQueen spring 2010 look (styled by Law Roach). Pop Crave's post of it passed 226,000 views and 7,000 likes on X. Zendaya's McQueen look itself was covered on 10 December.",
+      "why_it_matters": "A celebrity 'outfit swap' going viral shows how normal edited fashion imagery has become for audiences.",
+      "influence_score": 6,
+      "engagement": {
+        "x_popcrave": {
+          "views": 226305,
+          "likes": 7294,
+          "reposts": 292,
+          "replies": 79,
+          "bookmarks": 178
+        }
+      },
+      "entities": {
+        "brands": [
+          "Alexander McQueen"
+        ],
+        "people": [
+          "Timothée Chalamet",
+          "Zendaya",
+          "Law Roach"
+        ],
+        "companies": [],
+        "events": [
+          "Dune: Part Three London premiere"
+        ]
+      },
+      "source_urls": [
+        "https://x.com/PopCrave/status/2131201772051911120",
+        "https://www.thereminder.ca/timothee-chalamet-trolls-zendaya-after-her-spectacular-look-in-london/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://pbs.twimg.com/media/HZOMt2sWcAEnX83?format=jpg&name=orig",
+        "image_link": "https://pbs.twimg.com/media/HZOMt2sWcAEnX83?format=jpg&name=orig",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Chalamet's edited picture of himself in Zendaya's McQueen premiere look (via @PopCrave)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-12-artificial-premiere-garfield-hearst",
+      "rank": 9,
+      "category": "Celebrity & red carpet",
+      "headline": "'Artificial', the OpenAI film, premieres in LA: Andrew Garfield (Sam Altman) in burgundy Gabriela Hearst, Monica Barbaro in a white vest and mermaid skirt",
+      "summary": "At Neon's Los Angeles premiere of Luca Guadagnino's 'Artificial' at the TCL Chinese Theatre on 10 December, Andrew Garfield, who plays Sam Altman, wore a burgundy Gabriela Hearst suit with a matching shirt and a Breguet Classique watch. Monica Barbaro, who plays Mira Murati, wore a white vest with a mermaid skirt (designer not named in the sources). Pop Base's red-carpet clip of the cast passed 240,000 views on X.",
+      "why_it_matters": "A Hollywood film about OpenAI keeps AI in the cultural spotlight through awards season; an easy hook for AI-in-fashion content.",
+      "influence_score": 6,
+      "engagement": {
+        "x_popbase_cast_clip": {
+          "views": 240000,
+          "likes": 1100,
+          "reposts": 68
+        },
+        "x_popbase_garfield_clip": {
+          "views": 122000,
+          "likes": 1500,
+          "reposts": 98
+        }
+      },
+      "entities": {
+        "brands": [
+          "Gabriela Hearst",
+          "Breguet"
+        ],
+        "people": [
+          "Andrew Garfield",
+          "Monica Barbaro",
+          "Luca Guadagnino",
+          "Yura Borisov"
+        ],
+        "companies": [
+          "Neon",
+          "OpenAI"
+        ],
+        "events": [
+          "'Artificial' Los Angeles premiere"
+        ]
+      },
+      "source_urls": [
+        "https://parade.com/celebrities/andrew-garfield-wraps-arm-around-monica-barbaro-artificial-premiere",
+        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/menswear-end-week-red-carpet-230148246.html",
+        "https://x.com/PopBase/status/2131235080068804667"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://parade.com/.image/ODowMDAwMDAwMDAyODE3MTEw/los-angeles-premiere-of-neons-artificial.jpg?profile=share16-9",
+        "image_link": "https://parade.com/.image/ODowMDAwMDAwMDAyODE3MTEw/los-angeles-premiere-of-neons-artificial.jpg?profile=share16-9",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Andrew Garfield and Monica Barbaro at the Los Angeles premiere of 'Artificial' (Parade)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-kate-middleton-emilia-wickstead",
+      "rank": 10,
+      "category": "Celebrity & red carpet",
+      "headline": "The Princess of Wales hosts her 'Together at Christmas' carol service in a red-and-green plaid Emilia Wickstead coat",
+      "summary": "At Westminster Abbey on Friday evening, Kate Middleton wore a fitted green and red plaid coat by Emilia Wickstead with a sharp collar and rounded shoulders, dark neutrals, black Ralph Lauren boots and Princess Diana's sapphire earrings. The service, started in 2021, airs in the UK on 24 December.",
+      "why_it_matters": "Royal looks sell out fast; tartan coats will be pushed hard by retailers this week.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Emilia Wickstead",
+          "Ralph Lauren",
+          "Catherine Walker"
+        ],
+        "people": [
+          "Kate Middleton",
+          "Prince William"
+        ],
+        "companies": [],
+        "events": [
+          "Together at Christmas carol service 2026"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/pop-culture/celebrity-news/kate-middleton-emilia-wickstead-together-at-christmas-2026-1239491865/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/kate-middleton-fi_917085.jpg",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/kate-middleton-fi_917085.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Kate Middleton in the plaid Emilia Wickstead coat (collar visible), Westminster Abbey (Chris Jackson/Getty via WWD)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-barneys-new-york-costco",
+      "rank": 11,
+      "category": "Brands, launches & deals",
+      "headline": "Barneys New York knitwear lands at Costco, and Vogue isn't impressed",
+      "summary": "Authentic Brands Group, which bought the Barneys name after its 2019 bankruptcy, now licenses a Barneys New York knitwear stand at Costco. Vogue visited the Brooklyn store: crewnecks, polos and quarter-zips in maroon, black and grey, priced from $15 cashmere socks to a $170 cashmere hoodie; decent product, but with little of the old store's magic.",
+      "why_it_matters": "Licensed brand names on mass channels need lots of clean product imagery at low cost per SKU.",
+      "influence_score": 5,
+      "engagement": {
+        "x_vogue_post": {
+          "views": 4904,
+          "likes": 4,
+          "reposts": 1
+        }
+      },
+      "entities": {
+        "brands": [
+          "Barneys New York"
+        ],
+        "people": [],
+        "companies": [
+          "Authentic Brands Group",
+          "Costco"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/barneys-new-york-costco"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-12/barneys-new-york-costco.jpg",
+        "drive_url": "https://drive.google.com/file/d/1xSZZfPwogUa8hT2FXYulCcOlDwP2ERmS/view?usp=drivesdk",
+        "drive_file_id": "1xSZZfPwogUa8hT2FXYulCcOlDwP2ERmS",
+        "original_url": "https://assets.vogue.com/photos/6b1c68fe2c60ddaf5880584c/master/pass/F3C3F01E-2934-492C-8FB6-477F10BBCB61_1_105_c.jpeg",
+        "image_link": null,
+        "width": 768,
+        "height": 1024,
+        "bytes": 212607,
+        "caption": "Barneys New York sweater stand inside a Costco warehouse in Brooklyn (Vogue)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-vivienne-westwood-mexico-city",
+      "rank": 12,
+      "category": "Brands, launches & deals",
+      "headline": "Vivienne Westwood stages its first Latin American runway in Mexico City",
+      "summary": "On 10 December the house showed its spring/summer 2027 co-ed collection by Andreas Kronthaler in Plaza de la República, under the Monumento a la Revolución, opened by a folkloric dance company and closed by mariachis. Deckchair stripes, grape prints and pastel tartans mixed with baroque cuts, hidden corsets, hemp knits and Cluny lace, ending with a decorated wedding gown; a local artisan rebuilt the Westwood orb in flowers.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Vivienne Westwood"
+        ],
+        "people": [
+          "Andreas Kronthaler"
+        ],
+        "companies": [],
+        "events": [
+          "Vivienne Westwood SS27 Mexico City show"
+        ]
+      },
+      "source_urls": [
+        "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fvivienne-westwood-mexico-city-spring-summer-2027-runway-tw.jpg",
+        "image_link": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fvivienne-westwood-mexico-city-spring-summer-2027-runway-tw.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Three runway looks: grape-print tee, floral-headdress white gown, striped shirt with white jacket (Hypebeast)"
+      },
+      "published_at": "2026-12-10",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-stuart-weitzman-jared-ellner",
+      "rank": 13,
+      "category": "Brands, launches & deals",
+      "headline": "Stuart Weitzman launches a shoe capsule with Sabrina Carpenter's stylist Jared Ellner",
+      "summary": "Caleres-owned Stuart Weitzman released three styles designed with stylist Jared Ellner, his first shoe line: a knee-high black leather boot with a sculpted heel, a ruched-toe loafer in black leather or boysenberry calf hair, and a two-piece T-strap pump in black or brownstone satin, all with buckles, heart charms and upcycled materials. Prototypes were made in the brand's factories in Elda, Spain.",
+      "why_it_matters": "Stylist collaborations are a fast way for footwear brands to borrow celebrity reach; drops like this need campaign-grade imagery quickly.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Stuart Weitzman"
+        ],
+        "people": [
+          "Jared Ellner",
+          "Sabrina Carpenter",
+          "Emma Chamberlain"
+        ],
+        "companies": [
+          "Caleres"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-jared-ellner-shoe-collection-details-1239492698/"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-12/stuart-weitzman-jared-ellner.jpg",
+        "drive_url": "https://drive.google.com/file/d/1go3Stj1EtKcG3MoITbNhXU4Xu0wbf992/view?usp=drivesdk",
+        "drive_file_id": "1go3Stj1EtKcG3MoITbNhXU4Xu0wbf992",
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/Stuart.jpg",
+        "image_link": null,
+        "width": 1200,
+        "height": 713,
+        "bytes": 333872,
+        "caption": "SW x Jared Ellner T-strap pump in black satin and knee-high black leather boot (courtesy Stuart Weitzman via WWD)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-12-diana-revenge-dress-buyer",
+      "rank": 14,
+      "category": "Brands, launches & deals",
+      "headline": "Update: Chilean collector Luis Enrique Yarur Rey, founder of the Museo de la Moda, bought Diana's 'revenge dress'",
+      "summary": "The buyer of the $7.2 million dress (about $5.8 million before fees), a record for clothing at auction, is the Chilean banker who founded Santiago's Museo de la Moda. He told Forbes it won't go on permanent display there: it will appear in 'Diana: the Power of Fashion' in Paris from late June 2027 to January 2028, then be lent case by case. The Washington Post's post on X about the reveal drew about 25,000 views.",
+      "why_it_matters": null,
+      "influence_score": 4,
+      "engagement": {
+        "x_washingtonpost": {
+          "views": 24630,
+          "likes": 46,
+          "reposts": 17
+        }
+      },
+      "entities": {
+        "brands": [],
+        "people": [
+          "Princess Diana",
+          "Luis Enrique Yarur Rey"
+        ],
+        "companies": [
+          "Sotheby's",
+          "Museo de la Moda"
+        ],
+        "events": [
+          "Diana: the Power of Fashion (Paris, 2027)"
+        ]
+      },
+      "source_urls": [
+        "https://www.forbes.com/sites/maryroeloffs/2026/12/11/what-the-princess-diana-revenge-dress-buyer-plans-to-do-with-it/",
+        "https://www.france24.com/en/live-news/20261210-chile-museum-revealed-as-buyer-of-diana-s-revenge-dress",
+        "https://x.com/washingtonpost/status/2131414990850519471"
+      ],
+      "image": null,
+      "published_at": "2026-12-10",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-12-columbia-star-wars-andor",
+      "rank": 15,
+      "category": "Brands, launches & deals",
+      "headline": "Columbia and Star Wars mark 10 years of 'Rogue One' with a screen-accurate Cassian Andor outerwear capsule",
+      "summary": "The collection, out on 16 December on Columbia's webstore, ranges from a $45 cap to two $600 pieces: the Morlana One jacket from Andor's first season and a waterproof anniversary reissue of Cassian's Jedha parka with Omni-Heat Infinity lining. Other jackets and a vest reference Coruscant, Yavin 4 and Eadu, with hidden Aurebesh messages.",
+      "why_it_matters": null,
+      "influence_score": 4,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Columbia",
+          "Star Wars"
+        ],
+        "people": [],
+        "companies": [
+          "Columbia Sportswear",
+          "Lucasfilm"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fstar-wars-x-columbia-cassian-andor-outerwear-release-info-tw.jpg",
+        "image_link": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fstar-wars-x-columbia-cassian-andor-outerwear-release-info-tw.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Two models in navy utility vests with tan patches over cream sweatshirts (Columbia via Hypebeast)"
+      },
+      "published_at": "2026-12-11",
+      "verified": true,
+      "is_update": false
+    }
+  ]
+}
