@@ -1,209 +1,144 @@
-# Fashion news digest – 12 December 2026
+# Fashion news digest – 13 December 2026
 
-_15 items, 4 of them fashion tech & AI. X checked while signed in. TikTok didn't load this run, so no TikTok or Creator Search Insights data. 2 images stored (Drive + preview), 7 link-only images._
+_9 items, 2 of them fashion tech & AI (a quiet weekend for industry news). X and TikTok checked while signed in; Creator Search Insights still not available, Studio Inspiration stand-in used. 1 image stored (Drive + preview), 2 link-only images._
 
 ## Top of the night
 
-1. The Interline: Nano Banana 3's native outfit swaps could trigger a shake-out among AI fashion photo-studio vendors.
-2. Puma widens its 2026 loss warning after US licensing partner United Legwear fails to pay.
-3. TikTok Shop creators drove $1B of US sales over Black Friday weekend, with 29B livestream views.
+1. Zendaya wears archival Gareth Pugh for Dune London press; Ida Brooke re-wears Zendaya's Dune: Part Two Rolland gown.
+2. CapCut offers Google's Nano Banana 3 'from $0.01 per image' to creators and small sellers.
+3. Louis Vuitton hires outgoing Pucci CEO Saar Debrouwere for women's ready-to-wear and shoes.
 
 ## Fashion tech & AI
 
-### 1. The Interline: Nano Banana 3 puts precise editing inside the model, and a shake-out of fashion's AI photo-studio vendors may come sooner than expected
+### 2. Update: CapCut puts Google's Nano Banana 3 in front of creators and small sellers 'from $0.01 per image'
 
-In its weekly analysis, The Interline calls AI image generation for fashion the most crowded tech segment it has tracked, with fidelity improving only slowly. After testing Google's Nano Banana 3, it found raw generations weaker (flat compositions, rubbery skin, generic faces) but one-shot outfit swaps on existing images strong enough that more brands may try to build their own AI photo studios. It also points to Zalando's note that richer product-page content brought about 3% more bag adds, nearly 7% longer engagement and just over 2% fewer returns, and to Black Forest Labs buying Mimic Robotics as image models move toward physical AI.
+CapCut, ByteDance's editing app, has added Google's Nano Banana 3 image model to its Design Studio and AI Image tools, promoting it 'from $0.01 per image' with up to 60% off generation costs for 14 days on Pro and Ultra plans; its launch post has passed 1 million views. A paid creator wave followed on X from 11 December. Per OrcaRouter, which resells the model, the cent price is a promotion tied to subscriptions (Google's list price is about $0.034 for a 1K image), and AGI Hunt reports the web rollout started outside the US. Separately, AI on-model tool Shuut is running X ads aimed at brands still 'booking a model for every new drop'.
 
-**Why it matters for On-Model/PiktID:** Directly about On-Model's market: when editing is native to frontier models, the moat moves to garment accuracy, consistency across shots and workflow, not access to a model.
+**Why it matters for On-Model/PiktID:** Frontier image editing is now a near-free feature inside the apps small fashion sellers already use; On-Model has to win on garment fidelity, consistent models and catalogue workflow, not on per-image price.
 
-Image (link only): [The Interline's own AI-generated campaign test ('Desert After Dark'): three synthetic models in a plaid coat, denim jacket and black coat](https://www.theinterline.com/wp-content/uploads/2026/12/Desert-After-Dark-—-Opening-shot-original.jpg)
+Sources: [x.com](https://x.com/capcutapp/status/2130560247588909539) · [orcarouter.ai](https://www.orcarouter.ai/blog/nano-banana-3-capcut-price-and-face-test) · [agihunt.info](https://agihunt.info/en/e/1a265d3a920e084cad25af3d5ac)
 
-Sources: [theinterline.com](https://www.theinterline.com/2026/12/11/what-if-mature-image-models-were-just-the-start-nano-banana-3-in-fashion/) · [corporate.zalando.com](https://corporate.zalando.com/en/fashion/product-page-reimagined-bringing-together-data-and-inspiration-more-personal-shopping)
+Influence score: 7/10 · Engagement seen: x_capcutapp: 1,061,646 views, 664 likes, 425 reposts, 94 replies, 212 bookmarks · Published: 2026-12-09 · Update
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-11
+### 6. A one-prompt 'digital wardrobe': GPT-6.3 Astra builds a user's closet from Gmail receipts and Instagram
 
-### 5. Gap's AI-referred traffic grew nearly eightfold over Black Friday weekend; Threedium puts configurable 3D products inside shopping agents
+A user posted a video on X of a visual wardrobe that OpenAI's new GPT-6.3 Astra assembled in one go from the user's shopping receipts in Gmail and Instagram photos, even placing them in Italy from context; the poster called it a proof of concept with room for aesthetic improvement. The post reached about 35,000 views and 750 likes. The Verge reported on 11 December that Astra now processes video and audio natively.
 
-Sourcing Journal's agentic-commerce column reports that Gap Inc. saw traffic from AI platforms to its US sites grow nearly eightfold year on year over Black Friday-Cyber Monday; still a small share, but with higher conversion, revenue per visit and order value. Meta's Muse agent has also launched in the EU. London's Threedium unveiled Project Myla, which shows live 3D products inside chatbots and agents: in its demo a shopper asks Muse for a bag, then changes colour, adds a charm and a monogram by voice before checkout.
+**Why it matters for On-Model/PiktID:** General assistants are starting to hold a shopper's wardrobe; brands' product images need to be clean and consistent enough for agents to reuse.
 
-**Why it matters for On-Model/PiktID:** Agents need a product representation they can show and change on request; accurate, editable product visuals become the interface.
+Sources: [x.com](https://x.com/ashebytes/status/2131582293676335490) · [theverge.com](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-small-wins-gap-meta-threedium-1239491001/)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-11
-
-### 6. Rent the Runway names a new CTO; its in-app avatars showing looks on a range of figures lifted outfit 'hearts' by 19%
-
-Rent the Runway appointed Chris Teufel, ex-CIO of Thorne and a 15-year Nordstrom e-commerce veteran, as chief technology officer, the latest Nordstrom alum in its C-suite since co-founder Jennifer Hyman left in May. On her first earnings call, CEO Paige Thomas said outfit engagement in the app rose to about 42% from 35%, and that avatars added in August, which show recommended looks on different body types, raised hearting within outfits by 19%.
-
-**Why it matters for On-Model/PiktID:** Hard evidence that showing clothes on diverse bodies lifts engagement: a ready sales proof point for on-model imagery.
-
-Sources: [retaildive.com](https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060/)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-11
-
-### 7. Google's SynthID Detector now reads C2PA content credentials, and its Verify AI image API is generally available
-
-Google's AI content detector, rolling out globally, now also shows C2PA content credentials, such as the tools used and the edit history, on top of its own SynthID watermark, which only a few companies use. C2PA is supported by Adobe Photoshop and cameras from Canon, Nikon and Sony. Google Cloud's Verify AI API, which checks pixels for generative traces and C2PA signatures, model names and edit history, became generally available for images, and HeyGen will adopt SynthID.
-
-**Why it matters for On-Model/PiktID:** AI-made product images will be easier to detect and label; worth deciding now how On-Model outputs carry credentials for brands that must disclose.
-
-Sources: [theverge.com](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-11
+Influence score: 5/10 · Engagement seen: x_ashebytes: 35,100 views, 748 likes, 32 reposts, 43 replies, 391 bookmarks · Published: 2026-12-12 · Unverified social claim
 
 ## E-commerce & retail business
 
-### 2. Puma warns its 2026 operating loss will be worse than guided because US licensing partner United Legwear can't pay
+### 4. Shoe brands now rank speed-to-market alongside tariffs as their main sourcing worry
 
-Puma said one licensing partner in the US and Canada failed to meet its payment obligations, leading to an impairment of receivables that will cut 2026 operating profit by about €30 million; the previous guidance was an operating loss of €80-130 million. A spokesperson named the partner as United Legwear, with which Puma swapped a joint venture for a licence at the end of 2025. Puma expects an impact on 2027 too, and its shares fell 1.9% in Frankfurt.
+Footwear News spoke to brands and sourcing executives, mostly off the record, after two years of shifting duty rates. Many that moved production out of China found factories elsewhere slower, paying for air freight and surcharges to hit selling seasons. With consumers pulling back, brands want to order closer to need and chase what sells, which favours fast, skilled capacity; one expert said a higher tariff can sometimes be offset by speed.
 
-**Why it matters for On-Model/PiktID:** Another squeeze on sportswear budgets: brands in turnaround mode look for cheaper ways to produce the same content volume.
+**Why it matters for On-Model/PiktID:** Chase-and-replenish buying needs product imagery the day samples land, not weeks later after a shoot.
 
-Sources: [investing.com](https://www.investing.com/news/stock-market-news/puma-warns-of-bigger-2026-operating-loss-due-to-licensing-partner-impairment-5082506) · [businessoffashion.com](https://www.businessoffashion.com/news/sports/puma-warns-of-steeper-loss-citing-strained-licensing-partner/)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-11
-
-### 3. TikTok Shop: creators drove $1B of US sales over Black Friday-Cyber Monday, with 10M buyers and 29B livestream views
-
-TikTok says more than 10 million customers bought through TikTok Shop over the four-day weekend, and 1.5 million hours of livestreams were viewed more than 29 billion times. Creator-driven sales rose 47% year on year, content-driven purchases grew more than 91%, and the number of US sellers passing $100,000 in sales rose 81%. Sephora, Birkenstock and Stanley 1913 are among this year's newcomers.
-
-**Why it matters for On-Model/PiktID:** Content-led commerce keeps scaling: every listing needs scroll-stopping product visuals and fast variants for creators.
-
-Sources: [retaildive.com](https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053/)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-11
-
-## Brands, launches & deals
-
-### 11. Barneys New York knitwear lands at Costco, and Vogue isn't impressed
-
-Authentic Brands Group, which bought the Barneys name after its 2019 bankruptcy, now licenses a Barneys New York knitwear stand at Costco. Vogue visited the Brooklyn store: crewnecks, polos and quarter-zips in maroon, black and grey, priced from $15 cashmere socks to a $170 cashmere hoodie; decent product, but with little of the old store's magic.
-
-**Why it matters for On-Model/PiktID:** Licensed brand names on mass channels need lots of clean product imagery at low cost per SKU.
-
-![Barneys New York sweater stand inside a Costco warehouse in Brooklyn (Vogue)](images/2026/12-12/barneys-new-york-costco.jpg)
-
-[Full resolution](https://drive.google.com/file/d/1xSZZfPwogUa8hT2FXYulCcOlDwP2ERmS/view?usp=drivesdk) · [original](https://assets.vogue.com/photos/6b1c68fe2c60ddaf5880584c/master/pass/F3C3F01E-2934-492C-8FB6-477F10BBCB61_1_105_c.jpeg)
-
-Sources: [vogue.com](https://www.vogue.com/article/barneys-new-york-costco)
-
-Influence score: 5/10 · Engagement seen: x_vogue_post: 4,904 views, 4 likes, 1 reposts · Published: 2026-12-11
-
-### 12. Vivienne Westwood stages its first Latin American runway in Mexico City
-
-On 10 December the house showed its spring/summer 2027 co-ed collection by Andreas Kronthaler in Plaza de la República, under the Monumento a la Revolución, opened by a folkloric dance company and closed by mariachis. Deckchair stripes, grape prints and pastel tartans mixed with baroque cuts, hidden corsets, hemp knits and Cluny lace, ending with a decorated wedding gown; a local artisan rebuilt the Westwood orb in flowers.
-
-Image (link only): [Three runway looks: grape-print tee, floral-headdress white gown, striped shirt with white jacket (Hypebeast)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fvivienne-westwood-mexico-city-spring-summer-2027-runway-tw.jpg)
-
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-10
-
-### 13. Stuart Weitzman launches a shoe capsule with Sabrina Carpenter's stylist Jared Ellner
-
-Caleres-owned Stuart Weitzman released three styles designed with stylist Jared Ellner, his first shoe line: a knee-high black leather boot with a sculpted heel, a ruched-toe loafer in black leather or boysenberry calf hair, and a two-piece T-strap pump in black or brownstone satin, all with buckles, heart charms and upcycled materials. Prototypes were made in the brand's factories in Elda, Spain.
-
-**Why it matters for On-Model/PiktID:** Stylist collaborations are a fast way for footwear brands to borrow celebrity reach; drops like this need campaign-grade imagery quickly.
-
-![SW x Jared Ellner T-strap pump in black satin and knee-high black leather boot (courtesy Stuart Weitzman via WWD)](images/2026/12-12/stuart-weitzman-jared-ellner.jpg)
-
-[Full resolution](https://drive.google.com/file/d/1go3Stj1EtKcG3MoITbNhXU4Xu0wbf992/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/Stuart.jpg)
-
-Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-jared-ellner-shoe-collection-details-1239492698/)
-
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-11
-
-### 14. Update: Chilean collector Luis Enrique Yarur Rey, founder of the Museo de la Moda, bought Diana's 'revenge dress'
-
-The buyer of the $7.2 million dress (about $5.8 million before fees), a record for clothing at auction, is the Chilean banker who founded Santiago's Museo de la Moda. He told Forbes it won't go on permanent display there: it will appear in 'Diana: the Power of Fashion' in Paris from late June 2027 to January 2028, then be lent case by case. The Washington Post's post on X about the reveal drew about 25,000 views.
-
-Sources: [forbes.com](https://www.forbes.com/sites/maryroeloffs/2026/12/11/what-the-princess-diana-revenge-dress-buyer-plans-to-do-with-it/) · [france24.com](https://www.france24.com/en/live-news/20261210-chile-museum-revealed-as-buyer-of-diana-s-revenge-dress) · [x.com](https://x.com/washingtonpost/status/2131414990850519471)
-
-Influence score: 4/10 · Engagement seen: x_washingtonpost: 24,630 views, 46 likes, 17 reposts · Published: 2026-12-10 · Update
-
-### 15. Columbia and Star Wars mark 10 years of 'Rogue One' with a screen-accurate Cassian Andor outerwear capsule
-
-The collection, out on 16 December on Columbia's webstore, ranges from a $45 cap to two $600 pieces: the Morlana One jacket from Andor's first season and a waterproof anniversary reissue of Cassian's Jedha parka with Omni-Heat Infinity lining. Other jackets and a vest reference Coruscant, Yavin 4 and Eadu, with hidden Aurebesh messages.
-
-Image (link only): [Two models in navy utility vests with tan patches over cream sweatshirts (Columbia via Hypebeast)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Fstar-wars-x-columbia-cassian-andor-outerwear-release-info-tw.jpg)
-
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/star-wars-columbia-cassian-andor-collection-release-date)
-
-Influence score: 4/10 · Engagement seen: none visible · Published: 2026-12-11
-
-## Celebrity & red carpet
-
-### 4. Amal Clooney meets Pope Leo XIV in a custom black Gucci skirt suit by Demna, ten years after her Atelier Versace Vatican look
-
-For an audience with Pope Leo XIV with George Clooney ahead of the Vatican Christmas concert, Amal Clooney wore a custom black skirt suit from Gucci's spring 2027 'Store Show' collection: notched-lapel jacket with three tonal buttons and a sculpted, gently flared waist, a narrow midcalf skirt, black pointed satin pumps, a black pillbox hat and a small Gucci Bamboo 1947 bag. WWD reads it as a sign of Demna exploring Gucci's 'bourgeois' heritage.
-
-**Why it matters for On-Model/PiktID:** Heritage tailoring in all-black is hard to photograph well; a reference for how luxury houses want dark garments rendered.
-
-Image (link only): [Amal Clooney in the custom black Gucci skirt suit with George Clooney in Vatican City (Greg Williams via WWD)](https://wwd.com/wp-content/uploads/2026/12/amal-clooney-gucci-vatican-pope-leo-style.jpg)
-
-Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/amal-clooney-gucci-vatican-pope-leo-style-1239492025/)
-
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-11
-
-### 9. 'Artificial', the OpenAI film, premieres in LA: Andrew Garfield (Sam Altman) in burgundy Gabriela Hearst, Monica Barbaro in a white vest and mermaid skirt
-
-At Neon's Los Angeles premiere of Luca Guadagnino's 'Artificial' at the TCL Chinese Theatre on 10 December, Andrew Garfield, who plays Sam Altman, wore a burgundy Gabriela Hearst suit with a matching shirt and a Breguet Classique watch. Monica Barbaro, who plays Mira Murati, wore a white vest with a mermaid skirt (designer not named in the sources). Pop Base's red-carpet clip of the cast passed 240,000 views on X.
-
-**Why it matters for On-Model/PiktID:** A Hollywood film about OpenAI keeps AI in the cultural spotlight through awards season; an easy hook for AI-in-fashion content.
-
-Image (link only): [Andrew Garfield and Monica Barbaro at the Los Angeles premiere of 'Artificial' (Parade)](https://parade.com/.image/ODowMDAwMDAwMDAyODE3MTEw/los-angeles-premiere-of-neons-artificial.jpg?profile=share16-9)
-
-Sources: [parade.com](https://parade.com/celebrities/andrew-garfield-wraps-arm-around-monica-barbaro-artificial-premiere) · [yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/menswear-end-week-red-carpet-230148246.html) · [x.com](https://x.com/PopBase/status/2131235080068804667)
-
-Influence score: 6/10 · Engagement seen: x_popbase_cast_clip: 240,000 views, 1,100 likes, 68 reposts; x_popbase_garfield_clip: 122,000 views, 1,500 likes, 98 reposts · Published: 2026-12-11
-
-### 10. The Princess of Wales hosts her 'Together at Christmas' carol service in a red-and-green plaid Emilia Wickstead coat
-
-At Westminster Abbey on Friday evening, Kate Middleton wore a fitted green and red plaid coat by Emilia Wickstead with a sharp collar and rounded shoulders, dark neutrals, black Ralph Lauren boots and Princess Diana's sapphire earrings. The service, started in 2021, airs in the UK on 24 December.
-
-**Why it matters for On-Model/PiktID:** Royal looks sell out fast; tartan coats will be pushed hard by retailers this week.
-
-Image (link only): [Kate Middleton in the plaid Emilia Wickstead coat (collar visible), Westminster Abbey (Chris Jackson/Getty via WWD)](https://wwd.com/wp-content/uploads/2026/12/kate-middleton-fi_917085.jpg)
-
-Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/kate-middleton-emilia-wickstead-together-at-christmas-2026-1239491865/)
+Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/shoe-brands-speed-to-market-tariffs-concerns-1239491474/)
 
 Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-11
 
+### 5. Kering's chief strategy and development officer Joël Hazan leaves the group
+
+Joël Hazan, who as chief strategy and development officer oversaw Kering's minority investments in smaller brands such as Icicle and Willy Chavarria, has left abruptly, BoF reports. It comes as BoF also notes that more than a year into CEO Luca de Meo's tenure a Gucci revival is not yet in sight.
+
+Sources: [businessoffashion.com](https://www.businessoffashion.com/news/luxury/kering-joel-hazan-departs-group/)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-11
+
+## Brands, launches & deals
+
+### 3. Louis Vuitton hires outgoing Pucci CEO Saar Debrouwere to run women's ready-to-wear and shoes
+
+Louis Vuitton has named Saar Debrouwere senior vice president of women's ready-to-wear and shoes from 1 January, working with women's artistic director Nicolas Ghesquière, according to an internal memo seen by WWD. She led Pucci for four years and was earlier at Icicle, Acne Studios (where she became chief product officer) and Raf Simons. The move is the latest in a run of internal LVMH hires as deputy CEO Damien Bertrand prepares to succeed Pietro Beccari as Vuitton CEO on 1 January.
+
+Sources: [wwd.com](https://wwd.com/business-news/human-resources/louis-vuitton-hire-women-shoes-management-pucci-1239491378/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-11
+
+### 7. Jins and Jasper Morrison reunite for $300 titanium frames, their first collaboration in nine years
+
+Japanese eyewear chain Jins put a Jasper Morrison collection on sale in its US stores and online on 10 December: eight titanium frames in four shapes, in bronze or gunmetal, at $300 including standard single-vision lenses. Following Morrison's 'Super Normal' approach, the frames aim for comfort and plain forms, with fit tuned in 0.1 mm steps.
+
+**Why it matters for On-Model/PiktID:** Eyewear is an On-Model category: understated frames like these depend on accurate on-face imagery to sell online.
+
+![Jins x Jasper Morrison titanium frame (credits: Jins, via FashionUnited)](images/2026/12-13/jins-jasper-morrison-titanium.jpg)
+
+[Full resolution](https://drive.google.com/file/d/1gSpVSVgS-kxmX3EEch9Z9y5wOYAPU0Sf/view?usp=drivesdk) · [original](https://r.fashionunited.com/VLLZ3E2zxc_Do7pOWxfPbmdVJLnY-S8GbUSnDl6NH5c/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTEvaW1nLWQyZjE1YWRlLTc4ZDEtNDUzZS1iYjBiLTM3YTNlMWU4YTFhMS1sYzU1OWVzZy0yMDI2LTEyLTExLmp4bA.jpeg)
+
+Sources: [fashionunited.com](https://fashionunited.com/news/fashion/jins-and-jasper-morrison-reunite-for-titanium-eyewear-collection/2026121176276)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-11
+
+### 8. Undercover drops a collection built on Cindy Sherman's rare Comme des Garçons mailer artwork
+
+Undercover released a special collection on 12 December using artwork Cindy Sherman made for Comme des Garçons' fall/winter 1993 and spring/summer 1994 direct-mail pieces, at Dover Street Market Ginza, Undercover stores and online, priced from ¥8,800 to ¥61,600. Some items are exclusive to DSM Ginza, where an installation shows the Sherman pieces from Undercover's fall/winter 2026 men's collection.
+
+Image (link only): [Undercover black leather pouch printed with a Cindy Sherman image (Hypebeast)](https://image-cdn.hypb.st/https%3A%2F%2Fjp.hypebeast.com%2Ffiles%2F2026%2F12%2F11%2Fundercover-cindy-sherman-special-md-dsmg-info06.jpg?q=90&w=800&cbr=1&fit=max)
+
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/undercover-cindy-sherman-special-md-dsmg-info)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-11
+
+## Celebrity & red carpet
+
+### 1. Update: Dune: Part Three London press day: Zendaya in an archival Gareth Pugh cage dress; Ida Brooke re-wears the Stéphane Rolland gown Zendaya wore for Dune: Part Two
+
+On 12 December, three days after the UK premiere, the cast did another round of press in London. Zendaya, styled by Law Roach, wore an archival Gareth Pugh spring/summer 2012 look: a black slatted corset-cage bodice with a peplum and long caged sleeves over a floor-length black column skirt, with Christian Louboutin pumps and diamond earrings (InStyle). Pop Base's post of the look passed 669,000 views and 41,000 likes on X. Fan accounts also noted newcomer Ida Brooke in the same Stéphane Rolland spring/summer 2024 couture dress Zendaya wore to the Dune: Part Two premiere, and credited Anya Taylor-Joy's photocall look to custom Pucci (designer not yet confirmed by a news outlet); a TikTok of Taylor-Joy at the London event is in TikTok's trending Beauty & Style posts with 979,000 views.
+
+**Why it matters for On-Model/PiktID:** Re-wearing archive and hand-me-down red-carpet pieces keeps a single garment earning attention for years, which is the logic of reusable, consistent product imagery.
+
+Image (link only): [Zendaya in archival Gareth Pugh SS12 on a London terrace for Dune: Part Three press (via @PopBase)](https://pbs.twimg.com/media/HZW8yZFWYAACV29?format=jpg&name=orig)
+
+Sources: [yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-goes-braless-futuristic-cage-193807906.html) · [x.com](https://x.com/PopBase/status/2131817577848652058) · [x.com](https://x.com/21metgala/status/2131893682374861306) · [x.com](https://x.com/archivedaya/status/2131801839872213119) · [x.com](https://x.com/anyafolders/status/2131895092063662563)
+
+Influence score: 8/10 · Engagement seen: x_popbase_zendaya: 669,725 views, 41,038 likes, 2,196 reposts, 454 replies, 762 bookmarks · x_21metgala_ida_brooke: 58,593 views, 2,466 likes, 182 reposts, 5 replies, 143 bookmarks · x_archivedaya_zendaya_video: 111,000 views, 3,200 likes, 553 reposts · tiktok_anya_taylor_joy_trending: 979,000 views, 152,000 likes · Published: 2026-12-12 · Update
+
 ## Social trends (X/TikTok)
 
-### 8. Update: Timothée Chalamet posts an edit of himself in Zendaya's 'Bad Romance' McQueen look, and X runs with it
+### 9. TikTok's trending style posts: a menswear take on 'dress your age' and an adaptive-dressing test
 
-Hours after the Dune: Part Three London premiere, Chalamet shared on his Instagram story a picture with his head swapped onto Zendaya's archival Alexander McQueen spring 2010 look (styled by Law Roach). Pop Crave's post of it passed 226,000 views and 7,000 likes on X. Zendaya's McQueen look itself was covered on 10 December.
+Among TikTok Studio's trending Beauty & Style posts this run: a French menswear creator's bilingual response to the 'dressing your age' trend, which he says he doesn't get, styled his own way in Barbour (1.2M views, 72K likes); and a video testing hair clips for a quadriplegic teammate, tagged adaptive and easy dressing (1.1M views, 104K likes). The 'Is Uniqlo actually worth it?' fabric-label review noted on 11 December is still trending (659K views).
 
-**Why it matters for On-Model/PiktID:** A celebrity 'outfit swap' going viral shows how normal edited fashion imagery has become for audiences.
+**Why it matters for On-Model/PiktID:** Age-inclusive and adaptive styling are pulling big audiences; diverse model line-ups for the same garment are an easy content angle.
 
-Image (link only): [Chalamet's edited picture of himself in Zendaya's McQueen premiere look (via @PopCrave)](https://pbs.twimg.com/media/HZOMt2sWcAEnX83?format=jpg&name=orig)
+Sources: [tiktok.com](https://www.tiktok.com/tiktokstudio/inspiration)
 
-Sources: [x.com](https://x.com/PopCrave/status/2131201772051911120) · [thereminder.ca](https://www.thereminder.ca/timothee-chalamet-trolls-zendaya-after-her-spectacular-look-in-london/)
-
-Influence score: 6/10 · Engagement seen: x_popcrave: 226,305 views, 7,294 likes, 292 reposts, 79 replies, 178 bookmarks · Published: 2026-12-11 · Update
+Influence score: 5/10 · Engagement seen: tiktok_dressing_your_age: 1,200,000 views, 72,000 likes · tiktok_adaptive_hair_clips: 1,100,000 views, 104,000 likes · tiktok_uniqlo_worth_it: 659,000 views, 40,000 likes · Published: 2026-12-12 · Unverified social claim
 
 ## TikTok search insights
 
-Not available this run: TikTok (feed, search and TikTok Studio) timed out before any page loaded, so neither Creator Search Insights nor the Studio Inspiration stand-in could be checked. No trending posts or content gaps recorded.
+Creator Search Insights still isn't available on this account (no official banner in search; TikTok Studio shows only Trending / Recommended / My inspiration). Stand-in: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**:
 
-**Gap On-Model content could fill:** from X instead: Chalamet's head-swap into Zendaya's McQueen look shows appetite for playful 'outfit swap' edits; a short clip swapping one garment across several models would ride that.
+- Anya Taylor-Joy at Dune 3 London (#dunethree #redcarpet #lawroach): 979K views, 152K likes
+- Dressing your age (menswear, #barbour #modehomme): 1.2M views, 72K likes
+- Adaptive / easy dressing hair clips (#adaptive #easydressing): 1.1M views, 104K likes
+- Is Uniqlo actually worth it? (#menswear #uniqlo #worthit): 659K views, 40K likes
+- Wedding dress stain restoration (#FloodDress #weddingdress): 676K views, 45K likes
+- Custom kebaya making (#customkebaya #fashiondesainer): 528K views, 23K likes
+
+Content gaps: not available without Creator Search Insights.
+
+**Gap On-Model content could fill:** 'dress your age' and adaptive-dressing posts are trending; showing one garment on models of different ages and bodies is a ready-made On-Model clip.
 
 ## Sources checked
 
-- x.com: signed in; home timeline (For you), Explore trending (no trends rendered), Top searches since 11 Dec: fashion, AI fashion / AI model / virtual try-on, red carpet (min 500 likes), premiere/gala/awards outfits (min 2,000 likes)
-- tiktok.com: not reachable this run (every page, including tiktok.com and TikTok Studio, timed out before loading; X and news sites loaded normally through the same browser)
-- TikTok Creator Search Insights: not checked (TikTok unreachable); no Studio Inspiration stand-in either
-- theinterline.com (homepage; 11 Dec analysis ranked #1)
-- wwd.com and Sourcing Journal, businessoffashion.com (headlines only, paywalled), vogue.com/business and vogue.com, techcrunch.com (commerce), modernretail.co, retaildive.com, just-style.com, hypebeast.com, theverge.com (AI), corporate.zalando.com; fashionunited.com (page didn't render)
-- Event coverage: parade.com and Yahoo menswear roundup ('Artificial' premiere), Forbes and France 24 (Diana dress buyer)
-- Images: Drive reachable; created 2026/12-12 and uploaded 2 images (Barneys at Costco stand, Stuart Weitzman x Jared Ellner shoes); 7 link-only images; other items had no usable apparel image
-- Left out: Depop CEO Peter Semple leaving (noted 9 Dec), Meta Muse EU launch (noted 9 Dec), Rihanna Lady Dior 2027 campaign (launched in November; Dior re-posted it on X, 117K views), Birkenstock analyst reactions (covered 11 Dec), Revlon loan, Symrise deal plans, Chanel family office promotion, OVO x NFL capsule, Sanremo red carpet (music, not fashion-led), ostrich-feather mislabelling investigation (10 Dec, paywalled)
-- Drive folder for today: [2026/12-12](https://drive.google.com/drive/folders/1gjtp7jLmw6I5Z8tjEI6liPjU4C4BF_M2)
+- x.com: signed in; Explore trending (Italy; no fashion trends), home timeline (For you), Top searches since 11-12 Dec: fashion (min 1,000 likes), AI fashion / virtual try-on / AI model / fashion tech, AI-generated campaigns/models, wearing/outfit/red carpet/premiere (min 3,000 likes), Dune photocall names
+- tiktok.com: signed in; TikTok Studio Inspiration > Trending > Beauty & Style (all regions). No screen-time screen
+- TikTok Creator Search Insights: not found (searching 'Creator Search Insights' shows only TikTok's AI summary and a creator account, no official 'View' banner; Studio Inspiration still Trending / Recommended / My inspiration); used the Studio Inspiration stand-in
+- theinterline.com (homepage; nothing new since 11 Dec)
+- wwd.com (business, Footwear News, Sourcing Journal), businessoffashion.com (headlines and ledes, paywalled), vogue.com/business, fashionunited.com (news), retaildive.com, techcrunch.com (commerce), hypebeast.com (fashion), theverge.com (AI), modernretail.co (search)
+- Event coverage: InStyle via Yahoo (Zendaya London), W Magazine and The Zoe Report (Dune press tour lists, not yet updated for 12 Dec)
+- Images: Drive reachable; created 2026/12-13 and uploaded 1 image (Jins x Jasper Morrison frame); 2 link-only images (Zendaya, Undercover x Cindy Sherman); other items had no usable apparel image
+- Left out: Schiaparelli South Coast Plaza boutique (announced earlier; paywalled), BFC x Pandora jewellery fund, Lauren Sánchez Bezos at FIT, Uniqlo x Pokémon UT, Levi's x L'Art de L'Automobile, Pierre-Louis Mascia Paris store, Sotheby's/Diana dress buyer (covered 12 Dec), ImagineArt AI Fashion Studio (August release), Rosé for Saint Laurent Le Smoking (campaign from November)
+- Drive folder for today: [2026/12-13](https://drive.google.com/drive/folders/1EPJEKWIcfPrFM49E1P6DaqgNxCD3eRFn)
 
 ## Possible LinkedIn angles
 
-- Frontier models now do outfit swaps natively. The moat in AI fashion imagery is garment accuracy and consistency, not model access.
-- Rent the Runway: showing looks on a range of bodies lifted engagement 19%. Representation isn't a nice-to-have, it's conversion.
-- Google now reads C2PA credentials in its AI detector. AI product images should carry their provenance openly.
+- Nano Banana 3 at a cent an image inside CapCut: generation is commoditised; fidelity to the real garment is what brands pay for.
+- Speed-to-market now rivals tariffs for shoe brands. Imagery shouldn't be the slowest step between sample and sale.
+- Zendaya's archive Gareth Pugh and Ida Brooke's re-worn Rolland: one great garment, many lives. Your catalogue imagery should work the same way.
