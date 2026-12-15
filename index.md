@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-15](digests/2026/2026-12-15.md) – FullBeauty rolls out CurvLab, which shows each bra on an AI-generated model in the shopper's own band and cup size · [Drive images](https://drive.google.com/drive/folders/1EgC8ul3Wre8JdwSKneStwz2k9P1sL6Du)
 - [2026-12-14](digests/2026/2026-12-14.md) – Angelina Jolie wears a custom Anamika Khanna Chanderi kaftan to the first TIME100 Next India gala in Mumbai · [Drive images](https://drive.google.com/drive/folders/1O9YWzC05wsAsDGTc6d_jmDbBKER_t5dC)
 - [2026-12-13](digests/2026/2026-12-13.md) – Update: Dune: Part Three London press day: Zendaya in an archival Gareth Pugh cage dress; Ida Brooke re-wears the Stéphane Rolland gown Zendaya wore for Dune: Part Two · [Drive images](https://drive.google.com/drive/folders/1EPJEKWIcfPrFM49E1P6DaqgNxCD3eRFn)
 - [2026-12-12](digests/2026/2026-12-12.md) – The Interline: Nano Banana 3 puts precise editing inside the model, and a shake-out of fashion's AI photo-studio vendors may come sooner than expected · [Drive images](https://drive.google.com/drive/folders/1gjtp7jLmw6I5Z8tjEI6liPjU4C4BF_M2)

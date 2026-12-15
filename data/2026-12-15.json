@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T03:56:12+01:00",
+  "drive_day_folder_url": "https://drive.google.com/drive/folders/1EgC8ul3Wre8JdwSKneStwz2k9P1sL6Du",
+  "sources_checked": [
+    "x.com: signed in; Explore trending (no trends rendered), Top searches since 13-14 Dec: fashion (min 2,000 likes), AI fashion / virtual try-on / AI model / fashion tech / AI photoshoot (min 100 likes; nothing fashion-specific), wearing/outfit/red carpet + major houses (min 3,000), wearing/custom/couture (min 5,000), Zara/H&M/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada (min 3,000)",
+    "tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'AI fashion' (the latter returned only account notifications); TikTok Studio Inspiration > Trending > Beauty & Style",
+    "TikTok Creator Search Insights: not available (no official 'View' banner in search results; only TikTok's AI summary); used the TikTok Studio Inspiration stand-in",
+    "theinterline.com (homepage; nothing new since 11 Dec)",
+    "wwd.com (home, business, Footwear News, Sourcing Journal), businessoffashion.com (homepage; most articles paywalled), vogue.com/business, vogue.com celebrity style, fashionunited.com (news pages loaded no links), retaildive.com (apparel), modernretail.co, techcrunch.com (commerce; nothing new since 10 Dec), hypebeast.com (fashion), highsnobiety.com (no links loaded), drapersonline.com (paywalled), just-style.com",
+    "Event and verification sources: vanityfair.com (Wild Bird), WebSearch for Myntra, New Look, Hermès/Barclays and AI fashion news (nothing new found)",
+    "Images: Drive reachable; created 2026/12-15 and uploaded 2 images (Louboutin La Pigapeep, Adidas Samba OG); 6 link-only images (FullBeauty fit model, Trump/Modi, Wild Bird still, Slayyyter, LISA, plus Anya Taylor-Joy and Zendaya extra links); no image for Armani, Myntra, Uber Eats, Hermès, New Look, H&M (logos/stores/no apparel)",
+    "Left out: Lisa at a Bvlgari event (X video, 8.3K likes; no news source found), BABYMONSTER adiSignature (fan post), Taylor Swift's birthday-party outfits (Vogue), Pharrell's LV LVTITUDE SS27 lookbook, Anya Taylor-Joy in Ashi Studio at the NYC photocall (TikTok only, unverified), Space Jam 11s sell-through (WWD), Quince $10B (March), BoF AI modelling feature (October), Tinker Tailor relaunch (November)",
+    "Fashion tech & AI: only one strong item in the window (FullBeauty CurvLab); no padding"
+  ],
+  "tiktok_search_insights": {
+    "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords",
+    "trending_keywords": [
+      {
+        "keyword": "dress your age (menswear take, #outfit #barbour #modehomme)",
+        "category": "Beauty & Style",
+        "metric": "1.7M views, 97K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "adaptive hair clips test (#adaptive #easydressing)",
+        "category": "Beauty & Style",
+        "metric": "1.2M views, 118K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "Anya Taylor-Joy at Dune 3 London (#redcarpet #lawroach)",
+        "category": "Beauty & Style",
+        "metric": "1M views, 156K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "custom kebaya (#fashiondesainer #customkebaya)",
+        "category": "Beauty & Style",
+        "metric": "665K views, 30K likes",
+        "source": "TikTok Studio Inspiration"
+      },
+      {
+        "keyword": "would you wear these??",
+        "category": "Beauty & Style",
+        "metric": "648K views, 33K likes",
+        "source": "TikTok Studio Inspiration"
+      }
+    ],
+    "content_gaps": []
+  },
+  "items": [
+    {
+      "id": "2026-12-15-fullbeauty-curvlab-ai-bra-fit",
+      "rank": 1,
+      "category": "Fashion tech & AI",
+      "headline": "FullBeauty rolls out CurvLab, which shows each bra on an AI-generated model in the shopper's own band and cup size",
+      "summary": "FullBeauty Brands (parent of Eloquii, Cuup and Dia & Co.) has launched CurvLab Fit for You, a patent-pending tool that renders front and back views of a bra on an AI-generated body matching the size the shopper picks, built from the retailer's own fit-model data and garment measurements. No photo upload or body measurements are needed, and the sizing decision stays with the shopper. It is live on Woman Within and Roaman's, in testing at Catherines, Avenue and Jessica London, and denim is next. The problem it solves is photographic: up to 120 band-and-cup combinations and roughly 30,000 style/colour/size variants that a classic shoot can't cover.",
+      "why_it_matters": "A clear, named retailer case for size-inclusive on-model imagery generated per variant, exactly the catalogue-scale gap On-Model addresses.",
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "CurvLab Fit for You",
+          "Woman Within",
+          "Roaman's",
+          "Catherines",
+          "Avenue",
+          "Jessica London",
+          "Eloquii",
+          "Cuup",
+          "Dia & Co."
+        ],
+        "people": [
+          "Michele Martins-Crawbuck"
+        ],
+        "companies": [
+          "FullBeauty Brands"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/sourcing-journal/industry-news/fullbeauty-brands-ai-plus-size-bra-fit-glp1-1239496821/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/FullBeautyCurvLab.jpg",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/FullBeautyCurvLab.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "CurvLab Fit for You interface showing a named fit model, front and back (FullBeauty, via Sourcing Journal)"
+      },
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-armani-stake-sale-loreal-essilorluxottica",
+      "rank": 2,
+      "category": "Brands, launches & deals",
+      "headline": "Armani's first stake sale nears: L'Oréal 10%, EssilorLuxottica 2% and the heirs 3%, possibly signed this week",
+      "summary": "Milan sources told WWD that a 15% stake in the Armani Group could be finalised as soon as this week, after a board meeting on Tuesday: L'Oréal would take 10%, EssilorLuxottica 2% and Giorgio Armani's main heirs (Leo Dell'Orco, Silvana Armani and Andrea Camerana) 3%. An earlier Reuters report valued the group at about €6 billion; 2025 consolidated revenue was €2.19 billion, down from €2.3 billion. BoF adds that Armani is restructuring its European operations to cut costs ahead of the deal. Armani and L'Oréal declined to comment.",
+      "why_it_matters": null,
+      "influence_score": 8,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Giorgio Armani",
+          "Emporio Armani"
+        ],
+        "people": [
+          "Leo Dell'Orco",
+          "Silvana Armani",
+          "Andrea Camerana"
+        ],
+        "companies": [
+          "Armani Group",
+          "L'Oréal",
+          "EssilorLuxottica"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/business-news/business-features/armani-group-stake-sale-near-completion-1239496869/",
+        "https://www.businessoffashion.com/news/luxury/armani-could-seal-by-year-end-deal-for-initial-15-percent-stake-sale/"
+      ],
+      "image": null,
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-india-us-interim-trade-deal-apparel",
+      "rank": 3,
+      "category": "E-commerce & retail business",
+      "headline": "India and the US sign an interim trade deal that should widen US access for Indian textiles, apparel, leather and footwear",
+      "summary": "Narendra Modi and Donald Trump announced an interim trade agreement on Monday on the sidelines of the G20 summit in Miami, replacing a framework scrapped in February after the Supreme Court struck down the 'reciprocal' tariff regime. Details are still emerging, but Indian press cited by Sourcing Journal say Indian exporters of textiles, apparel, leather goods and footwear get broader US market access, while India keeps safeguards for agriculture and dairy. Both sides frame it around lifting bilateral trade from over $240 billion toward $500 billion by 2030.",
+      "why_it_matters": "Sourcing shifts toward India mean new suppliers and SKUs that need fresh product imagery.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [],
+        "people": [
+          "Narendra Modi",
+          "Donald Trump"
+        ],
+        "companies": [],
+        "events": [
+          "G20 Summit Miami 2026"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/sourcing-journal/trade/india-us-interim-trade-deal-access-apparel-textiles-footwear-1239498165/"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/trumpmodi.jpg",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/trumpmodi.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Donald Trump and Narendra Modi (lead image, via Sourcing Journal)"
+      },
+      "published_at": "2026-12-15",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-myntra-penalty-india-probe",
+      "rank": 4,
+      "category": "E-commerce & retail business",
+      "headline": "India warns Walmart-owned Myntra and Tiger Global of penalties of up to $535 million in its e-commerce probe",
+      "summary": "BoF, citing Reuters, reports that Indian authorities have warned Myntra, Walmart's fashion e-commerce unit in India, and investor Tiger Global that they could face penalties of up to $535 million. The allegation is that Myntra used a 'dummy company' to get around India's ban on foreign-funded firms selling directly to consumers. The full article is paywalled; only BoF's summary was read.",
+      "why_it_matters": "India's biggest fashion marketplace faces regulatory risk to its operating model.",
+      "influence_score": 7,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Myntra"
+        ],
+        "people": [],
+        "companies": [
+          "Walmart",
+          "Tiger Global",
+          "Flipkart"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.businessoffashion.com/news/retail/india-warns-walmart-unit-myntra-tiger-global-of-penalties-in-e-commerce-probe/"
+      ],
+      "image": null,
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-dune-part-three-nyc-zendaya-iris-van-herpen-anya-taylor-joy-louboutin",
+      "rank": 5,
+      "category": "Celebrity & red carpet",
+      "headline": "Update: Dune: Part Three reaches New York: Zendaya borrows an Iris van Herpen dress from a museum show; Anya Taylor-Joy debuts Louboutin's spring 2027 peep-toes",
+      "summary": "For the New York leg of the Dune: Part Three press tour, Zendaya and stylist Law Roach wore an Iris van Herpen dress that had been on display in the designer's retrospective at the Brooklyn Museum, Vogue reports. At a Q&A at the Crosby Street Hotel on Sunday, Anya Taylor-Joy (also styled by Roach) wore an Elisabetta Franchi dress, Nour Hammour's shearling Arabella opera coat ($4,120) and Christian Louboutin's new La Pigapeep pumps: black patent, red patent peep toe, 100mm stiletto, $1,195. A TikTok of her London Dune look is among this week's top Beauty & Style trending posts (1M views).",
+      "why_it_matters": null,
+      "influence_score": 6,
+      "engagement": {
+        "tiktok_studio_trending_anya_taylor_joy_dune_london": {
+          "views": "1M",
+          "likes": "156K"
+        }
+      },
+      "entities": {
+        "brands": [
+          "Iris van Herpen",
+          "Christian Louboutin",
+          "Elisabetta Franchi",
+          "Nour Hammour"
+        ],
+        "people": [
+          "Zendaya",
+          "Anya Taylor-Joy",
+          "Law Roach"
+        ],
+        "companies": [],
+        "events": [
+          "Dune: Part Three press tour",
+          "Brooklyn Museum Iris van Herpen retrospective"
+        ]
+      },
+      "source_urls": [
+        "https://www.vogue.com/article/zendaya-iris-van-herpen-dress-brooklyn-museum-2026-12-14",
+        "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-christian-louboutin-pigapeep-heels-1239497585/"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-15/louboutin-la-pigapeep.jpg",
+        "drive_url": "https://drive.google.com/file/d/1Pg-s7fHSDHC5KcYDj0hePHuGeAmf2lnB/view?usp=drivesdk",
+        "drive_file_id": "1Pg-s7fHSDHC5KcYDj0hePHuGeAmf2lnB",
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/spring-2027-la_pigapeep_100_patent-lining.jpg",
+        "image_link": null,
+        "width": 730,
+        "height": 730,
+        "bytes": 47286,
+        "caption": "Christian Louboutin La Pigapeep pumps in black patent, spring 2027 (Christian Louboutin, via Footwear News)"
+      },
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-15-wild-bird-mcqueen-short-film-first-look",
+      "rank": 6,
+      "category": "Celebrity & red carpet",
+      "headline": "First look at 'Wild Bird': Russell Tovey as Alexander McQueen and Olivia Colman as Isabella Blow, heading to Sundance 2027",
+      "summary": "Vanity Fair published the first images from Andrew Haigh's short film Wild Bird, with Russell Tovey playing Lee Alexander McQueen and Olivia Colman as Isabella Blow, the fashion editor who championed him; it premieres at the 2027 Sundance Film Festival. Tovey told the magazine he met McQueen once, at 18, in a Soho club. Film Updates' post of the stills passed 100,000 views on X within a day.",
+      "why_it_matters": null,
+      "influence_score": 6,
+      "engagement": {
+        "x_filmupdates": {
+          "views": 104869,
+          "likes": 2673,
+          "reposts": 347,
+          "replies": 15,
+          "bookmarks": 231
+        }
+      },
+      "entities": {
+        "brands": [
+          "Alexander McQueen"
+        ],
+        "people": [
+          "Russell Tovey",
+          "Olivia Colman",
+          "Andrew Haigh",
+          "Alexander McQueen",
+          "Isabella Blow"
+        ],
+        "companies": [
+          "Vanity Fair"
+        ],
+        "events": [
+          "Sundance Film Festival 2027"
+        ]
+      },
+      "source_urls": [
+        "https://www.vanityfair.com/story/first-look-wild-birds-russell-tovey-olivia-colman-andrew-haigh-short-film-sundance",
+        "https://x.com/FilmUpdates/status/2132539472189481407"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://pbs.twimg.com/media/HZhNWMmbYAE99Dp?format=jpg&name=orig",
+        "image_link": "https://pbs.twimg.com/media/HZhNWMmbYAE99Dp?format=jpg&name=orig",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "First-look still from Wild Bird (via Vanity Fair / @FilmUpdates on X)"
+      },
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-uber-eats-leap-fashion-delivery",
+      "rank": 7,
+      "category": "E-commerce & retail business",
+      "headline": "Uber Eats starts on-demand fashion delivery with Leap: 20+ brands from about 50 stores in 11 US cities",
+      "summary": "Through an exclusive deal with retail-as-a-service platform Leap, Uber and Uber Eats now deliver fashion, accessories and lifestyle products from more than 20 brands, fulfilled from nearly 50 Leap-run physical stores. The service went live last week in Atlanta, Austin, Boca Raton, Chicago, Dallas, Houston, Los Angeles, New York, Philadelphia, San Francisco and Washington, DC. Brands include Djerf Avenue, Naadam, Sanctuary Clothing, Set Active, Parks Project and Bombas.",
+      "why_it_matters": "Another storefront where apparel needs consistent, app-ready product imagery.",
+      "influence_score": 6,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Djerf Avenue",
+          "Naadam",
+          "Sanctuary Clothing",
+          "Set Active",
+          "Parks Project",
+          "Bombas",
+          "Bad Birdie",
+          "Haggar"
+        ],
+        "people": [],
+        "companies": [
+          "Uber",
+          "Uber Eats",
+          "Leap"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.just-style.com/news/uber-eats-leap-fashion-delivery/"
+      ],
+      "image": null,
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-hermes-barclays-sell-call",
+      "rank": 8,
+      "category": "Brands, launches & deals",
+      "headline": "Barclays issues a rare sell rating on Hermès, expecting more pain for luxury",
+      "summary": "Barclays has turned negative on Hermès, a rare sell call on the sector's most resilient name, BoF reports. The analysts cite lower growth expectations, less visibility on margins, downside risk to earnings and concerns about sector valuation multiples. The article is paywalled; only BoF's summary was read, so the exact rating wording and price target are not given here.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Hermès"
+        ],
+        "people": [],
+        "companies": [
+          "Hermès",
+          "Barclays"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.businessoffashion.com/news/luxury/hermes-gets-rare-sell-call-as-barclays-sees-more-pain-for-luxury/"
+      ],
+      "image": null,
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-urban-outfitters-adidas-originals",
+      "rank": 9,
+      "category": "Brands, launches & deals",
+      "headline": "Urban Outfitters relaunches Adidas Originals; Samba OG, Handball Spezial, Tokyo and Taekwondo lead",
+      "summary": "Urban Outfitters added Adidas Originals apparel, footwear and accessories this autumn and widened the range this week. Its men's and footwear GMM Bijon Javadzadeh told Footwear News that customer demand for heritage brands and retro, sport-inspired shoes drove the move, and that the Samba OG, Handball Spezial, Tokyo and Taekwondo are all selling well; the Tokyo is among the retailer's best sellers.",
+      "why_it_matters": "Retro sneaker demand keeps footwear PDP volume high: colourway-heavy, image-hungry assortments.",
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "Adidas Originals",
+          "Samba OG",
+          "Handball Spezial",
+          "Adidas Tokyo",
+          "Adidas Taekwondo"
+        ],
+        "people": [
+          "Bijon Javadzadeh"
+        ],
+        "companies": [
+          "Urban Outfitters",
+          "Adidas"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/footwear-news/shoe-features/urban-outfitters-adidas-originals-relaunch-interview-1239497732/"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-15/adidas-samba-og-urban-outfitters.jpg",
+        "drive_url": "https://drive.google.com/file/d/1fUvexxN2I8wpYi9boRE8YrIEp_XSph8Y/view?usp=drivesdk",
+        "drive_file_id": "1fUvexxN2I8wpYi9boRE8YrIEp_XSph8Y",
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/112353560_020_b.jpg",
+        "image_link": null,
+        "width": 2000,
+        "height": 2998,
+        "bytes": 3541358,
+        "caption": "Adidas Samba OG sneakers (Urban Outfitters, via Footwear News)"
+      },
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-slayyyter-dsquared2-snl",
+      "rank": 10,
+      "category": "Celebrity & red carpet",
+      "headline": "Slayyyter's custom Dsquared2 look on SNL draws Beyoncé comparisons",
+      "summary": "Musical guest on the Robert De Niro episode of Saturday Night Live, Slayyyter performed 'Crank' in a custom Dsquared2 look styled by Hunter Clem: a red-and-black plaid shirt with fringe and studs, denim cut-offs, a black leather belt and Dsquared2's dip-dyed black-to-taupe heeled hiking boots with lug soles. Fans compared it to a Beyoncé tour look; on X, a post defending the comparison passed 9,700 likes.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {
+        "x_m8ss3ducti0n": {
+          "likes": 9737,
+          "reposts": 226,
+          "replies": 64,
+          "bookmarks": 643
+        }
+      },
+      "entities": {
+        "brands": [
+          "Dsquared2"
+        ],
+        "people": [
+          "Slayyyter",
+          "Hunter Clem",
+          "Beyoncé",
+          "Robert De Niro"
+        ],
+        "companies": [
+          "NBC"
+        ],
+        "events": [
+          "Saturday Night Live"
+        ]
+      },
+      "source_urls": [
+        "https://wwd.com/footwear-news/shoe-trends/slayyyter-beyonce-shirt-dsquared2-boots-snl-1239497923/",
+        "https://x.com/m8ss3ducti0n/status/2132393568400547845"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://wwd.com/wp-content/uploads/2026/12/slayyyter-boots-beyonce-snl.jpg",
+        "image_link": "https://wwd.com/wp-content/uploads/2026/12/slayyyter-boots-beyonce-snl.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Slayyyter performing on SNL in Dsquared2 (via Footwear News)"
+      },
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-bape-lisa-alter-ego-collection",
+      "rank": 11,
+      "category": "Brands, launches & deals",
+      "headline": "BAPE x LISA: a pink-camo capsule built around 'Kiki', one of her Alter Ego personas",
+      "summary": "BAPE and BLACKPINK's LISA have released a collaboration based on Kiki, the pink-haired Y2K character from LISA's 2025 solo album Alter Ego. The range centres on an exclusive pink BAPE camo hoodie-and-pants set and BABY LISA graphic tees, plus cropped tops, a crochet hoodie, rhinestone-trimmed pieces and a rhinestone headscarf, caps, keychains and plush charms.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "BAPE",
+          "A Bathing Ape"
+        ],
+        "people": [
+          "LISA"
+        ],
+        "companies": [],
+        "events": []
+      },
+      "source_urls": [
+        "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FtwBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "image_link": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FtwBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "LISA in the pink-camo BAPE x LISA hoodie and headscarf (BAPE, via Hypebeast)"
+      },
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-new-look-website-cyber-incident",
+      "rank": 12,
+      "category": "E-commerce & retail business",
+      "headline": "New Look takes its website offline after a cyber incident",
+      "summary": "UK fashion retailer New Look has paused its website following a cyber incident, Drapers reported on 14 December, days after Vestiaire Collective declared a cyber incident of its own (11 December). The Drapers articles are paywalled and no other source was found, so the scope and duration are not known.",
+      "why_it_matters": null,
+      "influence_score": 5,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "New Look",
+          "Vestiaire Collective"
+        ],
+        "people": [],
+        "companies": [
+          "New Look",
+          "Vestiaire Collective"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.drapersonline.com/news/new-look-pauses-website-amid-cyber-incident",
+        "https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident"
+      ],
+      "image": null,
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-hm-arket-weekday-oxford-street",
+      "rank": 13,
+      "category": "E-commerce & retail business",
+      "headline": "H&M, Arket and Weekday take the former Debenhams flagship on Oxford Street",
+      "summary": "Savills says the three H&M Group brands signed long-term leases for about 52,500 square feet at 340 Oxford Street, the refurbished former Debenhams flagship near Bond Street, opening in 2027. Savills puts Oxford Street vacancy at just 0.5%; neighbours include Zara, Uniqlo, Mango and Abercrombie & Fitch.",
+      "why_it_matters": null,
+      "influence_score": 4,
+      "engagement": {},
+      "entities": {
+        "brands": [
+          "H&M",
+          "Arket",
+          "Weekday"
+        ],
+        "people": [
+          "Sam Foyle"
+        ],
+        "companies": [
+          "H&M Group",
+          "Savills",
+          "Ramsbury"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://wwd.com/business-news/retail/h-and-m-arket-weekday-move-oxford-street-2027-debenhams-1239497432/",
+        "https://www.drapersonline.com/news/hm-arket-and-weekday-to-take-empty-debenhams-oxford-street-store"
+      ],
+      "image": null,
+      "published_at": "2026-12-14",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-15-tiktok-beauty-style-trending",
+      "rank": 14,
+      "category": "Social trends (X/TikTok)",
+      "headline": "TikTok's trending style posts: 'dress your age' and an adaptive hair-clip test are still climbing",
+      "summary": "In TikTok Studio's Beauty & Style trending list (all regions), a French menswear creator's take on the 'dress your age' trend has 1.7M views and 97K likes, and a video testing hair clips with a quadriplegic teammate has 1.2M views and 118K likes; both appeared on 13 December with smaller numbers. Also trending: a custom kebaya build (665K views), a 'would you wear these?' post (648K) and an Anya Taylor-Joy Dune London red-carpet clip (1M views, 156K likes). Most of the rest of the list is hair and nails.",
+      "why_it_matters": "Adaptive and age-inclusive styling keep pulling attention, which argues for more diverse model sets on PDPs.",
+      "influence_score": 4,
+      "engagement": {
+        "dress_your_age": {
+          "views": "1.7M",
+          "likes": "97K"
+        },
+        "adaptive_hair_clips": {
+          "views": "1.2M",
+          "likes": "118K"
+        },
+        "custom_kebaya": {
+          "views": "665K",
+          "likes": "30K"
+        },
+        "would_you_wear_these": {
+          "views": "648K",
+          "likes": "33K"
+        }
+      },
+      "entities": {
+        "brands": [
+          "Barbour"
+        ],
+        "people": [
+          "Anya Taylor-Joy"
+        ],
+        "companies": [
+          "TikTok"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.tiktok.com/tiktokstudio/inspiration"
+      ],
+      "image": null,
+      "published_at": "2026-12-15",
+      "verified": true,
+      "is_update": true
+    }
+  ]
+}

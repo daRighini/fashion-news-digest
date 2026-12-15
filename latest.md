@@ -1,149 +1,198 @@
-# Fashion news digest – 14 December 2026
+# Fashion news digest – 15 December 2026
 
-_9 items, 1 of them fashion tech & AI (a quiet Sunday for industry news; no new Interline piece). X checked while signed in; **TikTok was unreachable this run**, so no TikTok trends or Creator Search Insights. 3 images stored (Drive + preview), 5 link-only images._
+_14 items, 1 of them fashion tech & AI (the news didn't support more; no new Interline piece). X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 2 images stored (Drive + preview), 6 link-only images._
 
 ## Top of the night
 
-1. Angelina Jolie wears custom Anamika Khanna Chanderi silk at the first TIME100 Next India gala in Mumbai.
-2. A watchdog's lab test finds Crocs' '25% bio-circular' clogs hold no more than 2% bio-based material.
-3. Cacharel founder Jean Bousquet dies at 94.
+1. FullBeauty shows every bra on an AI-generated model in the shopper's own size: size-inclusive on-model imagery at catalogue scale.
+2. Armani's first stake sale nears: L'Oréal 10%, EssilorLuxottica 2%, heirs 3%, at a reported €6B valuation.
+3. India and the US sign an interim trade deal opening US access for Indian apparel, textiles and footwear.
 
 ## Fashion tech & AI
 
-### 4. AI-made 'red carpet' photos from a Harry Potter premiere that hasn't happened yet reach 1.6M views on X
+### 1. FullBeauty rolls out CurvLab, which shows each bra on an AI-generated model in the shopper's own band and cup size
 
-A Harry Potter fan account posted two images on 13 December presented as the young leads of HBO's series at the London premiere; the post passed 1.6 million views and 20,000 likes before X readers added a note saying the images are AI-generated and that the event is scheduled for 16 December. Fan press confirms the world premiere is set for Leicester Square on 16 December, ahead of the 25 December launch on HBO and HBO Max. No image is stored here: the pictures are fakes and depict minors.
+FullBeauty Brands (parent of Eloquii, Cuup and Dia & Co.) has launched CurvLab Fit for You, a patent-pending tool that renders front and back views of a bra on an AI-generated body matching the size the shopper picks, built from the retailer's own fit-model data and garment measurements. No photo upload or body measurements are needed, and the sizing decision stays with the shopper. It is live on Woman Within and Roaman's, in testing at Catherines, Avenue and Jessica London, and denim is next. The problem it solves is photographic: up to 120 band-and-cup combinations and roughly 30,000 style/colour/size variants that a classic shoot can't cover.
 
-**Why it matters for On-Model/PiktID:** Synthetic 'event' photos now pass as real at scale; provenance (C2PA, disclosure) will matter for anyone producing AI fashion imagery.
+**Why it matters for On-Model/PiktID:** A clear, named retailer case for size-inclusive on-model imagery generated per variant, exactly the catalogue-scale gap On-Model addresses.
 
-Sources: [x.com](https://x.com/TheDailyHPotter/status/2132037829773414442) · [aguamenti.news](https://aguamenti.news/hbo-harry-potter-world-premiere-leicester-square-london/)
+Image (link only): [CurvLab Fit for You interface showing a named fit model, front and back (FullBeauty, via Sourcing Journal)](https://wwd.com/wp-content/uploads/2026/12/FullBeautyCurvLab.jpg)
 
-Influence score: 6/10 · Engagement seen: x_thedailyhpotter: 1,616,746 views, 20,764 likes, 2,077 reposts, 105 replies, 2,937 bookmarks · Published: 2026-12-13
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/fullbeauty-brands-ai-plus-size-bra-fit-glp1-1239496821/)
+
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-14
 
 ## E-commerce & retail business
 
-### 2. A lab test commissioned by a watchdog finds Crocs' 'bio-circular' clogs contain 2% bio-based material, not 25%
+### 3. India and the US sign an interim trade deal that should widen US access for Indian textiles, apparel, leather and footwear
 
-Crocs says the Croslite in its Classic Clog contains at least 25% 'bio-circular' content made from waste such as used cooking oil. Campaign group Action Speaks Louder had 10 clogs, bought in the UK and the Netherlands and made in five countries, radiocarbon-tested and found none above 2% bio-based content, Footwear News reports. The gap comes from mass-balance accounting: supplier Dow blends a little bio-based feedstock into fossil-based plastic and sells it with credits. Crocs' sustainability chief defended the method as diligent and third-party validated (Cradle to Cradle Certified); Dow did not comment.
+Narendra Modi and Donald Trump announced an interim trade agreement on Monday on the sidelines of the G20 summit in Miami, replacing a framework scrapped in February after the Supreme Court struck down the 'reciprocal' tariff regime. Details are still emerging, but Indian press cited by Sourcing Journal say Indian exporters of textiles, apparel, leather goods and footwear get broader US market access, while India keeps safeguards for agriculture and dairy. Both sides frame it around lifting bilateral trade from over $240 billion toward $500 billion by 2030.
 
-**Why it matters for On-Model/PiktID:** Product claims on PDPs are getting lab-tested; brands will want product content (images and copy) that matches the physical item exactly.
+**Why it matters for On-Model/PiktID:** Sourcing shifts toward India mean new suppliers and SKUs that need fresh product imagery.
 
-![Crocs Classic Clogs with Jibbitz on a store wall (Getty Images file photo, Chicago 2021, via Footwear News)](images/2026/12-14/crocs-classic-clogs.jpg)
+Image (link only): [Donald Trump and Narendra Modi (lead image, via Sourcing Journal)](https://wwd.com/wp-content/uploads/2026/12/trumpmodi.jpg)
 
-[Full resolution](https://drive.google.com/file/d/1Swz1Ps90n7_asm9wF0cScyRWP3WyDYiT/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/crocs.jpg)
+Sources: [wwd.com](https://wwd.com/sourcing-journal/trade/india-us-interim-trade-deal-access-apparel-textiles-footwear-1239498165/)
 
-Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-green-claims-mass-balance-1239492854/)
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-15
+
+### 4. India warns Walmart-owned Myntra and Tiger Global of penalties of up to $535 million in its e-commerce probe
+
+BoF, citing Reuters, reports that Indian authorities have warned Myntra, Walmart's fashion e-commerce unit in India, and investor Tiger Global that they could face penalties of up to $535 million. The allegation is that Myntra used a 'dummy company' to get around India's ban on foreign-funded firms selling directly to consumers. The full article is paywalled; only BoF's summary was read.
+
+**Why it matters for On-Model/PiktID:** India's biggest fashion marketplace faces regulatory risk to its operating model.
+
+Sources: [www.businessoffashion.com](https://www.businessoffashion.com/news/retail/india-warns-walmart-unit-myntra-tiger-global-of-penalties-in-e-commerce-probe/)
 
 Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-14
 
+### 7. Uber Eats starts on-demand fashion delivery with Leap: 20+ brands from about 50 stores in 11 US cities
+
+Through an exclusive deal with retail-as-a-service platform Leap, Uber and Uber Eats now deliver fashion, accessories and lifestyle products from more than 20 brands, fulfilled from nearly 50 Leap-run physical stores. The service went live last week in Atlanta, Austin, Boca Raton, Chicago, Dallas, Houston, Los Angeles, New York, Philadelphia, San Francisco and Washington, DC. Brands include Djerf Avenue, Naadam, Sanctuary Clothing, Set Active, Parks Project and Bombas.
+
+**Why it matters for On-Model/PiktID:** Another storefront where apparel needs consistent, app-ready product imagery.
+
+Sources: [www.just-style.com](https://www.just-style.com/news/uber-eats-leap-fashion-delivery/)
+
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-14
+
+### 12. New Look takes its website offline after a cyber incident
+
+UK fashion retailer New Look has paused its website following a cyber incident, Drapers reported on 14 December, days after Vestiaire Collective declared a cyber incident of its own (11 December). The Drapers articles are paywalled and no other source was found, so the scope and duration are not known.
+
+Sources: [www.drapersonline.com](https://www.drapersonline.com/news/new-look-pauses-website-amid-cyber-incident) · [www.drapersonline.com](https://www.drapersonline.com/news/vestiaire-collective-declares-cyber-incident)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-14
+
+### 13. H&M, Arket and Weekday take the former Debenhams flagship on Oxford Street
+
+Savills says the three H&M Group brands signed long-term leases for about 52,500 square feet at 340 Oxford Street, the refurbished former Debenhams flagship near Bond Street, opening in 2027. Savills puts Oxford Street vacancy at just 0.5%; neighbours include Zara, Uniqlo, Mango and Abercrombie & Fitch.
+
+Sources: [wwd.com](https://wwd.com/business-news/retail/h-and-m-arket-weekday-move-oxford-street-2027-debenhams-1239497432/) · [www.drapersonline.com](https://www.drapersonline.com/news/hm-arket-and-weekday-to-take-empty-debenhams-oxford-street-store)
+
+Influence score: 4/10 · Engagement seen: none visible · Published: 2026-12-14
+
 ## Brands, launches & deals
 
-### 3. Jean Bousquet, who founded Cacharel and made the Liberty-print blouse a 1960s staple, dies at 94
+### 2. Armani's first stake sale nears: L'Oréal 10%, EssilorLuxottica 2% and the heirs 3%, possibly signed this week
 
-Cacharel founder Jean Bousquet died on Friday at 94, his family said on Instagram. A tailor's apprentice from Nîmes, he registered the brand in 1962 and broke through when a pink crêpe Cacharel blouse made Elle's cover in 1963, then built the house on light shirts, dresses and Liberty florals, worn by Jane Birkin and Brigitte Bardot. Fragrance with L'Oréal (Anaïs Anaïs, Loulou, Amor Amor) became most of the business, while ready-to-wear faded after he left for politics in 1982 as mayor of Nîmes; repeated relaunches, including a digital-only one in 2019 and a new creative director at the end of 2024, did not take off.
+Milan sources told WWD that a 15% stake in the Armani Group could be finalised as soon as this week, after a board meeting on Tuesday: L'Oréal would take 10%, EssilorLuxottica 2% and Giorgio Armani's main heirs (Leo Dell'Orco, Silvana Armani and Andrea Camerana) 3%. An earlier Reuters report valued the group at about €6 billion; 2025 consolidated revenue was €2.19 billion, down from €2.3 billion. BoF adds that Armani is restructuring its European operations to cut costs ahead of the deal. Armani and L'Oréal declined to comment.
 
-**Why it matters for On-Model/PiktID:** Cacharel's digital-only relaunch is a case study: heritage plus e-commerce alone didn't rebuild demand.
+Sources: [wwd.com](https://wwd.com/business-news/business-features/armani-group-stake-sale-near-completion-1239496869/) · [www.businessoffashion.com](https://www.businessoffashion.com/news/luxury/armani-could-seal-by-year-end-deal-for-initial-15-percent-stake-sale/)
 
-Image (link only): [Jean Bousquet, founder of Cacharel and former mayor of Nîmes (AFP via Getty Images, via WWD)](https://wwd.com/wp-content/uploads/2026/12/GettyImages-600637086.jpg)
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-14
 
-Sources: [wwd.com](https://wwd.com/fashion-news/fashion-features/jean-bousquet-cacharel-founder-dies-at-94-1239493411/)
+### 8. Barclays issues a rare sell rating on Hermès, expecting more pain for luxury
 
-Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-13
+Barclays has turned negative on Hermès, a rare sell call on the sector's most resilient name, BoF reports. The analysts cite lower growth expectations, less visibility on margins, downside risk to earnings and concerns about sector valuation multiples. The article is paywalled; only BoF's summary was read, so the exact rating wording and price target are not given here.
 
-### 6. Nike's 2027 previews: a tweed-panelled Air Jordan 15 'Hyper Blue' and four Nocta x Air Max BW colourways
+Sources: [www.businessoffashion.com](https://www.businessoffashion.com/news/luxury/hermes-gets-rare-sell-call-as-barclays-sees-more-pain-for-luxury/)
 
-A first look at the Air Jordan 15 Retro 'Hyper Blue' (IV7643-400) shows a multicolour tweed-like woven panel that sneaker watchers compare to Chanel bouclé, plus rarely used 'Traffic Jam' material on the mudguard and the tongue-less 23RE build; an orange 'Cosmic Clay' version is also expected. Separately, JD Sports product images reveal Drake's Nocta adding its branding to the 1991 Air Max BW in all-leather black/white, with three brighter colourways to follow in early 2027.
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-14
 
-**Why it matters for On-Model/PiktID:** The Nocta pairs surfaced through a retailer's e-commerce shots: product images are now the launch.
+### 9. Urban Outfitters relaunches Adidas Originals; Samba OG, Handball Spezial, Tokyo and Taekwondo lead
 
-![Air Jordan 15 Retro 'Hyper Blue' with tweed panel (@sneakerdenn, via Footwear News)](images/2026/12-14/air-jordan-15-hyper-blue-tweed.jpg)
+Urban Outfitters added Adidas Originals apparel, footwear and accessories this autumn and widened the range this week. Its men's and footwear GMM Bijon Javadzadeh told Footwear News that customer demand for heritage brands and retro, sport-inspired shoes drove the move, and that the Samba OG, Handball Spezial, Tokyo and Taekwondo are all selling well; the Tokyo is among the retailer's best sellers.
 
-[Full resolution](https://drive.google.com/file/d/1XzGqjL3A-9Bzy1LHXZv4Oep3A12h-Y2f/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/air-jordan-15-hyper-blue-iv7643-400-8.jpg)
+**Why it matters for On-Model/PiktID:** Retro sneaker demand keeps footwear PDP volume high: colourway-heavy, image-hungry assortments.
 
-Sources: [wwd.com](https://wwd.com/footwear-news/sneaker-news/air-jordan-15-retro-hyper-blue-release-date-iv7643-400-1239493367/) · [wwd.com](https://wwd.com/footwear-news/sneaker-news/nocta-nike-air-max-bw-black-white-release-date-iw7854-001-1239493301/)
+![Adidas Samba OG sneakers (Urban Outfitters, via Footwear News)](images/2026/12-15/adidas-samba-og-urban-outfitters.jpg)
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-13
+[Full resolution](https://drive.google.com/file/d/1fUvexxN2I8wpYi9boRE8YrIEp_XSph8Y/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/112353560_020_b.jpg)
 
-### 7. Jimmy Choo's winter 2026 'boudoir' shoes, with corset lacing and sheer ruffled mesh, pass 160,000 views on X
+Sources: [wwd.com](https://wwd.com/footwear-news/shoe-features/urban-outfitters-adidas-originals-relaunch-interview-1239497732/)
 
-Japan's Fashion Press detailed Jimmy Choo's winter 2026 bags, accessories and shoes, on sale since November: polka-dot tulle pieces with pearl-and-crystal leather bows, including the Bon Bon bag, and a series inspired by the 18th-century 'boudoir' with the Scarlett 50 pump (corset-laced sheer upper with mesh frills) and the lingerie-like Bridget 100 mule. The outlet's X post on the corset-inspired pumps reached about 163,000 views.
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-14
 
-**Why it matters for On-Model/PiktID:** Sheer mesh, tulle and ruffles are hard to photograph and render well, the kind of detail AI imagery has to get right.
+### 11. BAPE x LISA: a pink-camo capsule built around 'Kiki', one of her Alter Ego personas
 
-![Jimmy Choo winter 2026 corset-laced pumps, ruffled mesh mules and crystal Bon Bon bags (Jimmy Choo, via @fashionpressnet)](images/2026/12-14/jimmy-choo-winter-2026.jpg)
+BAPE and BLACKPINK's LISA have released a collaboration based on Kiki, the pink-haired Y2K character from LISA's 2025 solo album Alter Ego. The range centres on an exclusive pink BAPE camo hoodie-and-pants set and BABY LISA graphic tees, plus cropped tops, a crochet hoodie, rhinestone-trimmed pieces and a rhinestone headscarf, caps, keychains and plush charms.
 
-[Full resolution](https://drive.google.com/file/d/1Kq-7BdAxld7rk-H__i1TuDjZ9fGapzWm/view?usp=drivesdk) · [original](https://pbs.twimg.com/media/HZaFHPqbAAA5BTk?format=jpg&name=orig)
+Image (link only): [LISA in the pink-camo BAPE x LISA hoodie and headscarf (BAPE, via Hypebeast)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FtwBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop)
 
-Sources: [fashion-press.net](https://www.fashion-press.net/news/154552) · [x.com](https://x.com/fashionpressnet/status/2132037835113054466)
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info)
 
-Influence score: 4/10 · Engagement seen: x_fashionpressnet: 163,131 views, 1,973 likes, 360 reposts, 182 bookmarks · fashion_press_article_impressions: 415,532 · Published: 2026-12-13
-
-### 9. McQueen releases its spring/summer 2027 pre-collection campaign, led by red 'MacQueen' wool tartan
-
-McQueen posted the campaign for Seán McGirr's spring/summer 2027 pre-collection, built around the house's vibrant 'MacQueen' wool tartan in a contemporary silhouette; the lead image shows a sleeveless red tartan mini dress with black strappy heels. It was photographed by Julien Martinez Leclerc with art direction by SJ Todd and styling by Camille Bidault-Waddington. Details are so far only from the brand's own post.
-
-Image (link only): [McQueen SS27 pre-collection campaign: red 'MacQueen' tartan mini dress (McQueen on X; campaign model, link only)](https://pbs.twimg.com/media/HZblOmDaYAAAvBv?format=jpg&name=orig)
-
-Sources: [x.com](https://x.com/McQueen/status/2132143642089582814)
-
-Influence score: 4/10 · Engagement seen: none visible · Published: 2026-12-13
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-14
 
 ## Celebrity & red carpet
 
-### 1. Angelina Jolie wears a custom Anamika Khanna Chanderi kaftan to the first TIME100 Next India gala in Mumbai
+### 5. Update: Dune: Part Three reaches New York: Zendaya borrows an Iris van Herpen dress from a museum show; Anya Taylor-Joy debuts Louboutin's spring 2027 peep-toes
 
-On her first visit to India in nearly 20 years, Angelina Jolie attended the inaugural TIME100 Next India gala at Mumbai's Jio World Convention Centre on 12 December in a custom ivory-and-gold kaftan by Indian designer Anamika Khanna, made for Swadesh, Nita Ambani's Indian-craft label. The handwoven Chanderi silk piece has wide draped sleeves, a V-neck, a high slit and a train, with tone-on-tone mukaish and dori embroidery; she paired it with gold Aprajita Toor heels and a maang tikka, styled by Anaita Shroff Adajania. Indian press framed the look as Indian handloom craft on an international red carpet, and agency video of Jolie arriving with Nita Ambani passed 2.3 million views on X.
+For the New York leg of the Dune: Part Three press tour, Zendaya and stylist Law Roach wore an Iris van Herpen dress that had been on display in the designer's retrospective at the Brooklyn Museum, Vogue reports. At a Q&A at the Crosby Street Hotel on Sunday, Anya Taylor-Joy (also styled by Roach) wore an Elisabetta Franchi dress, Nour Hammour's shearling Arabella opera coat ($4,120) and Christian Louboutin's new La Pigapeep pumps: black patent, red patent peep toe, 100mm stiletto, $1,195. A TikTok of her London Dune look is among this week's top Beauty & Style trending posts (1M views).
 
-**Why it matters for On-Model/PiktID:** A global star choosing artisanal Indian craft over a European gown is a reminder that texture and handwork are what product imagery has to render faithfully.
+![Christian Louboutin La Pigapeep pumps in black patent, spring 2027 (Christian Louboutin, via Footwear News)](images/2026/12-15/louboutin-la-pigapeep.jpg)
 
-Image (link only): [Angelina Jolie in custom Anamika Khanna at TIME100 Next India, Mumbai, 12 Dec 2026 (Prodip Guha/Getty Images, via HELLO!)](https://images.hellomagazine.com/horizon/landscape/ebf72205182a-gettyimages-2309524422.jpg)
+[Full resolution](https://drive.google.com/file/d/1Pg-s7fHSDHC5KcYDj0hePHuGeAmf2lnB/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/spring-2027-la_pigapeep_100_patent-lining.jpg)
 
-Sources: [hellomagazine.com](https://www.hellomagazine.com/us/940598/angelina-jolie-stuns-in-flowing-ivory-kaftan-and-sparkling-jewels-in-mumbai/) · [tribuneindia.com](https://www.tribuneindia.com/news/entertainment/why-angelina-jolies-time100-next-india-gala-look-has-everyone-talking/) · [x.com](https://x.com/ANI/status/2131767695016341831) · [x.com](https://x.com/PicturesFoIder/status/2132048688365424900)
+Image (link only): [Anya Taylor-Joy at the Dune: Part Three Q&A, New York, 13 Dec (GC Images, via Footwear News)](https://wwd.com/wp-content/uploads/2026/12/GettyImages-2309790158.jpg)
 
-Influence score: 8/10 · Engagement seen: x_ani_jolie_nita_ambani_video: 2,300,000 views, 5,800 likes, 446 reposts, 120 replies · x_picturesfolder_jolie: 130,346 views, 3,923 likes, 131 reposts, 36 replies, 144 bookmarks · Published: 2026-12-13
+Image (link only): [Zendaya in Iris van Herpen (Instagram @ernestocasillas, via Vogue)](https://assets.vogue.com/photos/6b201289c4a1f737769bbd57/16:9/w_1280,c_limit/ernestocasillas_1797262815_4052055557287025503_198605677.jpg)
 
-### 5. Amal Clooney receives the Peace & Education award in Rome in Lanvin's two-tone Art Deco slingbacks
+Sources: [www.vogue.com](https://www.vogue.com/article/zendaya-iris-van-herpen-dress-brooklyn-museum-2026-12-14) · [wwd.com](https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-christian-louboutin-pigapeep-heels-1239497585/)
 
-Amal and George Clooney received the Peace & Education award on Rome's Capitoline Hill on 12 December for the Clooney Foundation for Justice. Amal wore Lanvin's black-and-white Serenade slingbacks ($1,290; spazzolato and nappa leather, geometric toe, gold buckle, 3.95-inch curved heel) with a black sleeveless pleated calf-length dress with sheer panels, ombré sunglasses, gold hoops and a black briefcase-style bag, Footwear News reports. The shoe first showed on the runway in February 2026.
+Influence score: 6/10 · Engagement seen: tiktok_studio_trending_anya_taylor_joy_dune_london: 1M views, 156K likes · Published: 2026-12-14
 
-**Why it matters for On-Model/PiktID:** Two-tone footwear is a current celebrity trend; shoes are among the hardest products to show on-model consistently.
+### 6. First look at 'Wild Bird': Russell Tovey as Alexander McQueen and Olivia Colman as Isabella Blow, heading to Sundance 2027
 
-Image (link only): [Amal and George Clooney in Rome, Amal in Lanvin Serenade slingbacks (Getty Images, via Footwear News)](https://wwd.com/wp-content/uploads/2026/12/footwearnews-amal-clooney-feature.jpg)
+Vanity Fair published the first images from Andrew Haigh's short film Wild Bird, with Russell Tovey playing Lee Alexander McQueen and Olivia Colman as Isabella Blow, the fashion editor who championed him; it premieres at the 2027 Sundance Film Festival. Tovey told the magazine he met McQueen once, at 18, in a Soho club. Film Updates' post of the stills passed 100,000 views on X within a day.
 
-Sources: [wwd.com](https://wwd.com/footwear-news/shoe-trends/amal-clooney-lanvin-serenade-slingbacks-george-clooney-rome-1239493331/)
+Image (link only): [First-look still from Wild Bird (via Vanity Fair / @FilmUpdates on X)](https://pbs.twimg.com/media/HZhNWMmbYAE99Dp?format=jpg&name=orig)
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-13
+Sources: [www.vanityfair.com](https://www.vanityfair.com/story/first-look-wild-birds-russell-tovey-olivia-colman-andrew-haigh-short-film-sundance) · [x.com](https://x.com/FilmUpdates/status/2132539472189481407)
 
-### 8. Lily-Rose Depp keeps up the Werwulf press tour in a slate-grey Ferragamo spring 2027 cut-out dress
+Influence score: 6/10 · Engagement seen: x_filmupdates: 104,869 views, 2,673 likes, 347 reposts, 15 replies, 231 bookmarks · Published: 2026-12-14
 
-At a BAFTA screening and panel for Robert Eggers' Werwulf in Beverly Hills on 11 December, Lily-Rose Depp wore a slate-grey midi dress from Maximilian Davis's spring 2027 Ferragamo collection: thin straps, a plunging neckline, angular cut-outs at the hips and a built-in shiny black leather belt with an oversized gold buckle, a take on 1940s workwear. It follows the custom black Chanel by Matthieu Blazy she wore to the film's Los Angeles world premiere. Werwulf opens on 25 December.
+### 10. Slayyyter's custom Dsquared2 look on SNL draws Beyoncé comparisons
 
-Image (link only): [Lily-Rose Depp in Ferragamo spring 2027 at the Werwulf screening, Beverly Hills, 11 Dec 2026 (Getty Images, via WWD)](https://wwd.com/wp-content/uploads/2026/12/wwd-lily-rose-depp-werwulf-ferragamo-four.jpg)
+Musical guest on the Robert De Niro episode of Saturday Night Live, Slayyyter performed 'Crank' in a custom Dsquared2 look styled by Hunter Clem: a red-and-black plaid shirt with fringe and studs, denim cut-offs, a black leather belt and Dsquared2's dip-dyed black-to-taupe heeled hiking boots with lug soles. Fans compared it to a Beyoncé tour look; on X, a post defending the comparison passed 9,700 likes.
 
-Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/lily-rose-depp-ferragamo-dress-werwulf-screening-1239493218/) · [wmagazine.com](https://www.wmagazine.com/fashion/lily-rose-depp-custom-black-chanel-werwulf-premiere)
+Image (link only): [Slayyyter performing on SNL in Dsquared2 (via Footwear News)](https://wwd.com/wp-content/uploads/2026/12/slayyyter-boots-beyonce-snl.jpg)
 
-Influence score: 4/10 · Engagement seen: none visible · Published: 2026-12-13
+Sources: [wwd.com](https://wwd.com/footwear-news/shoe-trends/slayyyter-beyonce-shirt-dsquared2-boots-snl-1239497923/) · [x.com](https://x.com/m8ss3ducti0n/status/2132393568400547845)
+
+Influence score: 5/10 · Engagement seen: x_m8ss3ducti0n: 9,737 likes, 226 reposts, 64 replies, 643 bookmarks · Published: 2026-12-14
+
+## Social trends (X/TikTok)
+
+### 14. TikTok's trending style posts: 'dress your age' and an adaptive hair-clip test are still climbing
+
+In TikTok Studio's Beauty & Style trending list (all regions), a French menswear creator's take on the 'dress your age' trend has 1.7M views and 97K likes, and a video testing hair clips with a quadriplegic teammate has 1.2M views and 118K likes; both appeared on 13 December with smaller numbers. Also trending: a custom kebaya build (665K views), a 'would you wear these?' post (648K) and an Anya Taylor-Joy Dune London red-carpet clip (1M views, 156K likes). Most of the rest of the list is hair and nails.
+
+**Why it matters for On-Model/PiktID:** Adaptive and age-inclusive styling keep pulling attention, which argues for more diverse model sets on PDPs.
+
+Sources: [www.tiktok.com](https://www.tiktok.com/tiktokstudio/inspiration)
+
+Influence score: 4/10 · Engagement seen: dress_your_age: 1.7M views, 97K likes · adaptive_hair_clips: 1.2M views, 118K likes · custom_kebaya: 665K views, 30K likes · would_you_wear_these: 648K views, 33K likes · Published: 2026-12-15
 
 ## TikTok search insights
 
-Not available this run: TikTok (including TikTok Studio, where the Creator Search Insights check and the Inspiration > Trending stand-in live) timed out in the browser on every attempt, while X and news sites loaded normally. No TikTok keywords, trending posts or content gaps today.
+Creator Search Insights is still not available on desktop for this account (no official banner in search, nothing in the sidebar; TikTok Studio has only Trending / Recommended / My inspiration). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**.
 
-**Gap On-Model content could fill:** with Jolie's Chanderi kaftan and Jimmy Choo's sheer ruffled mesh in the news, a short clip showing handwork and sheer fabrics rendered faithfully on a model is a timely angle.
+- dress your age (menswear take, #outfit #barbour #modehomme): 1.7M views, 97K likes
+- adaptive hair clips test (#adaptive #easydressing): 1.2M views, 118K likes
+- Anya Taylor-Joy at Dune 3 London (#redcarpet #lawroach): 1M views, 156K likes
+- custom kebaya (#fashiondesainer #customkebaya): 665K views, 30K likes
+- would you wear these??: 648K views, 33K likes
+
+Content gaps: not available without Creator Search Insights.
+
+**Gap On-Model content could fill:** 'dress your age' and adaptive-dressing posts are trending, while CurvLab shows retailers want every size shown on a matching body; a short clip of one garment on several ages and body types would land in that conversation.
 
 ## Sources checked
 
-- x.com: signed in; Explore trending (Italy; no fashion trends), home timeline (For you), Top searches since 12-13 Dec: fashion (min 1,000 likes), AI fashion / virtual try-on / AI model / fashion tech, try-on / AI photoshoot / product photos, wearing/outfit/red carpet/premiere (min 5,000 likes), Angelina Jolie Mumbai, Robin Givhan
-- tiktok.com: unreachable this run (every page, including tiktok.com and TikTok Studio, timed out in the browser while x.com and news sites loaded); no TikTok data
-- TikTok Creator Search Insights: not checked (TikTok unreachable); no stand-in data
+- x.com: signed in; Explore trending (no trends rendered), Top searches since 13-14 Dec: fashion (min 2,000 likes), AI fashion / virtual try-on / AI model / fashion tech / AI photoshoot (min 100 likes; nothing fashion-specific), wearing/outfit/red carpet + major houses (min 3,000), wearing/custom/couture (min 5,000), Zara/H&M/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada (min 3,000)
+- tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'AI fashion' (the latter returned only account notifications); TikTok Studio Inspiration > Trending > Beauty & Style
+- TikTok Creator Search Insights: not available (no official 'View' banner in search results; only TikTok's AI summary); used the TikTok Studio Inspiration stand-in
 - theinterline.com (homepage; nothing new since 11 Dec)
-- wwd.com (home, business, fashion, Footwear News, Sourcing Journal, pop culture), businessoffashion.com (homepage; paywalled), vogue.com/business (no links loaded), fashionunited.com (news; member articles paywalled), retaildive.com (apparel), modernretail.co, techcrunch.com (commerce), theverge.com (AI), hypebeast.com (fashion), fashion-press.net
-- Event coverage: HELLO! and The Tribune (TIME100 Next India), W Magazine and CinemaBlend (Werwulf), aguamenti.news (Harry Potter premiere date)
-- Images: Drive reachable; created 2026/12-14 and uploaded 3 images (Crocs clogs, Air Jordan 15, Jimmy Choo); 5 link-only images (Angelina Jolie, Jean Bousquet, Amal Clooney, Lily-Rose Depp, McQueen campaign); Harry Potter item has no image (AI fakes depicting minors)
-- Left out: Robin Givhan on the Complex Style podcast (small X debate, ~34K views), Werwulf LA premiere (9 Dec), Dior fall 2027 in Dublin (4 Dec), Diana dress buyer (covered 12 Dec), BoF earnings previews for Nike, Ralph Lauren and Coach (paywalled), Artiso AI pre-seed (October), Alexandra Daddario in Valentino mules, Andrew Garfield in Ami Paris, Miu Miu holiday editorial with XG's Harvey
-- Drive folder for today: [2026/12-14](https://drive.google.com/drive/folders/1O9YWzC05wsAsDGTc6d_jmDbBKER_t5dC)
+- wwd.com (home, business, Footwear News, Sourcing Journal), businessoffashion.com (homepage; most articles paywalled), vogue.com/business, vogue.com celebrity style, fashionunited.com (news pages loaded no links), retaildive.com (apparel), modernretail.co, techcrunch.com (commerce; nothing new since 10 Dec), hypebeast.com (fashion), highsnobiety.com (no links loaded), drapersonline.com (paywalled), just-style.com
+- Event and verification sources: vanityfair.com (Wild Bird), WebSearch for Myntra, New Look, Hermès/Barclays and AI fashion news (nothing new found)
+- Images: Drive reachable; created 2026/12-15 and uploaded 2 images (Louboutin La Pigapeep, Adidas Samba OG); 6 link-only images (FullBeauty fit model, Trump/Modi, Wild Bird still, Slayyyter, LISA, plus Anya Taylor-Joy and Zendaya extra links); no image for Armani, Myntra, Uber Eats, Hermès, New Look, H&M (logos/stores/no apparel)
+- Left out: Lisa at a Bvlgari event (X video, 8.3K likes; no news source found), BABYMONSTER adiSignature (fan post), Taylor Swift's birthday-party outfits (Vogue), Pharrell's LV LVTITUDE SS27 lookbook, Anya Taylor-Joy in Ashi Studio at the NYC photocall (TikTok only, unverified), Space Jam 11s sell-through (WWD), Quince $10B (March), BoF AI modelling feature (October), Tinker Tailor relaunch (November)
+- Fashion tech & AI: only one strong item in the window (FullBeauty CurvLab); no padding
+- Drive folder for today: [2026/12-15](https://drive.google.com/drive/folders/1EgC8ul3Wre8JdwSKneStwz2k9P1sL6Du)
 
 ## Possible LinkedIn angles
 
-- Crocs' 25% vs 2%: product claims are being lab-tested. Your product images should be just as true to the item.
-- 1.6M views for AI 'premiere' photos of an event that hasn't happened: provenance is the next must-have for AI fashion imagery.
-- Angelina Jolie in handwoven Chanderi: craft and texture are what separate believable product imagery from generic AI output.
+- FullBeauty can't shoot 30,000 size/style combinations, so it generates them: size-inclusive imagery is becoming a software problem.
+- L'Oréal and EssilorLuxottica buying into Armani: licensing partners now want equity, and visual consistency across categories matters more.
+- Uber Eats now sells Djerf Avenue and Naadam: every new storefront multiplies the product images a brand has to keep consistent.
