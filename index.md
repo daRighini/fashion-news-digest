@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-16](digests/2026/2026-12-16.md) – Avengers: Doomsday world premiere in LA: Florence Pugh in archival Dolce & Gabbana Alta Moda with a ruffled chartreuse cape; Olandria Carthen channels Storm · [Drive images](https://drive.google.com/drive/folders/1X0dVvKaWwuTdZLgHi9zdMLqOV5fVg9Nh)
 - [2026-12-15](digests/2026/2026-12-15.md) – FullBeauty rolls out CurvLab, which shows each bra on an AI-generated model in the shopper's own band and cup size · [Drive images](https://drive.google.com/drive/folders/1EgC8ul3Wre8JdwSKneStwz2k9P1sL6Du)
 - [2026-12-14](digests/2026/2026-12-14.md) – Angelina Jolie wears a custom Anamika Khanna Chanderi kaftan to the first TIME100 Next India gala in Mumbai · [Drive images](https://drive.google.com/drive/folders/1O9YWzC05wsAsDGTc6d_jmDbBKER_t5dC)
 - [2026-12-13](digests/2026/2026-12-13.md) – Update: Dune: Part Three London press day: Zendaya in an archival Gareth Pugh cage dress; Ida Brooke re-wears the Stéphane Rolland gown Zendaya wore for Dune: Part Two · [Drive images](https://drive.google.com/drive/folders/1EPJEKWIcfPrFM49E1P6DaqgNxCD3eRFn)
