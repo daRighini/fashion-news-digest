@@ -1,617 +1,486 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:52:31+01:00",
-  "drive_day_folder_url": "https://drive.google.com/drive/folders/1X0dVvKaWwuTdZLgHi9zdMLqOV5fVg9Nh",
-  "sources_checked": [
-    "x.com: signed in; Top searches since 15 Dec: fashion (min 2,000 likes), wearing/outfit/red carpet/custom/couture (min 5,000), AI fashion / virtual try-on / AI model / fashion tech / AI photoshoot (min 100 likes; only generic AI-tool promos), Zara/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada/Gucci/Chanel/Dior/Louis Vuitton (min 3,000), premiere/gala/awards + dress/gown (min 3,000)",
-    "tiktok.com: signed in; searches 'Creator Search Insights' and 'fashion news'; TikTok Studio Inspiration > Trending > Beauty & Style (no screen-time limit screen)",
-    "TikTok Creator Search Insights: not available (no official 'View' banner in search results, only TikTok's AI summary); used the TikTok Studio Inspiration stand-in",
-    "theinterline.com (homepage; one new piece, 'Embedding AI Into Product Development', is Lectra partner content about its Apogy tool, so not ranked)",
-    "wwd.com (home, business, pop culture, Footwear News, Sourcing Journal), businessoffashion.com (homepage; paywalled), voguebusiness.com, vogue.com celebrity style, just-style.com, retaildive.com (apparel), modernretail.co, techcrunch.com (commerce), hypebeast.com (fashion), soen.tokyo",
-    "WebFetch was not usable this run (permission prompt timed out), so all articles were read in the browser; WebSearch returned mostly stale results",
-    "Images: Drive reachable; created 2026/12-16 and uploaded 3 images (Crocs Classic Clog, Hoka Clifton UTL, Kith x Marvel shirt); 5 link-only images (Florence Pugh, Olandria Carthen, Zendaya, Rihanna, Lily-Rose Depp); no image for Glance (event photo not checked), So-en, Puma, Comité Colbert (AI avatar), BHV, JW Anderson (store), TikTok trends",
-    "Left out: Lisa at Bvlgari (fan posts only), Hokuto in Chanel (Elle Japan PR), Tekken x Nike Air Max 1 (release listing), Amazon 30-minute delivery in 300+ US cities (not fashion-specific), Gemell funding (8 Dec), Armani stake (no new development beyond 15 Dec item), Nike earnings preview (results not out yet)",
-    "Drive folder for today: https://drive.google.com/drive/folders/1X0dVvKaWwuTdZLgHi9zdMLqOV5fVg9Nh"
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T03:59:12+01:00",
+ "drive_day_folder_url": "https://drive.google.com/drive/folders/1jhkGmxHWD-v4-o6JSbgzUCpHwPv12Pvh",
+ "sources_checked": [
+  "x.com: signed in; Explore trending (no trends rendered); Top searches since 16 Dec: fashion (min 2,000 likes), AI fashion / virtual try-on / AI model / fashion tech / AI photoshoot (min 100), AI-generated/AI campaign + fashion (min 300), try-on + AI (min 50), wearing/outfit/red carpet/custom/couture (min 5,000), Zara/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada/Gucci/Chanel/Dior/Louis Vuitton/Hermes (min 3,000), premiere/gala/awards + dress (min 3,000), fashion + brand/launch/store/CEO (min 500), Hermes A101, Heidi Klum Modelverse",
+  "tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'hermes a101'; TikTok Studio Inspiration > Trending > Beauty & Style (no screen-time limit screen)",
+  "TikTok Creator Search Insights: not available (no official 'View' banner in search results, only TikTok's AI summary); used the TikTok Studio Inspiration stand-in",
+  "theinterline.com (homepage; nothing new since 15 Dec)",
+  "wwd.com (home, business, technology, pop culture, Sourcing Journal), businessoffashion.com (homepage; most articles paywalled), voguebusiness.com (no links loaded), vogue.com celebrity style (articles paywalled), fashionunited.com (news, business), drapersonline.com (news; paywalled), just-style.com, retaildive.com (apparel), retailtouchpoints.com, modernretail.co, glossy.co, techcrunch.com (commerce), hypebeast.com (fashion)",
+  "Verification: FashionNetwork/Bloomberg (Inditex), Milli Gazete (A101), TestingCatalog and LetsDataScience (Meta Muse), GamePro (Heidi Klum Modelverse: June 2026 story recirculating, not ranked). WebFetch only worked for links returned by WebSearch; other pages read in the browser",
+  "Images: Drive reachable; created 2026/12-17 and uploaded 1 image (A101 Birkin poster); 3 link-only images (Giorgio Armani, Alessandro Michele, Kiko Kostadinov x Oakley model shot); no image for Inditex, Meta Muse, Salesforce/YouGov, Consumer Edge (Getty shopper photo, not needed), Brunello Cucinelli (runway photo unrelated to story), Supreme/Gucci posters (no apparel), M&S (warehouse)",
+  "Celebrity & red carpet: no major red-carpet event in the window; Rihanna (Vogue, paywalled; covered 16 Dec), Kate Moss for Hunter (brand campaign) and Jin's Gucci Vogue Man Korea cover (fan posts, 15.7K likes) left out",
+  "Left out: Heidi Klum's Modelverse '0 players' post (2.2K likes; June news), John Lewis sponsored agent in ChatGPT (14 Dec), Tapstitch $42M Series A and Lyst Year in Fashion (9-11 Dec), Gentle Monster smart glasses (covered 11 Dec), LuisaViaRoma sale (November), Genius Korea K-pop fashion list (fan posts), Pentland buys Jolyn, Sportsman's Warehouse sale, McQueen Old Bond Street flagship, Destination XL vote",
+  "Drive folder for today: https://drive.google.com/drive/folders/1jhkGmxHWD-v4-o6JSbgzUCpHwPv12Pvh"
+ ],
+ "tiktok_search_insights": {
+  "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords",
+  "trending_keywords": [
+   {
+    "keyword": "sartorial ironing tip ('clean your iron with paracetamol', menswear style advisor)",
+    "category": "Beauty & Style",
+    "metric": "1.6M views, 129K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "adaptive hair clips test (#adaptive #easydressing)",
+    "category": "Beauty & Style",
+    "metric": "1.4M views, 130K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "'36 billion' Rolex watch (#rolex #jamtangan #watch)",
+    "category": "Beauty & Style",
+    "metric": "841K views, 40K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "custom kebaya (#fashiondesainer #customkebaya)",
+    "category": "Beauty & Style",
+    "metric": "767K views, 35K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "red-sole shoes worn only twice (Vietnamese post)",
+    "category": "Beauty & Style",
+    "metric": "698K views, 21K likes",
+    "source": "TikTok Studio Inspiration"
+   },
+   {
+    "keyword": "sewing tip 'no le metas tijera' (#costura #coser)",
+    "category": "Beauty & Style",
+    "metric": "331K views, 7K likes",
+    "source": "TikTok Studio Inspiration"
+   }
   ],
-  "tiktok_search_insights": {
-    "source": "trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords",
-    "trending_keywords": [
-      {
-        "keyword": "dress your age (menswear take, #outfit #barbour #modehomme)",
-        "category": "Beauty & Style",
-        "metric": "1.9M views, 112K likes",
-        "source": "TikTok Studio Inspiration"
-      },
-      {
-        "keyword": "sartorial ironing tip ('clean your iron with paracetamol', menswear style advisor)",
-        "category": "Beauty & Style",
-        "metric": "1.5M views, 123K likes",
-        "source": "TikTok Studio Inspiration"
-      },
-      {
-        "keyword": "adaptive hair clips test (#adaptive #easydressing)",
-        "category": "Beauty & Style",
-        "metric": "1.3M views, 125K likes",
-        "source": "TikTok Studio Inspiration"
-      },
-      {
-        "keyword": "custom kebaya (#fashiondesainer #customkebaya)",
-        "category": "Beauty & Style",
-        "metric": "714K views, 32K likes",
-        "source": "TikTok Studio Inspiration"
-      },
-      {
-        "keyword": "would you wear these??",
-        "category": "Beauty & Style",
-        "metric": "662K views, 34K likes",
-        "source": "TikTok Studio Inspiration"
-      },
-      {
-        "keyword": "red-sole shoes worn only twice (Vietnamese post)",
-        "category": "Beauty & Style",
-        "metric": "617K views, 18K likes",
-        "source": "TikTok Studio Inspiration"
-      },
-      {
-        "keyword": "'super sandals'",
-        "category": "Beauty & Style",
-        "metric": "352K views, 32K likes",
-        "source": "TikTok Studio Inspiration"
-      }
+  "content_gaps": []
+ },
+ "items": [
+  {
+   "id": "2026-12-17-inditex-tops-lvmh-market-value",
+   "rank": 1,
+   "category": "E-commerce & retail business",
+   "headline": "Inditex overtakes LVMH as Europe's most valuable fashion company for the first time since 2017",
+   "summary": "Zara owner Inditex was valued at €180.1 billion against €179.6 billion for LVMH, according to Bloomberg (republished by FashionNetwork); Inditex last led in April 2017. Inditex shares are up 2.6% this year while LVMH is down 43% and more than half below its 2023 peak, hit by weaker luxury demand, inflation and soft Chinese buying. BoF frames it as steady demand for affordable clothing against a luxury slowdown; a Barclays analyst downgraded LVMH, preferring to avoid leather goods, mainland China and the 'aspirational' shopper.",
+   "why_it_matters": "Investors are rewarding the high-volume end of fashion, where weekly drops and huge catalogues make imagery cost per SKU a real lever.",
+   "influence_score": 8,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Zara"
     ],
-    "content_gaps": []
+    "people": [
+     "Amancio Ortega",
+     "Bernard Arnault"
+    ],
+    "companies": [
+     "Inditex",
+     "LVMH",
+     "Barclays",
+     "Bloomberg"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://us.fashionnetwork.com/news/Zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017,1893727.html",
+    "https://www.businessoffashion.com/news/luxury/inditex-tops-lvmh-market-value-first-since-2017/"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
   },
-  "items": [
-    {
-      "id": "2026-12-16-avengers-doomsday-premiere-fashion",
-      "rank": 1,
-      "category": "Celebrity & red carpet",
-      "headline": "Avengers: Doomsday world premiere in LA: Florence Pugh in archival Dolce & Gabbana Alta Moda with a ruffled chartreuse cape; Olandria Carthen channels Storm",
-      "summary": "Marvel's Avengers: Doomsday held its world premiere on Monday 14 December at the Intuit Dome in Los Angeles, ahead of its release this Friday. Florence Pugh wore a black sleeveless sweetheart-neck midi dress with a voluminous, ruffled vivid-yellow cape from Dolce & Gabbana's Alta Moda 2022 collection, with Bulgari diamonds and a yellow-stone necklace and Andrea Wazen black platform pumps (stylist Rebecca Corbin-Murray). Love Island's Olandria Carthen came as Marvel's Storm: a black Gillishu gown with a platinum wig and black-painted nails and palms; her 'DoomsDoll' post on X passed 21,000 likes. Rebecca Romijn and Alan Cumming also drew fashion coverage, and Kith dropped a Doctor Doom capsule for the film (item 11).",
-      "why_it_matters": "The biggest red carpet of the week ran on archive and costume references; a reminder that 'character dressing' drives social reach.",
-      "influence_score": 8,
-      "engagement": {
-        "x_olandria_post_likes": 21782,
-        "x_olandria_post_reposts": 3836,
-        "x_olandria_post_replies": 281,
-        "x_variety_simu_liu_dress_clip_likes": 3500
-      },
-      "entities": {
-        "brands": [
-          "Dolce & Gabbana",
-          "Bulgari",
-          "Andrea Wazen",
-          "Gillishu",
-          "Bronx Banco"
-        ],
-        "people": [
-          "Florence Pugh",
-          "Olandria Carthen",
-          "Rebecca Corbin-Murray",
-          "Rebecca Romijn",
-          "Alan Cumming",
-          "Serena Page"
-        ],
-        "companies": [
-          "Marvel Studios"
-        ],
-        "events": [
-          "Avengers: Doomsday world premiere"
-        ]
-      },
-      "source_urls": [
-        "https://wwd.com/pop-culture/celebrity-news/florence-pugh-dolce-gabbana-dress-avengers-doomsday-1239498592/",
-        "https://wwd.com/pop-culture/celebrity-news/olandria-carthen-stormy-glam-avengers-doomsday-love-island-1239498582/",
-        "https://x.com/LashaeAsh/status/2132932938111287367",
-        "https://wwd.com/pop-culture/celebrity-news/rebecca-romijn-twin-daughters-avengers-doomsday-jolleson-1239498542/"
-      ],
-      "image": {
-        "preview_path": null,
-        "drive_url": null,
-        "drive_file_id": null,
-        "original_url": "https://wwd.com/wp-content/uploads/2026/12/florence-pugh-fi_c609c1.jpg",
-        "image_link": "https://wwd.com/wp-content/uploads/2026/12/florence-pugh-fi_c609c1.jpg",
-        "width": null,
-        "height": null,
-        "bytes": null,
-        "caption": "Florence Pugh in Dolce & Gabbana Alta Moda at the Avengers: Doomsday premiere (via WWD)",
-        "extra_links": [
-          {
-            "caption": "Olandria Carthen in Gillishu (Michael Buckner/Variety, via WWD)",
-            "url": "https://wwd.com/wp-content/uploads/2026/12/P10925SH.jpg"
-          }
-        ]
-      },
-      "published_at": "2026-12-15T16:21:15Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-glance-refibuy-ai-outfit-tryon",
-      "rank": 2,
-      "category": "Fashion tech & AI",
-      "headline": "Glance opens its selfie-based AI outfit try-ons to Refibuy's merchants, reaching 60M+ US devices",
-      "summary": "InMobi-backed Glance, whose AI agents recommend complete outfits shown as virtual try-ons from a single selfie, is partnering with Refibuy, a 2025 startup that keeps brands' product data readable by AI shopping engines. Merchants on Refibuy's 'Agentic Commerce Optimization' platform can now appear in Glance's recommendations on more than 60 million US devices without building custom APIs or feeds. Glance uses five agents (weather and location, regional micro-trends, occasion, physical features, personality and lifestyle) and every item links back to the retailer's own store. Refibuy CEO Scot Wingo says discovery before search 'comes down to the depth of the product data'.",
-      "why_it_matters": "Selfie try-on at scale depends on clean, well-shot product images; another surface where catalogue imagery quality decides whether a SKU is shown.",
-      "influence_score": 7,
-      "engagement": {},
-      "entities": {
-        "brands": [],
-        "people": [
-          "Mansi Jain",
-          "Scot Wingo"
-        ],
-        "companies": [
-          "Glance",
-          "InMobi",
-          "Refibuy",
-          "Samsung",
-          "Motorola",
-          "Google"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://wwd.com/sourcing-journal/industry-news/glance-refibuy-artificial-intelligence-shopping-1239500528/"
-      ],
-      "image": null,
-      "published_at": "2026-12-15T21:33:51Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-soen-magazine-ends-print",
-      "rank": 3,
-      "category": "Brands, launches & deals",
-      "headline": "So-en, Japan's first fashion magazine (1936), will end regular print with its September 2027 issue and go digital-only",
-      "summary": "The editors of So-en announced that the magazine will stop regular publication with the September 2027 issue (out 28 July 2027) and move entirely to So-en Online, which gets a full relaunch in autumn 2027. Three print issues remain (January, April and July 2027). The title, founded in 1936 as Japan's first fashion magazine, marks its 90th year and the 100th So-en Prize this year; from the 102nd prize (2028) results will be published online only. The announcement post on X drew 2.7M views and 14K likes in a day.",
-      "why_it_matters": "Fashion media keeps shifting from print to digital, where image volume and speed matter more than ever.",
-      "influence_score": 7,
-      "engagement": {
-        "x_views": 2700000,
-        "x_likes": 14085,
-        "x_reposts": 9883,
-        "x_bookmarks": 2257,
-        "x_replies": 55
-      },
-      "entities": {
-        "brands": [
-          "So-en",
-          "So-en Online"
-        ],
-        "people": [],
-        "companies": [],
-        "events": [
-          "So-en Prize"
-        ]
-      },
-      "source_urls": [
-        "https://soen.tokyo/fashion/news/info261215/",
-        "https://x.com/fashionjp/status/2132717679945605271"
-      ],
-      "image": null,
-      "published_at": "2026-12-15",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-zendaya-anya-taylor-joy-fit-issey-miyake",
-      "rank": 4,
-      "category": "Celebrity & red carpet",
-      "headline": "Update: Zendaya and Anya Taylor-Joy surprise 800 FIT students with Law Roach; Zendaya wears a butter-yellow Issey Miyake 'body' bodice in New York",
-      "summary": "On Tuesday morning Zendaya and Anya Taylor-Joy joined stylist Law Roach on stage at New York's Fashion Institute of Technology as surprise guests in a talk with FIT president Jason Schupbach about the Dune: Part Three press tour, in front of more than 800 students. Roach said he and Zendaya pulled archive pieces they had 'dreamt about' since the first film. Separately, Zendaya stepped out in New York in a new spring 2027 Issey Miyake look: a sculptural butter-yellow bodice moulded like a torso, pleated loose brown trousers with a fold-down waistband and pointed heels, which Vogue tied to her 2020 Tom Ford breastplate. The film opens Friday.",
-      "why_it_matters": "Law Roach's press-tour run is the year's most-shared styling case study; demand for 'look-by-look' visual content keeps rising.",
-      "influence_score": 7,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Issey Miyake",
-          "Tom Ford"
-        ],
-        "people": [
-          "Zendaya",
-          "Anya Taylor-Joy",
-          "Law Roach",
-          "Jason Schupbach"
-        ],
-        "companies": [
-          "Fashion Institute of Technology"
-        ],
-        "events": [
-          "Dune: Part Three press tour"
-        ]
-      },
-      "source_urls": [
-        "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
-        "https://www.vogue.com/article/zendaya-issey-miyake-breastplate-dune-part-three"
-      ],
-      "image": {
-        "preview_path": null,
-        "drive_url": null,
-        "drive_file_id": null,
-        "original_url": "https://assets.vogue.com/photos/6b217ace0c5f6c291c94d427/16:9/w_1280,c_limit/BGUS_3761535_008.jpg",
-        "image_link": "https://assets.vogue.com/photos/6b217ace0c5f6c291c94d427/16:9/w_1280,c_limit/BGUS_3761535_008.jpg",
-        "width": null,
-        "height": null,
-        "bytes": null,
-        "caption": "Zendaya in Issey Miyake spring 2027, New York (lead image, via Vogue)"
-      },
-      "published_at": "2026-12-15T22:40:19Z",
-      "verified": true,
-      "is_update": true
-    },
-    {
-      "id": "2026-12-16-puma-wider-2026-loss-licensing-partner",
-      "rank": 5,
-      "category": "Brands, launches & deals",
-      "headline": "Puma warns its 2026 operating loss will exceed guidance after its US and Canada licensing partner stops paying",
-      "summary": "Puma expects a €30m impairment of receivables from its licensing partner in the US and Canada, which it says cannot meet its payment obligations, pushing 2026 EBIT below the previous guidance of an €80m to €130m loss. The licensee accounts for a significant share of Puma's royalty and commission income and the disruption will run into 2027; Puma says it is too early to size that impact. It follows an October guidance cut after a 6.3% currency-adjusted Q3 sales fall, and ANTA Sports becoming the largest shareholder with 29.06%. (Published 14 Dec; not covered in earlier digests.)",
-      "why_it_matters": null,
-      "influence_score": 7,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Puma"
-        ],
-        "people": [
-          "Arne Arens"
-        ],
-        "companies": [
-          "Puma",
-          "ANTA Sports",
-          "Artémis"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.just-style.com/news/puma-warns-2026-operating-loss-widen/"
-      ],
-      "image": null,
-      "published_at": "2026-12-14T08:22:03Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-comite-colbert-louise-ai-guide",
-      "rank": 6,
-      "category": "Fashion tech & AI",
-      "headline": "Comité Colbert launches 'Louise', an AI guide built with Napster that speaks for French luxury in 60 languages",
-      "summary": "The French luxury trade body Comité Colbert, which groups 98 French houses, 16 cultural institutions and six European houses, has embedded an animated AI guide called Louise in its website. Built with Napster (now an AI company), Louise answers visitors' questions in 60 languages and steers them through more than 300 craft videos on embroiderers, goldsmiths, perfumers, leatherworkers and more. What visitors ask will feed the body's discussions with members about AI. Napster CEO John Acunto says AI is now 'the first place' many consumers meet a brand.",
-      "why_it_matters": "Even luxury's trade body now treats conversational AI as a brand front door, which raises the bar for the visual assets those agents surface.",
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [],
-        "people": [
-          "Bénédicte Epinay",
-          "John Acunto"
-        ],
-        "companies": [
-          "Comité Colbert",
-          "Napster"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://wwd.com/fashion-news/fashion-scoops/comite-colbert-louise-ai-guide-launch-napster-1239500767/"
-      ],
-      "image": null,
-      "published_at": "2026-12-15T22:51:35Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-crocs-drops-bio-circular-claim",
-      "rank": 7,
-      "category": "E-commerce & retail business",
-      "headline": "Update: Crocs removes its '25% bio-circular' clog claim after the watchdog's lab test; a Dutch ad complaint is filed",
-      "summary": "Following Action Speaks Louder's report (in our 14 Dec digest) that radiocarbon tests found no more than 2% bio-based content in 10 Classic Clogs, Crocs has removed the 'at least 25% bio-circular materials' claim from its Comfort for the Planet web page. It now highlights a Cradle to Cradle Certified Circularity Gold rating for an average 29% recycled content, and says the update had been in the works since November. The watchdog says the new figure still includes the mass-balance content and filed a complaint with the Dutch advertising standards body on Tuesday.",
-      "why_it_matters": "Product-page claims are under scrutiny; brands need PDP content that can be updated quickly and consistently across channels.",
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Crocs",
-          "Croslite"
-        ],
-        "people": [
-          "Deanna Bratter",
-          "Bea Warleta"
-        ],
-        "companies": [
-          "Crocs Inc.",
-          "Action Speaks Louder",
-          "Dow",
-          "Cradle to Cradle Products Innovation Institute",
-          "ISCC"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-action-speaks-louder-complaint-1239500871/"
-      ],
-      "image": {
-        "preview_path": "images/2026/12-16/crocs-classic-clog.jpg",
-        "drive_url": "https://drive.google.com/file/d/1snXM3otKIs5w1wrzWW_AW3KpUna4TdLt/view?usp=drivesdk",
-        "drive_file_id": "1snXM3otKIs5w1wrzWW_AW3KpUna4TdLt",
-        "original_url": "https://wwd.com/wp-content/uploads/2026/12/crocsxmas.jpg",
-        "image_link": null,
-        "width": 1000,
-        "height": 700,
-        "bytes": 349881,
-        "caption": "Black Crocs Classic Clog with holiday Jibbitz charms (Al Bello/Getty Images, 2008, via Footwear News)"
-      },
-      "published_at": "2026-12-16T00:22:41Z",
-      "verified": true,
-      "is_update": true
-    },
-    {
-      "id": "2026-12-16-bhv-operator-criminal-complaint",
-      "rank": 8,
-      "category": "E-commerce & retail business",
-      "headline": "France's women's ready-to-wear federation and 29 brands file a criminal complaint against BHV Marais' former operator over unpaid sales",
-      "summary": "The federation and 29 brands, including RevivR and Faguo, filed a complaint for breach of trust against Frédéric Merlin, head of Société des Grands Magasins, the former operator of the Paris department store BHV Marais. Under BHV's concession model the store collected customers' payments and kept about 20%, but the brands say payment delays grew from the legal 30 days to over 330 days from summer 2024 before stopping altogether. WWD links the fallout to Merlin's decision to open a Shein shop-in-shop. Federation president Yann Rivoallan called the criminal route 'our last chance'.",
-      "why_it_matters": null,
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "BHV Marais",
-          "RevivR",
-          "Faguo",
-          "Shein"
-        ],
-        "people": [
-          "Frédéric Merlin",
-          "Yann Rivoallan"
-        ],
-        "companies": [
-          "Société des Grands Magasins",
-          "Fédération Française du Prêt à Porter Féminin"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://wwd.com/business-news/retail/french-fashion-federation-brands-complaint-bhv-operator-1239498527/"
-      ],
-      "image": null,
-      "published_at": "2026-12-15T14:14:23Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-rihanna-phoebe-philo-sweatpants",
-      "rank": 9,
-      "category": "Celebrity & red carpet",
-      "headline": "Rihanna dresses up grey sweatpants with a Phoebe Philo shearling, Gucci horsebit shoes and a Louis Vuitton Speedy",
-      "summary": "Out holiday shopping in Beverly Hills on Monday night, Rihanna paired heather-grey wide-leg sweatpants with a charcoal plaid flannel shirt, a cropped hooded camel shearling jacket from Phoebe Philo, tan pointed Gucci horsebit shoes, a Louis Vuitton monogram Speedy bag and transparent rose Miu Miu sunglasses. Vogue framed it as proof that loungewear can be styled up.",
-      "why_it_matters": null,
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Phoebe Philo",
-          "Gucci",
-          "Louis Vuitton",
-          "Miu Miu"
-        ],
-        "people": [
-          "Rihanna"
-        ],
-        "companies": [],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.vogue.com/article/rihanna-elevates-sweatpants-2026-12-15"
-      ],
-      "image": {
-        "preview_path": null,
-        "drive_url": null,
-        "drive_file_id": null,
-        "original_url": "https://assets.vogue.com/photos/6b214d8b9759dd7edeb584a9/16:9/w_1280,c_limit/BGUS_3761283_002.jpg",
-        "image_link": "https://assets.vogue.com/photos/6b214d8b9759dd7edeb584a9/16:9/w_1280,c_limit/BGUS_3761283_002.jpg",
-        "width": null,
-        "height": null,
-        "bytes": null,
-        "caption": "Rihanna in Beverly Hills (lead image, via Vogue)"
-      },
-      "published_at": "2026-12-15T16:25:25Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-hoka-india-agilitas",
-      "rank": 10,
-      "category": "Brands, launches & deals",
-      "headline": "Hoka enters India with Agilitas Sports: 15-20 stores in two to three years and an India web store by month-end",
-      "summary": "Deckers-owned Hoka will expand into India through a partnership with Agilitas Sports, which will open 15 to 20 Hoka stores over the next two to three years. The move starts online with a dedicated site, in.hoka.com, due to open by the end of December. Deckers CEO Stefano Caroti called India a fast-growing market of runners; Agilitas CEO Abhishek Ganguly said demand has so far been met mainly by Indians buying abroad. WWD notes more athletic brands are targeting India, which just signed an interim trade deal with the US.",
-      "why_it_matters": "A new country storefront means localised product pages and imagery from day one.",
-      "influence_score": 6,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Hoka"
-        ],
-        "people": [
-          "Stefano Caroti",
-          "Abhishek Ganguly"
-        ],
-        "companies": [
-          "Deckers Brands",
-          "Agilitas Sports"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://wwd.com/footwear-news/shoe-industry-news/hoka-india-expansion-agilitas-sports-details-1239500544/"
-      ],
-      "image": {
-        "preview_path": "images/2026/12-16/hoka-clifton-utl.jpg",
-        "drive_url": "https://drive.google.com/file/d/1lx4CIoRmZu6gGZ-9edDxZOhvevOIpkIa/view?usp=drivesdk",
-        "drive_file_id": "1lx4CIoRmZu6gGZ-9edDxZOhvevOIpkIa",
-        "original_url": "https://wwd.com/wp-content/uploads/2026/10/Hoka_Clifton_Utility.jpg",
-        "image_link": null,
-        "width": 1200,
-        "height": 745,
-        "bytes": 383564,
-        "caption": "Hoka Clifton UTL sneaker in grey/white (courtesy of Hoka, via Footwear News)"
-      },
-      "published_at": "2026-12-15T21:22:41Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-kith-marvel-doctor-doom",
-      "rank": 11,
-      "category": "Brands, launches & deals",
-      "headline": "Kith and Marvel drop a Doctor Doom-led Avengers: Doomsday collection",
-      "summary": "Kith has reunited with Marvel for a capsule timed to Avengers: Doomsday, built on archival Doctor Doom, Fantastic Four and Silver Surfer comic graphics across apparel and home goods, such as an all-over comic-panel camp-collar shirt in green. It launched on 14 December in Kith flagships and on Kith's online store.",
-      "why_it_matters": "Film-tie-in capsules sell on product imagery released days before the premiere; fast, consistent on-model shots matter.",
-      "influence_score": 5,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Kith",
-          "Marvel"
-        ],
-        "people": [],
-        "companies": [
-          "Kith",
-          "Marvel"
-        ],
-        "events": [
-          "Avengers: Doomsday release"
-        ]
-      },
-      "source_urls": [
-        "https://hypebeast.com/2026/12/kith-marvel-avengers-doomsday-collab-release-info"
-      ],
-      "image": {
-        "preview_path": "images/2026/12-16/kith-marvel-doctor-doom-shirt.jpg",
-        "drive_url": "https://drive.google.com/file/d/1lPpMG5waRdK6Us7_iI2OV5aBkEGa5kjl/view?usp=drivesdk",
-        "drive_file_id": "1lPpMG5waRdK6Us7_iI2OV5aBkEGa5kjl",
-        "original_url": "https://image-cdn.hypb.st/hypebeast.com%2Fimage%2F2026%2F12%2F14%2Fkith-marvel-avengers-doomsday-collab-release-info-005.jpg?w=2400&q=100",
-        "image_link": null,
-        "width": 1400,
-        "height": 933,
-        "bytes": 390889,
-        "caption": "Kith x Marvel Doctor Doom comic-print camp-collar shirt, product shot (Kith, via Hypebeast)"
-      },
-      "published_at": "2026-12-14T07:44:51Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-lily-rose-depp-chanel-metiers-dart",
-      "rank": 12,
-      "category": "Celebrity & red carpet",
-      "headline": "Update: Lily-Rose Depp promotes Werwulf on the Today Show in look 43 from Chanel's Rome métiers d'art show",
-      "summary": "Continuing her Werwulf press tour (covered on 14 Dec), Lily-Rose Depp appeared on NBC's Today Show in a fresh-off-the-runway Chanel look from the Rome métiers d'art collection: a mocha skirt suit with oversized red buttons and thick Dalmatian-print fur cuffs, hems and collar, styled by Spencer Singer. Vogue compared it to Cruella de Vil. Earlier tour looks were also Chanel: a sheer one-shoulder couture dress in London and a navy cap-sleeve gown with gold chains in Los Angeles.",
-      "why_it_matters": null,
-      "influence_score": 5,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "Chanel"
-        ],
-        "people": [
-          "Lily-Rose Depp",
-          "Spencer Singer",
-          "Robert Eggers"
-        ],
-        "companies": [
-          "NBC"
-        ],
-        "events": [
-          "Werwulf press tour"
-        ]
-      },
-      "source_urls": [
-        "https://www.vogue.com/article/lily-rose-depp-brand-new-chanel-metiers-dart-2027-werwulf-2026-12-15"
-      ],
-      "image": {
-        "preview_path": null,
-        "drive_url": null,
-        "drive_file_id": null,
-        "original_url": "https://assets.vogue.com/photos/6b2191103d02f784a97ff5b1/16:9/w_1280,c_limit/BGUS_3761588_002.jpg",
-        "image_link": "https://assets.vogue.com/photos/6b2191103d02f784a97ff5b1/16:9/w_1280,c_limit/BGUS_3761588_002.jpg",
-        "width": null,
-        "height": null,
-        "bytes": null,
-        "caption": "Lily-Rose Depp in Chanel métiers d'art, New York (lead image, via Vogue)"
-      },
-      "published_at": "2026-12-15T19:48:34Z",
-      "verified": true,
-      "is_update": true
-    },
-    {
-      "id": "2026-12-16-jw-anderson-new-york-flagship",
-      "rank": 13,
-      "category": "Brands, launches & deals",
-      "headline": "JW Anderson opens its first New York flagship at 138 Wooster Street in SoHo",
-      "summary": "JW Anderson opened its first New York store on 14 December in SoHo. Designed with Sanchez Benton Architects in a Shaker-inspired interior, it carries ready-to-wear, accessories and the Home & Garden line, mixed with collectible design, antiques and works by artists including Willa Wasserman, Walter Price, Glyn Warren Philpot and Jake Grewal.",
-      "why_it_matters": null,
-      "influence_score": 5,
-      "engagement": {},
-      "entities": {
-        "brands": [
-          "JW Anderson"
-        ],
-        "people": [],
-        "companies": [
-          "Sanchez Benton Architects"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://hypebeast.com/2026/12/jw-anderson-opens-first-new-york-flagship-in-soho-announcement"
-      ],
-      "image": null,
-      "published_at": "2026-12-15T08:19:00Z",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-16-tiktok-trends-2026-and-studio-trending",
-      "rank": 14,
-      "category": "Social trends (X/TikTok)",
-      "headline": "Vogue Business's TikTok year in review: 'slopaganda', Y2K and a push to 'influence the prompt' as AI agents shop; 'dress your age' still trending",
-      "summary": "Vogue Business's review of 2026 on TikTok says creators leaned into human-made, IRL and fandom content amid AI scepticism and luxury price rises; Y2K intensified, and Nike, Adidas, Dior and Chanel stayed dominant in their categories. TikTok UK's head of luxury Kristina Karassoulis argues that as AI agents handle search and checkout, brands must shape tastes earlier and 'influence the prompt'. In TikTok Studio's Beauty & Style trending list tonight, the menswear 'dress your age' post (1.9M views), an adaptive hair-clip test (1.3M views) and a sartorial ironing tip (1.5M views) lead the fashion posts.",
-      "why_it_matters": "If AI agents pick products, the images and data that inform them before search become the marketing battleground.",
-      "influence_score": 5,
-      "engagement": {
-        "tiktok_dress_your_age_views": 1900000,
-        "tiktok_dress_your_age_likes": 112000,
-        "tiktok_adaptive_clips_views": 1300000,
-        "tiktok_adaptive_clips_likes": 125000
-      },
-      "entities": {
-        "brands": [
-          "Nike",
-          "Adidas",
-          "Dior",
-          "Chanel",
-          "Alo Yoga"
-        ],
-        "people": [
-          "Kristina Karassoulis",
-          "Alix Earle",
-          "Jake Shane"
-        ],
-        "companies": [
-          "TikTok",
-          "Vogue Business"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.vogue.com/article/from-optimization-to-slopaganda-the-tiktok-trends-that-defined-2026",
-        "https://www.tiktok.com/tiktokstudio/inspiration"
-      ],
-      "image": null,
-      "published_at": "2026-12-15T05:30:00Z",
-      "verified": true,
-      "is_update": false
-    }
-  ]
+  {
+   "id": "2026-12-17-armani-stake-sale-signed",
+   "rank": 2,
+   "category": "Brands, launches & deals",
+   "headline": "Update: Armani's 15% stake sale is signed: L'Oréal takes 10% and a board seat, EssilorLuxottica 2%, the heirs 3%",
+   "summary": "Following our 15 Dec item, the Giorgio Armani Foundation confirmed on 16 December that it will sell 15% of Giorgio Armani SpA: 10% to L'Oréal, which gets a board seat, 2% to EssilorLuxottica and 3% to the heirs Leo Dell'Orco, Silvana Armani and Andrea Camerana. The price was not disclosed; WWD's sources put it at €500-600 million and BoF says the deal values the house at €5.5 billion. No regulatory review is needed and closing is expected early in the first quarter of 2027. LVMH, one of the buyers named in Armani's will, had dropped out (WWD).",
+   "why_it_matters": null,
+   "influence_score": 8,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Giorgio Armani"
+    ],
+    "people": [
+     "Leo Dell'Orco",
+     "Silvana Armani",
+     "Andrea Camerana"
+    ],
+    "companies": [
+     "Fondazione Giorgio Armani",
+     "L'Oréal",
+     "EssilorLuxottica",
+     "LVMH"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/business-news/business-features/giorgio-armani-foundation-loreal-essilorluxottica-heirs-sale-1239501527/",
+    "https://www.businessoffashion.com/articles/luxury/loreal-to-buy-10-of-armani-as-post-giorgio-era-takes-shape/",
+    "https://fashionunited.com/news/business/armani-deal-official-loreal-acquires-10-percent/2026121676352"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://wwd.com/wp-content/uploads/2025/09/FA00034004_0014_Enhanced.jpg?w=1000&h=563&crop=1",
+    "image_link": "https://wwd.com/wp-content/uploads/2025/09/FA00034004_0014_Enhanced.jpg?w=1000&h=563&crop=1",
+    "width": null,
+    "height": null,
+    "bytes": null,
+    "caption": "Giorgio Armani, black-and-white portrait in a black long-sleeve top (WWD lead image)"
+   },
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": true
+  },
+  {
+   "id": "2026-12-17-meta-muse-image-2",
+   "rank": 3,
+   "category": "Fashion tech & AI",
+   "headline": "Meta launches Muse Image 2 and Muse Video 2, which will also power image generation in its Advantage+ ad creative",
+   "summary": "Meta released Muse Image 2 and Muse Video 2 on 16 December, calling them its most capable media models. Image 2 improves realism, limits edits to what the user asks and keeps identities consistent across turns; through the Meta Model API it takes up to 10 reference images and returns up to 10 images per request. Meta lists products among its uses and says the models will drive image generation in Advantage+ creative and video in Ads Creative Studio. They are rolling out in Muse, Meta AI, Instagram, Edits and WhatsApp, and are already on OpenRouter, Runway and Higgsfield.",
+   "why_it_matters": "Product-ad generation becomes a built-in, free feature of Meta's ad tools; garment fidelity and catalogue consistency are what On-Model has to prove beyond it.",
+   "influence_score": 7,
+   "engagement": {
+    "x_views": 133200,
+    "x_likes": 972,
+    "x_reposts": 232,
+    "x_replies": 88,
+    "x_bookmarks": 214
+   },
+   "entities": {
+    "brands": [
+     "Muse",
+     "Instagram",
+     "WhatsApp"
+    ],
+    "people": [],
+    "companies": [
+     "Meta",
+     "OpenRouter",
+     "Runway",
+     "Higgsfield",
+     "Adobe"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://x.com/AIatMeta/status/2133323393197887676",
+    "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+    "https://letsdatascience.com/news/meta-launches-muse-video-2-and-muse-image-2-models-2b14444c"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-a101-hermes-birkin",
+   "rank": 4,
+   "category": "Social trends (X/TikTok)",
+   "headline": "Turkish discount chain A101 puts a Hermès Birkin 25 in its weekly deals at 1.249M lira; the post passes 1.7M views",
+   "summary": "A101, a Turkish discount grocery chain, announced that a Hermès Birkin 25 in Togo calfskin (code H041344CK 93) goes on sale on its A101 Ekstra platform from 17 December at 1,249,000 lira, payable in six instalments at the cash price, as part of its 'Aldın Aldın' deals. The announcement on X reached 1.7M views, and a reply joking that Hermès exclusivity is over drew 5.1K likes; TikTok users are posting joke videos about queuing outside A101 for the bag. Milli Gazete notes that the supplier, authenticity papers and any link to Hermès' network are unconfirmed, and Hermès has not commented.",
+   "why_it_matters": "Luxury is turning up in mass and grey-market channels where the product photo is the main trust signal.",
+   "influence_score": 7,
+   "engagement": {
+    "x_a101_views": 1754131,
+    "x_a101_likes": 823,
+    "x_a101_reposts": 794,
+    "x_a101_bookmarks": 798,
+    "x_reply_raskolibov_views": 368658,
+    "x_reply_raskolibov_likes": 5135
+   },
+   "entities": {
+    "brands": [
+     "Hermès",
+     "Birkin"
+    ],
+    "people": [],
+    "companies": [
+     "A101"
+    ],
+    "events": [
+     "A101 Aldın Aldın"
+    ]
+   },
+   "source_urls": [
+    "https://x.com/A101iletisim/status/2133252036334424273",
+    "https://www.milligazete.com.tr/a101-hermes-canta-fiyati-ne-kadar-birkin-25-orijinal-mi-kac-taksit-yapiliyor-ne-zaman-satisa-cikacak",
+    "https://x.com/raskolibov/status/2133295727774495184",
+    "https://www.tiktok.com/@bugunenealdimm/video/7720003618472070401"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-17/a101-hermes-birkin.jpg",
+    "drive_url": "https://drive.google.com/file/d/1PjDTYvNX2Ch8WYwzEoKfR4YqU5AZjEeq/view?usp=drivesdk",
+    "drive_file_id": "1PjDTYvNX2Ch8WYwzEoKfR4YqU5AZjEeq",
+    "original_url": "https://pbs.twimg.com/media/HZrVaqpWAAALESw?format=jpg&name=orig",
+    "image_link": null,
+    "width": 1127,
+    "height": 1690,
+    "bytes": 292902,
+    "caption": "A101 promo poster: orange Hermès Birkin 25 with flowers, price 1,249,000 TL (A101 on X)"
+   },
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-agentic-shopping-salesforce-yougov",
+   "rank": 5,
+   "category": "Fashion tech & AI",
+   "headline": "AI influenced about $1 in $4 of Cyber Week online spend, says Salesforce, but 78% of UK shoppers won't let an agent buy for them yet",
+   "summary": "Salesforce says AI and agents influenced $77.5 billion of $352.4 billion in global online Cyber Week sales; one in five shoppers started in an AI tool, 31% tried a personal agent such as Meta Muse or OpenAI's Dots, and AI-assisted shoppers spent 27% more. One in three retailers now run shopper agents on their sites, Crocs and L'Oréal among them (Retail TouchPoints, 15 Dec). A YouGov survey of 2,000 UK adults for Paxon (16 Dec) found confidence that a product is right for them is the top benefit shoppers want from AI (28%), while 78% are unlikely to let an agent buy on their behalf in the next year.",
+   "why_it_matters": "Shoppers want AI to tell them a product is right for them; how a garment looks on a body is the core of that answer.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Crocs",
+     "L'Oréal",
+     "SharkNinja"
+    ],
+    "people": [],
+    "companies": [
+     "Salesforce",
+     "YouGov",
+     "Paxon",
+     "Meta",
+     "OpenAI"
+    ],
+    "events": [
+     "Cyber Week 2026"
+    ]
+   },
+   "source_urls": [
+    "https://www.retailtouchpoints.com/news/salesforce-on-how-shoppers-brands-teamed-up-for-the-first-agentic-holiday-season/622731/",
+    "https://www.just-style.com/news/uk-shoppers-ai-trust-convenience/"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-consumer-edge-resale-growth",
+   "rank": 6,
+   "category": "E-commerce & retail business",
+   "headline": "Secondhand is US shoppers' fastest-growing apparel category in 2026, up 22%, with Vinted taking about a quarter by Q4",
+   "summary": "Consumer Edge's 2026 Apparel Industry Report, built on transaction data from more than 10,000 US brands, finds secondhand spending grew 22% while overall direct-to-consumer apparel spending was flat. Fast fashion fell 6% as Shein and H&M lost ground, athletic fell 6% and plus-size 7%, partly linked to GLP-1 drugs. Vinted's US relaunch took it from a negligible share to roughly a quarter of resale spend in Q4, ahead of Poshmark and Depop; Goodwill was flat.",
+   "why_it_matters": "Resale runs on millions of one-off listings shot by sellers; making them look consistent and worn is a large, underserved imaging job.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Vinted",
+     "Poshmark",
+     "Depop",
+     "Shein",
+     "H&M",
+     "Goodwill"
+    ],
+    "people": [
+     "Michael Gunther"
+    ],
+    "companies": [
+     "Consumer Edge",
+     "eBay"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/sourcing-journal/industry-news/consumer-edge-resale-first-choice-fashion-1239503018/"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-brunello-cucinelli-cyber-attack",
+   "rank": 7,
+   "category": "E-commerce & retail business",
+   "headline": "Brunello Cucinelli shares fall 8.4% after a cyber attack on its investor website; a group calling itself 'Emperador' claims stolen data",
+   "summary": "Brunello Cucinelli said it found the first evidence on 15 December of an intrusion into the server hosting its investor website, as a group calling itself 'Emperador' claimed to have taken data on job applications, goods shipments and investor-alert subscriptions and made a financial demand. The company says stores and systems run normally, the attribution is unconfirmed, and it is working with the Italian police, CSIRT Italia and the data protection authority. Shares closed down 8.40% at €72.42 on 16 December. Drapers' cyber-attack tracker names Scamp & Dude and Meshki as the latest fashion retailers hit.",
+   "why_it_matters": "Brands hand imagery vendors unreleased product and model photos; data protection (the EraseID/GDPR angle) is part of the buying decision.",
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Brunello Cucinelli",
+     "Scamp & Dude",
+     "Meshki"
+    ],
+    "people": [],
+    "companies": [
+     "Brunello Cucinelli SpA",
+     "CSIRT Italia"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/business-news/business-features/brunello-cucinelli-cyber-attack-operations-unaffected-1239501597/",
+    "https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-supreme-gucci-posters",
+   "rank": 8,
+   "category": "Social trends (X/TikTok)",
+   "headline": "Unbranded posters across New York pair Supreme with Gucci's web stripe, fuelling collaboration rumours",
+   "summary": "Black posters with Gucci's red-and-green web stripe and a Supreme reference have appeared on billboards and walls across New York, first shared on Instagram by Ovrnundr (Hypebeast, 16 December). Neither brand has confirmed a project. Speculation draws on Supreme founder James Jebbia attending Gucci's Cruise 2027 show in Milan and on Gucci creative director Demna's planned 2023 Supreme collaboration at Balenciaga, which was cancelled.",
+   "why_it_matters": null,
+   "influence_score": 6,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Supreme",
+     "Gucci",
+     "Balenciaga"
+    ],
+    "people": [
+     "James Jebbia",
+     "Demna"
+    ],
+    "companies": [
+     "Kering"
+    ],
+    "events": [
+     "Gucci Cruise 2027"
+    ]
+   },
+   "source_urls": [
+    "https://hypebeast.com/2026/12/mysterious-new-york-posters-spark-rumors-of-supreme-gucci-collaboration"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": false,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-valentino-michele-stays",
+   "rank": 9,
+   "category": "Brands, launches & deals",
+   "headline": "Valentino denies Alessandro Michele is leaving and moves his next couture show from January to July",
+   "summary": "Valentino said on the morning of 16 December that rumours of Alessandro Michele's exit are unfounded and that he has the full confidence of shareholders Mayhoola (70%) and Kering (30%). According to Vogue Business, his next haute couture show moves from January to couture week in July 2027, so Valentino will not show couture in Paris next month. Michele has led the house since March 2024.",
+   "why_it_matters": null,
+   "influence_score": 5,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Valentino"
+    ],
+    "people": [
+     "Alessandro Michele"
+    ],
+    "companies": [
+     "Mayhoola",
+     "Kering"
+    ],
+    "events": [
+     "Paris Haute Couture Week"
+    ]
+   },
+   "source_urls": [
+    "https://fashionunited.com/news/people/valentino-denies-rumours-of-alessandro-michele-exit-moves-his-couture-show-to-july/2026121676346",
+    "https://www.businessoffashion.com/news/luxury/valentino-denies-alessandro-michele-departure/",
+    "https://wwd.com/fashion-news/fashion-scoops/valentino-alessandro-michele-not-exiting-1239501856/"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://r.fashionunited.com/pbgocCmBtJAI_34SXon9MDfw0zDeoq0htx_at60kGUs/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjQvMDMvMjgvYWxlc3NhbmRyby1taWNoZWxlLWNyZWF0aXZlLWRpcmVjdG9yLXZhbGVudGluby1iaGVmOXdicC0yMDI0LTAzLTI4Lmp4bA.jpeg",
+    "image_link": "https://r.fashionunited.com/pbgocCmBtJAI_34SXon9MDfw0zDeoq0htx_at60kGUs/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjQvMDMvMjgvYWxlc3NhbmRyby1taWNoZWxlLWNyZWF0aXZlLWRpcmVjdG9yLXZhbGVudGluby1iaGVmOXdicC0yMDI0LTAzLTI4Lmp4bA.jpeg",
+    "width": null,
+    "height": null,
+    "bytes": null,
+    "caption": "Alessandro Michele in a red check shirt and dark cap (FashionUnited file image, 2024)"
+   },
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-kiko-kostadinov-oakley-terraforma",
+   "rank": 10,
+   "category": "Brands, launches & deals",
+   "headline": "Kiko Kostadinov and Oakley release the 'Terraforma' sunglasses from his SS27 runway",
+   "summary": "The Terraforma frame, first shown on Kiko Kostadinov's spring/summer 2027 runway, launches globally and online on 17 December, with a Kiko Kostadinov Tokyo release on 19 December. Inspired by Italian artist Agostino Bonalumi, it has a shallow lens, a flat base curve and colour-blocked opaque and translucent O-Matter, Oakley's injection-moulded material, in 'Trans Arctic Surf' and 'Dark Amber'. It was developed alongside 3D-printed runway concepts at Oakley's California headquarters.",
+   "why_it_matters": "Designer eyewear drops sell on on-face shots across every colourway, a direct On-Model eyewear use case.",
+   "influence_score": 5,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Kiko Kostadinov",
+     "Oakley"
+    ],
+    "people": [
+     "Kiko Kostadinov",
+     "Agostino Bonalumi"
+    ],
+    "companies": [
+     "EssilorLuxottica"
+    ],
+    "events": [
+     "Kiko Kostadinov SS27"
+    ]
+   },
+   "source_urls": [
+    "https://hypebeast.com/2026/12/kiko-kostadinov-oakley-debut-collaborative-terraforma-eyewear-ss27-capsule-release-info"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fkiko-kostadinov-oakley-debut-collaborative-terraforma-eyewear-ss27-capsule-release-info-001.jpg?q=100&cbr=1&fit=max",
+    "image_link": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fkiko-kostadinov-oakley-debut-collaborative-terraforma-eyewear-ss27-capsule-release-info-001.jpg?q=100&cbr=1&fit=max",
+    "width": 1280,
+    "height": 1920,
+    "bytes": null,
+    "caption": "Model wearing Terraforma in teal translucent frame with gold mirror lens (via Hypebeast; link only, recognisable model)"
+   },
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-17-ms-returns-centre-sheffield",
+   "rank": 11,
+   "category": "E-commerce & retail business",
+   "headline": "M&S opens a national returns centre in Sheffield, aiming to halve the cost of each online return",
+   "summary": "Marks & Spencer has opened an automated national returns centre in Sheffield, built with Advanced Supply Chain, as it aims to double online sales profitably and take online to about half of fashion, home and beauty sales (35% in the first half). It expects the running cost per returned item to fall to £1.56 next financial year from £3.18 in November, and the time to get a return back on sale to drop from 11 days to under six. Postal returns move first this week, Simply Food stores follow in Q4 and full-line stores next financial year.",
+   "why_it_matters": "Returns are the cost line that better fit and product imagery attack first; M&S treats them as core to its online growth plan.",
+   "influence_score": 5,
+   "engagement": {},
+   "entities": {
+    "brands": [
+     "Marks & Spencer"
+    ],
+    "people": [
+     "John Lyttle"
+    ],
+    "companies": [
+     "Marks & Spencer",
+     "Advanced Supply Chain"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/sourcing-journal/logistics/marks-spencer-ms-returns-center-fashion-home-beauty-e-commerce-1239502741/",
+    "https://www.drapersonline.com/news/ms-opens-national-fashion-home-and-beauty-returns-centre"
+   ],
+   "image": null,
+   "published_at": "2026-12-16",
+   "verified": true,
+   "is_update": false
+  }
+ ]
 }
