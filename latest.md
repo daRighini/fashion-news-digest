@@ -1,169 +1,185 @@
-# Fashion news digest – 17 December 2026
+# Fashion news digest – 18 December 2026
 
-_11 items, 2 of them fashion tech & AI (Meta Muse Image 2; agentic-shopping data). Quiet night for red carpets, so no celebrity item. X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 1 image stored (Drive + preview), 3 link-only images._
+_13 items, 3 of them fashion tech & AI (Debenhams virtual try-on and Gemini design lab, StoryStream product-page survey, The Interline on AI governance). X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 2 images stored (Drive + preview), 4 link-only images._
 
 ## Top of the night
 
-1. Inditex (€180.1bn) passes LVMH (€179.6bn) in market value for the first time since 2017.
-2. Armani's 15% stake sale is signed: L'Oréal 10% with a board seat, EssilorLuxottica 2%, heirs 3%; BoF puts the valuation at €5.5bn.
-3. Meta's Muse Image 2 launches and will power image generation in Advantage+ ad creative.
+1. Nike's quarterly sales fall 11% to $11.0bn, China down 29% and digital down 13%; GTA VI merch is the one bright spot.
+2. Debenhams Group adds virtual try-on to every fashion item and uses Gemini virtual models to make campaign images without a shoot.
+3. The EU fines TikTok €1.91bn over infinite scroll and autoplay, and may force screen-time breaks.
 
 ## Fashion tech & AI
 
-### 3. Meta launches Muse Image 2 and Muse Video 2, which will also power image generation in its Advantage+ ad creative
+### 2. Debenhams Group rolls out virtual try-on for every fashion item across Debenhams, PrettyLittleThing, boohoo, MAN and Karen Millen, and builds a Gemini design lab with virtual models
 
-Meta released Muse Image 2 and Muse Video 2 on 16 December, calling them its most capable media models. Image 2 improves realism, limits edits to what the user asks and keeps identities consistent across turns; through the Meta Model API it takes up to 10 reference images and returns up to 10 images per request. Meta lists products among its uses and says the models will drive image generation in Advantage+ creative and video in Ads Creative Studio. They are rolling out in Muse, Meta AI, Instagram, Edits and WhatsApp, and are already on OpenRouter, Runway and Higgsfield.
+Under a multi-year Google Cloud deal, shoppers can take or upload a photo to see how any garment in the group might look on them and compare colours and prints. An AI shopping assistant is live on the Debenhams site and app and will spread to the other brands. In-house, the group built 'The Product Lab' on Gemini: designers can see garments on virtual models before samples arrive and create campaign images without a photoshoot. Published 15 December and missed by earlier runs; included as a catch-up.
 
-**Why it matters for On-Model/PiktID:** Product-ad generation becomes a built-in, free feature of Meta's ad tools; garment fidelity and catalogue consistency are what On-Model has to prove beyond it.
+**Why it matters for On-Model/PiktID:** A large UK fashion group is now making on-model imagery and campaign shots in-house on Gemini: the build-it-yourself alternative On-Model is pitched against.
 
-Sources: [x.com](https://x.com/AIatMeta/status/2133323393197887676), [www.testingcatalog.com](https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/), [letsdatascience.com](https://letsdatascience.com/news/meta-launches-muse-video-2-and-muse-image-2-models-2b14444c)
+Image (link only): [Debenhams campaign: model in a pink suit beside a mint Debenhams delivery van (Retail Gazette file image, 2021; link only, recognisable model)](https://www.retailgazette.co.uk/wp-content/uploads/2021/06/3C6Rj7yg.jpg)
 
-Influence score: 7/10 · Engagement seen: x views 133,200, x likes 972, x reposts 232, x replies 88, x bookmarks 214 · Published: 2026-12-16
+Sources: [www.retailgazette.co.uk](https://www.retailgazette.co.uk/blog/2026/12/debenhams-rolls-out-ai-try-on-across-its-entire-fashion-range-in-google-cloud-deal/), [dailyaibrief.com](https://dailyaibrief.com/news/debenhams-group-google-cloud-ai-virtual-try-on-8X6yvBXL)
 
-### 5. AI influenced about $1 in $4 of Cyber Week online spend, says Salesforce, but 78% of UK shoppers won't let an agent buy for them yet
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-15
 
-Salesforce says AI and agents influenced $77.5 billion of $352.4 billion in global online Cyber Week sales; one in five shoppers started in an AI tool, 31% tried a personal agent such as Meta Muse or OpenAI's Dots, and AI-assisted shoppers spent 27% more. One in three retailers now run shopper agents on their sites, Crocs and L'Oréal among them (Retail TouchPoints, 15 Dec). A YouGov survey of 2,000 UK adults for Paxon (16 Dec) found confidence that a product is right for them is the top benefit shoppers want from AI (28%), while 78% are unlikely to let an agent buy on their behalf in the next year.
+### 4. StoryStream survey: 61% of US and UK shoppers used AI to research purchases in November, but two-thirds say product pages don't give them enough to buy
 
-**Why it matters for On-Model/PiktID:** Shoppers want AI to tell them a product is right for them; how a garment looks on a body is the core of that answer.
+StoryStream's 2026 Consumer Discovery Index (1,000 online shoppers) found 61% used AI for retail search from 1 November and a third bought exactly what AI recommended, with ChatGPT (50%) and Gemini (40%) the most used. Only 1% completed a purchase inside an AI tool; 43% bought on a brand or retailer site. Two-thirds (81% of 18-34s) said product pages lacked the information to buy with confidence; missing customer photos or video (18%) and unsatisfactory product photos (17%) were among the reasons for abandoning a purchase.
 
-Sources: [www.retailtouchpoints.com](https://www.retailtouchpoints.com/news/salesforce-on-how-shoppers-brands-teamed-up-for-the-first-agentic-holiday-season/622731/), [www.just-style.com](https://www.just-style.com/news/uk-shoppers-ai-trust-convenience/)
+**Why it matters for On-Model/PiktID:** Hard data for sales decks: AI sends the traffic, but the product page and its photos still close the sale.
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-16
+Sources: [www.theindustry.fashion](https://www.theindustry.fashion/shoppers-shift-to-ai-revealed-a-third-bought-the-exact-product-ai-tools-recommended/)
+
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-17
+
+### 10. The Interline: there is no agentic commerce or AI try-on without governance, with Whering president Tracy Guarino
+
+The Interline's latest podcast argues that every new AI initiative in fashion, from agentic checkout to AI-native virtual try-on, carries a risk cost in data held, continuity of service and the right to be forgotten, so brands have to start behaving like responsible technology companies. Guest Tracy Guarino runs Guarino Advisors, is president and a board member of wardrobe app Whering, sold a defence-tech company and gave expert feedback on the EU AI Act.
+
+**Why it matters for On-Model/PiktID:** Governance and GDPR are becoming buying criteria for AI imagery vendors; it supports EraseID and On-Model's data-handling story.
+
+Image (link only): [The Interline podcast header with Tracy Guarino (link only, person pictured)](https://www.theinterline.com/wp-content/uploads/2026/12/Tracy-Guarino-Podcast-Web-Header.jpg)
+
+Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/17/ai-governance-in-fashion-tracy-guarino/)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-17
 
 ## E-commerce & retail business
 
-### 1. Inditex overtakes LVMH as Europe's most valuable fashion company for the first time since 2017
+### 3. The EU fines TikTok €1.91bn (about $2bn) over addictive design, the largest penalty yet under the Digital Services Act
 
-Zara owner Inditex was valued at €180.1 billion against €179.6 billion for LVMH, according to Bloomberg (republished by FashionNetwork); Inditex last led in April 2017. Inditex shares are up 2.6% this year while LVMH is down 43% and more than half below its 2023 peak, hit by weaker luxury demand, inflation and soft Chinese buying. BoF frames it as steady demand for affordable clothing against a luxury slowdown; a Barclays analyst downgraded LVMH, preferring to avoid leather goods, mainland China and the 'aspirational' shopper.
+The European Commission found that TikTok did not properly assess or reduce the harm from infinite scroll of auto-playing, algorithmically targeted videos, especially for minors; it cited that 15% of EU minors spend more than four hours a day on the app. TikTok must send an action plan by May 2027 and may have to disable infinite scroll and add screen-time breaks for EU users. TikTok called the decision political and 'predetermined' and is expected to challenge it.
 
-**Why it matters for On-Model/PiktID:** Investors are rewarding the high-volume end of fashion, where weekly drops and huge catalogues make imagery cost per SKU a real lever.
+**Why it matters for On-Model/PiktID:** If EU feeds lose infinite scroll and add breaks, fewer views per session raise the bar for each fashion video and product image to stop the scroll.
 
-Sources: [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Zara-owner-tops-lvmh-in-market-value-for-first-time-since-2017,1893727.html), [www.businessoffashion.com](https://www.businessoffashion.com/news/luxury/inditex-tops-lvmh-market-value-first-since-2017/)
+Sources: [www.engadget.com](https://www.engadget.com/2349011/tiktok-fined-2-billion-by-the-eu-for-its-addictive-design/), [www.businessoffashion.com](https://www.businessoffashion.com/news/technology/eu-fines-tiktok-harmful-addictive-social-media/), [www.digitalmusicnews.com](https://www.digitalmusicnews.com/2026/12/17/eu-commission-fines-tiktok-addictive-features/)
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-16
+Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-17
 
-### 6. Secondhand is US shoppers' fastest-growing apparel category in 2026, up 22%, with Vinted taking about a quarter by Q4
+### 5. US retailers expect 18.6% of holiday sales to come back this year, up from 16.8%, says NRF and ReturnPro
 
-Consumer Edge's 2026 Apparel Industry Report, built on transaction data from more than 10,000 US brands, finds secondhand spending grew 22% while overall direct-to-consumer apparel spending was flat. Fast fashion fell 6% as Shein and H&M lost ground, athletic fell 6% and plus-size 7%, partly linked to GLP-1 drugs. Vinted's US relaunch took it from a negligible share to roughly a quarter of resale spend in Q4, ahead of Poshmark and Depop; Goodwill was flat.
+Preliminary findings from the National Retail Federation and ReturnPro, based on surveys of more than 2,000 consumers and 316 retail returns leaders, put expected holiday returns at 18.6% of sales. Retailers say processing a return costs on average 15% of the item's price, and the NRF urges them to resell returned goods as pre-owned. WWD also cites Coresight Research and Alvanon: sizing and fit problems cause about 70% of online apparel returns. The full 2027 returns report is due in early January.
 
-**Why it matters for On-Model/PiktID:** Resale runs on millions of one-off listings shot by sellers; making them look consistent and worn is a large, underserved imaging job.
+**Why it matters for On-Model/PiktID:** Fit drives most apparel returns; on-model imagery that shows how a garment sits on different bodies is a returns lever, not only a creative one.
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/consumer-edge-resale-first-choice-fashion-1239503018/)
+Sources: [wwd.com](https://wwd.com/business-news/retail/holiday-returns-at-retail-nrf-returnpro-1239503749/)
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-16
+Influence score: 7/10 · Engagement seen: none visible · Published: 2026-12-17
 
-### 7. Brunello Cucinelli shares fall 8.4% after a cyber attack on its investor website; a group calling itself 'Emperador' claims stolen data
+### 7. New York City Council passes the Delivery Protection Act 41-8; Amazon says it may move delivery operations out of the city
 
-Brunello Cucinelli said it found the first evidence on 15 December of an intrusion into the server hosting its investor website, as a group calling itself 'Emperador' claimed to have taken data on job applications, goods shipments and investor-alert subscriptions and made a financial demand. The company says stores and systems run normally, the attribution is unconfirmed, and it is working with the Italian police, CSIRT Italia and the data protection authority. Shares closed down 8.40% at €72.42 on 16 December. Drapers' cyber-attack tracker names Scamp & Dude and Meshki as the latest fashion retailers hit.
+The first-in-the-nation bill limits how Amazon and other carriers outsource deliveries to third-party contractors and now goes to Mayor Zohran Mamdani, who backs it. Amazon had warned it could add up to $5 per order; the council says Amazon's own data points to about 15 cents. CEO Andy Jassy said the company would probably have to shift delivery operations to surrounding areas, with roughly 5,000 jobs at stake.
 
-**Why it matters for On-Model/PiktID:** Brands hand imagery vendors unreleased product and model photos; data protection (the EraseID/GDPR angle) is part of the buying decision.
+Sources: [wwd.com](https://wwd.com/sourcing-journal/logistics/amazon-delivery-protection-act-new-york-city-council-vote-mamdani-1239504731/)
 
-Sources: [wwd.com](https://wwd.com/business-news/business-features/brunello-cucinelli-cyber-attack-operations-unaffected-1239501597/), [www.drapersonline.com](https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit)
+Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-17
 
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-16
+### 12. Brands and unions extend the Bangladesh garment safety agreement to the end of 2027, with a wider worker grievance mechanism
 
-### 11. M&S opens a national returns centre in Sheffield, aiming to halve the cost of each online return
+The interim deal under the International Accord runs to 31 December 2027, with a possible extra year, while inspections and training move to a national regulator. The worker complaints system is to become an independent mechanism covering labour rights such as freedom of association, wages, overtime and severance as well as safety. Human Rights Watch welcomed it but warned that retaliation against organisers, weak social audits and brands' purchasing practices still hold back progress; the steering committee includes Inditex, H&M Group, Bestseller, C&A, Otto Group and PVH.
 
-Marks & Spencer has opened an automated national returns centre in Sheffield, built with Advanced Supply Chain, as it aims to double online sales profitably and take online to about half of fashion, home and beauty sales (35% in the first half). It expects the running cost per returned item to fall to £1.56 next financial year from £3.18 in November, and the time to get a return back on sale to drop from 11 days to under six. Postal returns move first this week, Simply Food stores follow in Q4 and full-line stores next financial year.
+Sources: [wwd.com](https://wwd.com/sourcing-journal/sustainability/bangladesh-accord-grievance-mechanism-human-rights-watch-1239504735/)
 
-**Why it matters for On-Model/PiktID:** Returns are the cost line that better fit and product imagery attack first; M&S treats them as core to its online growth plan.
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-17
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/logistics/marks-spencer-ms-returns-center-fashion-home-beauty-e-commerce-1239502741/), [www.drapersonline.com](https://www.drapersonline.com/news/ms-opens-national-fashion-home-and-beauty-returns-centre)
+### 13. A breach at review platform Yotpo exposes shopper data from several retailers, including Liverpool FC and Wimbledon
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-16
+Yotpo, which supplies reviews and loyalty tools to thousands of brands (Retail Gazette names Clarks, Dr Martens, Hoka, Ugg and Pandora among its clients), disclosed on 10 December that an outsider downloaded customer data. Depending on the retailer this may include names, contact details, addresses and past orders; Liverpool FC, Wimbledon and Barnes & Noble have confirmed exposure, and say passwords and payment data were not affected. It adds to a run of fashion-retail cyber incidents this month, from New Look to Brunello Cucinelli.
+
+**Why it matters for On-Model/PiktID:** Third-party SaaS is now the weak point; brands vetting image vendors will ask harder questions about where product and model files are stored.
+
+Sources: [www.retailgazette.co.uk](https://www.retailgazette.co.uk/blog/2026/12/cyber-attack-on-marketing-platform/)
+
+Influence score: 4/10 · Engagement seen: none visible · Published: 2026-12-17
 
 ## Brands, launches & deals
 
-### 2. Update: Armani's 15% stake sale is signed: L'Oréal takes 10% and a board seat, EssilorLuxottica 2%, the heirs 3%
+### 1. Nike's sales fall 11% to $11.0bn in its fiscal Q2, with Greater China down 29%; the GTA VI 'Vice City' collection is the bright spot
 
-Following our 15 Dec item, the Giorgio Armani Foundation confirmed on 16 December that it will sell 15% of Giorgio Armani SpA: 10% to L'Oréal, which gets a board seat, 2% to EssilorLuxottica and 3% to the heirs Leo Dell'Orco, Silvana Armani and Andrea Camerana. The price was not disclosed; WWD's sources put it at €500-600 million and BoF says the deal values the house at €5.5 billion. No regulatory review is needed and closing is expected early in the first quarter of 2027. LVMH, one of the buyers named in Armani's will, had dropped out (WWD).
+Nike reported revenue of $11.0 billion for the quarter to 30 November, down 11%, narrowly below the $11.10 billion analysts expected; diluted EPS was $0.37 against $0.38 expected. Greater China fell 29% to about $1.0 billion, North America 8% and Nike Brand digital 13%; wholesale was down 12% and gross margin edged up 20 basis points to 40.8%. Nike kept its full-year outlook of a high-single-digit revenue decline, and on the call pointed to strong demand for its 'Vice City' collection with Grand Theft Auto VI, the Miami Heat and Travis Scott's Cactus Jack. Shares dipped about 2% after hours.
 
-Image (link only): [Giorgio Armani, black-and-white portrait in a black long-sleeve top (WWD lead image)](https://wwd.com/wp-content/uploads/2025/09/FA00034004_0014_Enhanced.jpg?w=1000&h=563&crop=1)
+**Why it matters for On-Model/PiktID:** Nike's own digital channel shrank 13% in the quarter; brands cutting costs in digital commerce are looking hard at the price of each product image.
 
-Sources: [wwd.com](https://wwd.com/business-news/business-features/giorgio-armani-foundation-loreal-essilorluxottica-heirs-sale-1239501527/), [www.businessoffashion.com](https://www.businessoffashion.com/articles/luxury/loreal-to-buy-10-of-armani-as-post-giorgio-era-takes-shape/), [fashionunited.com](https://fashionunited.com/news/business/armani-deal-official-loreal-acquires-10-percent/2026121676352)
+![Black Air Force 1 outsole with six pink stars from Nike's GTA VI 'Vice City' collection (Modern Retail lead image)](images/2026/12-18/nike-gta-vice-city-af1.jpg)
 
-Influence score: 8/10 · Engagement seen: none visible · Published: 2026-12-16
+[Full resolution](https://drive.google.com/file/d/1Vj5gp-pMR8lji-5FrEqgUiTC6XXfsElP/view?usp=drivesdk) · [original](https://www.modernretail.co/wp-content/uploads/sites/5/2026/12/AF1-GTA6-Nike.png)
 
-### 9. Valentino denies Alessandro Michele is leaving and moves his next couture show from January to July
+Sources: [www.sec.gov](https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000222/q2fy27exhibit991er.htm), [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/nike-narrowly-misses-q2-expectations-220036851.html), [www.modernretail.co](https://www.modernretail.co/operations/nike-finds-a-win-in-grand-theft-auto-merch-even-as-it-reports-revenue-miss/)
 
-Valentino said on the morning of 16 December that rumours of Alessandro Michele's exit are unfounded and that he has the full confidence of shareholders Mayhoola (70%) and Kering (30%). According to Vogue Business, his next haute couture show moves from January to couture week in July 2027, so Valentino will not show couture in Paris next month. Michele has led the house since March 2024.
+Influence score: 9/10 · Engagement seen: none visible · Published: 2026-12-17
 
-Image (link only): [Alessandro Michele in a red check shirt and dark cap (FashionUnited file image, 2024)](https://r.fashionunited.com/pbgocCmBtJAI_34SXon9MDfw0zDeoq0htx_at60kGUs/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjQvMDMvMjgvYWxlc3NhbmRyby1taWNoZWxlLWNyZWF0aXZlLWRpcmVjdG9yLXZhbGVudGluby1iaGVmOXdicC0yMDI0LTAzLTI4Lmp4bA.jpeg)
+### 8. Dior puts Haruki Murakami's 'Norwegian Wood' on its Book Tote, the first 'Book Covers' drop to launch in Japan first
 
-Sources: [fashionunited.com](https://fashionunited.com/news/people/valentino-denies-rumours-of-alessandro-michele-exit-moves-his-couture-show-to-july/2026121676346), [www.businessoffashion.com](https://www.businessoffashion.com/news/luxury/valentino-denies-alessandro-michele-departure/), [wwd.com](https://wwd.com/fashion-news/fashion-scoops/valentino-alessandro-michele-not-exiting-1239501856/)
+Jonathan Anderson's 'Book Covers' series for Dior men now embroiders the cover of Murakami's 1987 novel on the Book Tote in mini and medium sizes, both with a detachable shoulder strap. Card holders, a passport case, a jacket and a sweatshirt carry the title lettering and cover art on black. Hypebeast reports it is the first edition of the series to launch in Japan ahead of other markets.
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-16
+![Dior Book Tote embroidered with the black and red 'Norwegian Wood' cover, with shoulder strap (via Hypebeast; AVIF original)](images/2026/12-18/dior-murakami-book-tote.jpg)
 
-### 10. Kiko Kostadinov and Oakley release the 'Terraforma' sunglasses from his SS27 runway
+[Full resolution](https://drive.google.com/file/d/17YwhhAx38W_Gbtj6rmB9VCjjRnJQUQ14/view?usp=drivesdk) · [original](https://image-cdn.hypb.st/hypebeast.com%2Fimage%2F2026%2F12%2F17%2FDior-Haruki-Murakami-Norwegian-Wood-Book-Tote-leather-goods-apparel-Release-Info-1.jpg?w=2400)
 
-The Terraforma frame, first shown on Kiko Kostadinov's spring/summer 2027 runway, launches globally and online on 17 December, with a Kiko Kostadinov Tokyo release on 19 December. Inspired by Italian artist Agostino Bonalumi, it has a shallow lens, a flat base curve and colour-blocked opaque and translucent O-Matter, Oakley's injection-moulded material, in 'Trans Arctic Surf' and 'Dark Amber'. It was developed alongside 3D-printed runway concepts at Oakley's California headquarters.
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/dior-haruki-murakami-norwegian-wood-book-tote-leather-goods-apparel-release-info)
 
-**Why it matters for On-Model/PiktID:** Designer eyewear drops sell on on-face shots across every colourway, a direct On-Model eyewear use case.
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-17
 
-Image (link only): [Model wearing Terraforma in teal translucent frame with gold mirror lens (via Hypebeast; link only, recognisable model)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fkiko-kostadinov-oakley-debut-collaborative-terraforma-eyewear-ss27-capsule-release-info-001.jpg?q=100&cbr=1&fit=max)
+### 9. Chalhoub Group is at the non-binding offer stage with one brand and aims to close at least one major acquisition in 2027
 
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/kiko-kostadinov-oakley-debut-collaborative-terraforma-eyewear-ss27-capsule-release-info)
+CEO Michael Chalhoub told WWD the Dubai-based luxury retailer and distributor is watching three or four other brands besides the one under offer, and wants acquisitions to take the business beyond the Middle East after a turbulent 2026 in the Gulf. Owning brands is the newest pillar of its Vision 2033 strategy, alongside partnerships in the Middle East and Latin America and its own retail concepts such as Level Shoes, Faces and Tryano. He said high-end fashion in Saudi Arabia grew at a high single-digit rate.
 
-Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-16
+Sources: [wwd.com](https://wwd.com/business-news/mergers-acquisitions/chalhoub-group-investment-strategy-beyond-the-gulf-1239503659/)
+
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-17
 
 ## Celebrity & red carpet
 
-No item tonight: no major red carpet or celebrity fashion moment in the window that we could verify beyond fan posts.
+### 6. Update: Anya Taylor-Joy wraps the Dune: Part Three press tour in New York in black Mugler spring 2027 and a sage leather Alaïa dress, as the film opens on 18 December
 
-## Social trends (X/TikTok)
+Styled by Law Roach, Anya Taylor-Joy wore Miguel Castro Freitas's Mugler spring 2027: a black cropped top and belted pencil skirt with patent gloves, narrow sunglasses and Christian Louboutin 'La Pigapeep' patent pumps. For Good Morning America she wore a sage-green Alaïa leather dress with a corseted bodice and full skirt, with Tiffany & Co. jewellery and silver sandals; other New York looks included a golden Nour Hammour shearling coat and a floor-length red gown. Fan posts of the Mugler look passed 14K likes on X.
 
-### 4. Turkish discount chain A101 puts a Hermès Birkin 25 in its weekly deals at 1.249M lira; the post passes 1.7M views
+Image (link only): [Anya Taylor-Joy in a black Mugler spring 2027 cropped top and belted pencil skirt, New York (Red Carpet Fashion Awards lead image)](https://www.redcarpet-fashionawards.com/wp-content/uploads/2026/12/anya-taylor-joy-mugler-spring-2027-black-ensemble-new-york-street-style.jpg)
 
-A101, a Turkish discount grocery chain, announced that a Hermès Birkin 25 in Togo calfskin (code H041344CK 93) goes on sale on its A101 Ekstra platform from 17 December at 1,249,000 lira, payable in six instalments at the cash price, as part of its 'Aldın Aldın' deals. The announcement on X reached 1.7M views, and a reply joking that Hermès exclusivity is over drew 5.1K likes; TikTok users are posting joke videos about queuing outside A101 for the bag. Milli Gazete notes that the supplier, authenticity papers and any link to Hermès' network are unconfirmed, and Hermès has not commented.
+Sources: [www.redcarpet-fashionawards.com](https://www.redcarpet-fashionawards.com/2026/12/17/anya-taylor-joy-switches-up-her-dune-fashion-formula-with-four-new-york-looks/), [www.justjared.com](https://www.justjared.com/2026/12/17/anya-taylor-joy-shows-off-major-skin-as-she-continues-promoting-dune-part-three-in-nyc-photos/), [x.com](https://x.com/MIUCClAMUSE/status/2133673136138928330)
 
-**Why it matters for On-Model/PiktID:** Luxury is turning up in mass and grey-market channels where the product photo is the main trust signal.
+Influence score: 6/10 · Engagement seen: X likes 14,000, reposts 1,100, replies 20 ([post](https://x.com/MIUCClAMUSE/status/2133673136138928330)); second X post 4,800 likes ([post](https://x.com/itgirlbackup/status/2133591534985511074)) · Published: 2026-12-17 · Update
 
-![A101 promo poster: orange Hermès Birkin 25 with flowers, price 1,249,000 TL (A101 on X)](images/2026/12-17/a101-hermes-birkin.jpg)
+### 11. SNL week in New York: Kylie Jenner carries an oversized black croc-effect Birkin with Alaïa cut-out boots; Charli XCX winterises the bra top
 
-[Full resolution](https://drive.google.com/file/d/1PjDTYvNX2Ch8WYwzEoKfR4YqU5AZjEeq/view?usp=drivesdk) · [original](https://pbs.twimg.com/media/HZrVaqpWAAALESw?format=jpg&name=orig)
+Ahead of Timothée Chalamet hosting Saturday Night Live, Kylie Jenner wore a black curly-pile coat with Alaïa fall 2026 suede boots cut out at the arch, and on another outing a long black leather coat, white top and KHY bootcut trousers with a very large glossy black Hermès Birkin (Vogue). Musical guest Charli XCX, styled by Chris Horan, wore a black bra top and sheer Stella McCartney skirt with a leather 'officer jacket', knee boots, a Chanel bag and an Ippolita necklace. Vogue reads Jenner's bag as part of the swing back to big, practical carryalls.
 
-Sources: [x.com](https://x.com/A101iletisim/status/2133252036334424273), [www.milligazete.com.tr](https://www.milligazete.com.tr/a101-hermes-canta-fiyati-ne-kadar-birkin-25-orijinal-mi-kac-taksit-yapiliyor-ne-zaman-satisa-cikacak), [x.com](https://x.com/raskolibov/status/2133295727774495184), [www.tiktok.com](https://www.tiktok.com/@bugunenealdimm/video/7720003618472070401)
+Image (link only): [Kylie Jenner in New York in a black coat and cut-out Alaïa boots (Vogue lead image)](https://assets.vogue.com/photos/6b23a4f06af4e39c4ce9a7b6/16:9/w_1280,c_limit/BGUS_3762635_002.jpg)
 
-Influence score: 7/10 · Engagement seen: x a101 views 1,754,131, x a101 likes 823, x a101 reposts 794, x a101 bookmarks 798, x reply raskolibov views 368,658, x reply raskolibov likes 5,135 · Published: 2026-12-16
+Sources: [www.vogue.com](https://www.vogue.com/article/kylie-jenner-new-york-winter-essentials-cutout-boots-and-the-biggest-birkin-imaginable-2026-12-17), [www.vogue.com](https://www.vogue.com/article/charli-xcx-bra-top-winter-fashion-snl-2026-12-17)
 
-### 8. Unbranded posters across New York pair Supreme with Gucci's web stripe, fuelling collaboration rumours
-
-Black posters with Gucci's red-and-green web stripe and a Supreme reference have appeared on billboards and walls across New York, first shared on Instagram by Ovrnundr (Hypebeast, 16 December). Neither brand has confirmed a project. Speculation draws on Supreme founder James Jebbia attending Gucci's Cruise 2027 show in Milan and on Gucci creative director Demna's planned 2023 Supreme collaboration at Balenciaga, which was cancelled. _(Unverified: the collaboration is unconfirmed by either brand.)_
-
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/mysterious-new-york-posters-spark-rumors-of-supreme-gucci-collaboration)
-
-Influence score: 6/10 · Engagement seen: none visible · Published: 2026-12-16
+Influence score: 5/10 · Engagement seen: none visible · Published: 2026-12-17
 
 ## TikTok search insights
 
-Creator Search Insights is still not available on desktop for this account (no official banner in search results, only TikTok's AI summary). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**.
+Creator Search Insights is still not available on desktop for this account (no official banner in search results, only TikTok's AI summary). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**. The list is largely the same as on 17 December; the hand-knitted dress and the sewing result are new.
 
-- sartorial ironing tip ('clean your iron with paracetamol', menswear style advisor): 1.6M views, 129K likes
-- adaptive hair clips test (#adaptive #easydressing): 1.4M views, 130K likes
-- '36 billion' Rolex watch (#rolex #jamtangan #watch): 841K views, 40K likes
-- custom kebaya (#fashiondesainer #customkebaya): 767K views, 35K likes
-- red-sole shoes worn only twice (Vietnamese post): 698K views, 21K likes
-- sewing tip 'no le metas tijera' (#costura #coser): 331K views, 7K likes
+- sartorial ironing tip ('clean your iron with paracetamol', menswear style advisor): 1.6M views, 131K likes
+- adaptive hair clips test (#adaptive #easydressing): 1.5M views, 133K likes
+- sewing result 'un buen resultado' (#coser #costura): 1.3M views, 29K likes
+- '36 billion' Rolex watch (#rolex #jamtangan #watch): 905K views, 44K likes
+- custom kebaya (#fashiondesainer #customkebaya): 804K views, 37K likes
+- red-sole shoes worn only twice (Vietnamese post): 755K views, 23K likes
+- hand-knitted Chinese-style floral dress (#handmade #sweaterknitting): 433K views, 37K likes
 
 Content gaps: not available without Creator Search Insights.
 
-**Gap On-Model content could fill:** the fashion posts in the trending list are product-led ('worn only twice', watch close-ups, custom kebaya fittings) and none shows AI imagery; a flat-lay-to-on-model before/after of one garment fits that format.
+**Gap On-Model content could fill:** maker posts (sewing results, a hand-knitted dress, custom kebaya fittings) are climbing, and they end on the finished garment; a 'from flat garment to on-model shot' reveal fits that before/after format.
 
 ## Sources checked
 
-- x.com: signed in; Explore trending (no trends rendered); Top searches since 16 Dec: fashion (min 2,000 likes), AI fashion / virtual try-on / AI model / fashion tech / AI photoshoot (min 100), AI-generated/AI campaign + fashion (min 300), try-on + AI (min 50), wearing/outfit/red carpet/custom/couture (min 5,000), Zara/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada/Gucci/Chanel/Dior/Louis Vuitton/Hermes (min 3,000), premiere/gala/awards + dress (min 3,000), fashion + brand/launch/store/CEO (min 500), Hermes A101, Heidi Klum Modelverse
-- tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'hermes a101'; TikTok Studio Inspiration > Trending > Beauty & Style (no screen-time limit screen)
+- x.com: signed in; Explore trending (no trends rendered); Top searches since 17 Dec: fashion (min 2,000 likes), AI fashion / virtual try-on / AI model(s) (min 30), try-on + AI (min 20), fashion AI campaign/ad/photoshoot (min 50), fashion tech / AI photoshoot / AI-generated campaign (min 200), wearing/outfit/red carpet/couture (min 5,000), Zara/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada/Gucci/Chanel/Dior/Louis Vuitton/Hermes (min 3,000), premiere/gala/awards + dress (min 3,000), fashion week/red carpet/premiere (min 1,000), fashion + brand/launch/store/CEO (min 500); Latest: 'fashion news'
+- tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'red carpet outfit', 'AI fashion' (results mostly older than the window); TikTok Studio Inspiration > Trending > Beauty & Style (no screen-time limit screen)
 - TikTok Creator Search Insights: not available (no official 'View' banner in search results, only TikTok's AI summary); used the TikTok Studio Inspiration stand-in
-- theinterline.com (homepage; nothing new since 15 Dec)
-- wwd.com (home, business, technology, pop culture, Sourcing Journal), businessoffashion.com (homepage; most articles paywalled), voguebusiness.com (no links loaded), vogue.com celebrity style (articles paywalled), fashionunited.com (news, business), drapersonline.com (news; paywalled), just-style.com, retaildive.com (apparel), retailtouchpoints.com, modernretail.co, glossy.co, techcrunch.com (commerce), hypebeast.com (fashion)
-- Verification: FashionNetwork/Bloomberg (Inditex), Milli Gazete (A101), TestingCatalog and LetsDataScience (Meta Muse), GamePro (Heidi Klum Modelverse: June 2026 story recirculating, not ranked). WebFetch only worked for links returned by WebSearch; other pages read in the browser
-- Images: Drive reachable; created 2026/12-17 and uploaded 1 image (A101 Birkin poster); 3 link-only images (Giorgio Armani, Alessandro Michele, Kiko Kostadinov x Oakley model shot); no image for Inditex, Meta Muse, Salesforce/YouGov, Consumer Edge (Getty shopper photo, not needed), Brunello Cucinelli (runway photo unrelated to story), Supreme/Gucci posters (no apparel), M&S (warehouse)
-- Celebrity & red carpet: no major red-carpet event in the window; Rihanna (Vogue, paywalled; covered 16 Dec), Kate Moss for Hunter (brand campaign) and Jin's Gucci Vogue Man Korea cover (fan posts, 15.7K likes) left out
-- Left out: Heidi Klum's Modelverse '0 players' post (2.2K likes; June news), John Lewis sponsored agent in ChatGPT (14 Dec), Tapstitch $42M Series A and Lyst Year in Fashion (9-11 Dec), Gentle Monster smart glasses (covered 11 Dec), LuisaViaRoma sale (November), Genius Korea K-pop fashion list (fan posts), Pentland buys Jolyn, Sportsman's Warehouse sale, McQueen Old Bond Street flagship, Destination XL vote
-- Drive folder for today: [2026/12-17](https://drive.google.com/drive/folders/1jhkGmxHWD-v4-o6JSbgzUCpHwPv12Pvh)
+- theinterline.com (homepage; one new piece, 17 Dec podcast on AI governance)
+- wwd.com (business, technology), businessoffashion.com (homepage; most articles paywalled), voguebusiness.com (no links loaded), vogue.com celebrity style, us.fashionnetwork.com, fashionunited.com (no links loaded), drapersonline.com (paywalled), just-style.com, retaildive.com (apparel), modernretail.co, glossy.co, techcrunch.com (commerce), theverge.com (AI), hypebeast.com (fashion), highsnobiety.com (no links loaded), theindustry.fashion, retailgazette.co.uk
+- Verification: Nike 8-K (SEC) and Yahoo Finance; Engadget and Digital Music News (TikTok fine); Red Carpet Fashion Awards and Just Jared (Anya Taylor-Joy); Retail Gazette and Daily AI Brief (Debenhams). WebFetch worked only for links returned by WebSearch; other pages read in the browser
+- Images: Drive reachable; created 2026/12-18 and uploaded 2 images (Nike GTA Air Force 1 outsole, Dior Murakami Book Tote); 4 link-only images (Debenhams campaign model, Anya Taylor-Joy, Kylie Jenner, Tracy Guarino podcast header); no image for TikTok fine, StoryStream, NRF returns, Amazon NYC, Chalhoub, Bangladesh Accord, Yotpo
+- Left out: FashionNetwork 'AI reaches its limits on imagery' (October piece recirculating on X), Florence Pugh skirt suit and Olandria posts (Avengers premiere, covered 16 Dec), Rihanna neon-yellow look (Vogue; Rihanna covered 16 Dec), Zara Larsson birthday look (Pop Crave, 55K likes, no fashion detail), Jungkook 'Life in Looks' for Vogue Korea x Chanel (not yet released), On textile-to-textile deals (16 Dec), Depop CEO exit (9 Dec), Earthshot textile funding, Gap's 124 layoffs, P&G buys Drmtlgy (beauty)
+- Drive folder for today: [2026/12-18](https://drive.google.com/drive/folders/14Eq5xqnng2eOzZslEaWoKTCOt60fIcXg)
 
 ## Possible LinkedIn angles
 
-- Inditex is now worth more than LVMH: the market is backing speed and catalogue volume, where imagery cost per SKU decides margins.
-- Salesforce says AI touched $1 in $4 of Cyber Week spend, yet 78% of UK shoppers won't let an agent buy: confidence that a garment is right comes first.
-- Meta is putting Muse Image 2 inside Advantage+: generic product ads become free, so garment fidelity is what separates fashion imagery.
+- Debenhams now makes campaign images on Gemini virtual models without a shoot: in-house AI imagery has arrived at UK mass-market fashion, so what does a specialist add?
+- 61% of shoppers used AI to research purchases, but two-thirds say product pages don't give them enough to buy: AI brings the traffic, the product image closes the sale.
+- 18.6% of US holiday sales are expected back, and fit causes about 70% of online apparel returns: showing a garment on the right body is a returns tool.
