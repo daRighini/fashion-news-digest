@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-19](digests/2026/2026-12-19.md) – Update: Nike freezes hiring for the rest of its fiscal year and cuts corporate travel; shares touch their lowest level since 2013 · no Drive images tonight
 - [2026-12-18](digests/2026/2026-12-18.md) – Nike's sales fall 11% to $11.0bn in its fiscal Q2, with Greater China down 29%; the GTA VI 'Vice City' collection is the bright spot · [Drive images](https://drive.google.com/drive/folders/14Eq5xqnng2eOzZslEaWoKTCOt60fIcXg)
 - [2026-12-17](digests/2026/2026-12-17.md) – Inditex overtakes LVMH as Europe's most valuable fashion company for the first time since 2017 · [Drive images](https://drive.google.com/drive/folders/1jhkGmxHWD-v4-o6JSbgzUCpHwPv12Pvh)
 - [2026-12-16](digests/2026/2026-12-16.md) – Avengers: Doomsday world premiere in LA: Florence Pugh in archival Dolce & Gabbana Alta Moda with a ruffled chartreuse cape; Olandria Carthen channels Storm · [Drive images](https://drive.google.com/drive/folders/1X0dVvKaWwuTdZLgHi9zdMLqOV5fVg9Nh)
