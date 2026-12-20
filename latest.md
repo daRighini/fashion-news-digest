@@ -1,188 +1,165 @@
-# Fashion news digest – 19 December 2026
+# Fashion news digest – 20 December 2026
 
-_13 items, 4 of them fashion tech & AI (Meta Muse shopping signals, The Interline on AI operations, Kristin Company footwear AI, Cash Converters AI verification). X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. No image qualified for Drive storage tonight; 7 link-only images. A quiet Friday-night window: no social story cleared the bar for its own item._
+_11 items, 2 of them fashion tech & AI (Asos and AI-model disclosure, viral Muse 2 'AI realism' guide). X checked while signed in; TikTok did not load tonight, so no TikTok data and no Creator Search Insights check. 1 image stored on Drive, 1 reused, 7 link-only. A thin Saturday-night window: two items published on 18 Dec and missed by the previous run are included and labelled._
 
 ## Top of the night
 
-1. Nike freezes hiring and cuts travel after its 11% sales drop; shares hit their lowest since 2013.
-2. Meta's Muse AI agent will feed users' shopping interests to Facebook and Instagram ads (no ad use before 31 March).
-3. Paris January calendars: Wales Bonner's Hermès debut on 23 Jan, Hermès' first couture show on 27 Jan, Mulier's first Atelier Versace.
+1. Guardian: Asos shows some AI-generated models without telling shoppers; Storm and Models1 call for mandatory disclosure.
+2. France's Saturday protests: Champs-Élysées luxury boutiques boarded up; 662 arrests, no serious looting.
+3. Carrier UniUni halts US pickups before Christmas; Ridge says 20,000 orders are stuck.
 
 ## Fashion tech & AI
 
-### 2. Meta will let its Muse AI agent pass a summary of users' interests and shopping preferences to Facebook and Instagram
+### 1. Guardian investigation: Asos shows some AI-generated models without telling shoppers, as top modelling agencies push for mandatory disclosure
 
-Announced late Friday, an optional 'Interests' feature lets Muse share what it has learned about a user's interests and shopping intentions with Facebook and Instagram; it is on by default for new Muse users with other Meta profiles, while existing users must opt in. Users can see and edit what is shared, sensitive categories are excluded, and Meta says it won't use the data to personalise ads before 31 March. AI products chief Vishal Shah told Axios there are no current plans for ads inside Muse, and that subscriptions and commerce are also being explored.
+Leading UK agencies, including Storm Model Management (owner Simon Chambers) and Models1 (John Horner, also head of the British Fashion Model Agents Association), say they are losing bookings to AI imagery and want brands obliged to declare when a model does not exist. The Guardian found Asos presenting computer-generated models, some with listed height and body measurements, next to human models; five images it ran through Reality Defender's detector were all flagged. An unnamed insider says Asos aims to move most studio photography to AI, shooting garments on fit models in tight suits and generating the models, and plans a trial mixing real and AI models to compare sales and returns. Asos says every product is still photographed and every image is reviewed before going live; the piece also cites New York's Fashion Workers Act (consent) and the EU AI Act's deepfake disclosure rule.
 
-**Why it matters for On-Model/PiktID:** Shopping intent captured in AI-agent chats will feed Meta's ad targeting, and Muse Image 2 is set to power Advantage+ ad creative: targeting and generated product imagery are converging inside one ad system.
+**Why it matters for On-Model/PiktID:** The disclosure fight has moved from campaigns to retailers' product pages: consented, labelled AI models and garment accuracy are becoming the selling points, and Asos' described workflow (real garment shot, model generated) is exactly On-Model's category.
 
-Sources: [www.axios.com](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy)
+Image (link only): [Guardian lead image: an AI-generated model on the Asos website (computer-generated: Asos); synthetic face, kept link-only](https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=620&dpr=2&s=none&crop=none)
 
-Influence score: 7/10 · Engagement seen: not shown · Published: 2026-12-19
+Sources: [www.theguardian.com](https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models), [x.com](https://x.com/SISpotlight/status/2134324570622509517), [x.com](https://x.com/Codathings/status/2134433842215989288)
 
-### 4. The Interline: ex-H&M AI chief Sander Ardinois says AI pays off when brands redesign their decisions, not when they bolt it onto old workflows
+Influence score: 9/10 · Engagement seen: several X posts sharing the story (low counts; largest showed 1 reply); outlet authority high · Published: 2026-12-19
 
-Sander Ardinois, formerly VP of AI at H&M Group and director of AI for Nike EMEA, argues that operations, not just shopping, is where AI moves margin and sales. He groups the value into using signal at scale, acting at scale on decisions teams never had time to take one by one, and changing how key decisions are made, and offers five questions to pick a starting point, beginning with a business metric such as inventory health, margin or time to market.
+### 4. An 'AI realism' guide for Meta's Muse 2 goes viral on X: 145K views and 3.2K bookmarks for a synthetic cosy-sweater video built to sell a real product
 
-**Why it matters for On-Model/PiktID:** A useful frame for selling imagery AI to brands: tie On-Model to a metric they already run on (time to market, cost per SKU photographed) rather than to 'adding AI'.
+Creator Billel (@billelxyz) posted a step-by-step guide to photoreal, UGC-style footage made with Muse 2, built around a video in which the woman, her sweater and her living room are all generated and only the teddy bear, a real product from a French gift shop, is real. He says the original video drew 281,000 views and was shared by Meta's chief AI officer Alexandr Wang (his claims, not checked). A separate post promising 'hundreds of realistic AI UGC photos for $0' with Muse Image 2 reached 40.6K views and 778 bookmarks.
 
-Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/18/to-retool-with-ai-brands-need-to-think-about-operational-transformation/)
+**Why it matters for On-Model/PiktID:** Fake-person 'UGC' is spreading the same week agencies demand labels; the defensible position for brands is real garments shown accurately on disclosed, consented models.
 
-Influence score: 6/10 · Engagement seen: not shown · Published: 2026-12-18
+Sources: [x.com](https://x.com/billelxyz/status/2134231591895322866), [x.com](https://x.com/chrisonss/status/2133909434849980476)
 
-### 5. Korean footwear-AI start-up Kristin Company raises 15bn won (about $10m), led by Rakuten Capital
-
-Busan-based Kristin Company links shoe design to manufacturing: its ShoeCatch tool turns ideas into shoe designs and checks feasibility and cost, and SINPLE matches brands with factories and manages production. The Series B was led by Rakuten Capital, with Naver D2SF investing for a third time. It reports 39 clients including Mizuno and 80,000 pairs ordered, and plans overseas expansion and a robot-based pilot plant in Busan (still a plan).
-
-**Why it matters for On-Model/PiktID:** AI is moving into footwear design and sampling; brands that design faster will need product imagery that keeps up with fewer physical samples.
-
-Sources: [dailyaibrief.com](https://dailyaibrief.com/news/kristin-company-15-billion-won-series-b-ai-shoe-manufacturing-0fsFqxcH)
-
-Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-18
-
-### 6. Cash Converters UK swaps one-off luxury checks for Vaultik's AI-first 'Know Your Product' verification on bags and shoes
-
-Staff capture guided photos and product details at intake, Vaultik's AI screens them within minutes, and a professional authenticator reviews every case, usually within ten minutes, creating a record that follows the item. It is live for handbags and footwear in 66 company-run stores, will add watches and jewellery with the Birmingham Assay Office, and reaches the 132 franchise stores from January 2027. Published 17 December and missed by the previous run.
-
-**Why it matters for On-Model/PiktID:** Resale is standardising on guided photo capture plus AI; well-shot product images are becoming infrastructure for second-hand as well as first-hand fashion.
-
-Sources: [www.retailgazette.co.uk](https://www.retailgazette.co.uk/blog/2026/12/cash-converters-verification/)
-
-Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-17
+Influence score: 6/10 · Engagement seen: @billelxyz 144.7K views, 1,289 likes, 145 reposts, 3,170 bookmarks; @chrisonss 40.6K views, 438 likes, 778 bookmarks. Unverified social claim: original-video reach and the Alexandr Wang share · Published: 2026-12-19 · Unverified social claim inside (see text)
 
 ## E-commerce & retail business
 
-### 1. Update: Nike freezes hiring for the rest of its fiscal year and cuts corporate travel; shares touch their lowest level since 2013
+### 2. France's Saturday protests: luxury boutiques on the Champs-Élysées board up before Christmas; 662 arrests but no serious looting
 
-A day after reporting an 11% quarterly sales drop, Nike told staff at an all-hands meeting that it will pause hiring for the second half of fiscal 2027 (to May), keeping only critical roles, and use technology to cut corporate travel, Bloomberg reported. CFO Dave Denton also said Nike expects to lose about $4bn of revenue over 12 months while rivals gain about $5bn. Shares fell as much as 6.1% on Friday to $31.93, the lowest since 2013, and are down nearly half this year.
+Ahead of anti-government protests on 19 December, shops, banks and luxury boutiques in Paris and Marseille, including Boss and Bulgari on the Champs-Élysées, were barricaded, and the government deployed 70,000 police. About 73,000 people marched nationwide (5,500 in Paris); the interior minister reported 662 arrests and no serious violence or looting, though barricades went up and Christmas decorations were torn down. Reuters reports high-end Paris hotels have cut prices after cancellations, which analysts say will weigh on LVMH, Kering and Hermès.
 
-**Why it matters for On-Model/PiktID:** Cost freezes at the category leader usually reach content and photo-production budgets first; cheaper imagery pipelines become an easier sell to sportswear teams.
+**Why it matters for On-Model/PiktID:** Peak-week disruption to Paris flagships shifts more of luxury's holiday selling onto product pages and e-commerce.
 
-Image (link only): [Nike campaign image of a runner in neon running shoes (BoF lead image; recognisable person, link only)](https://img.businessoffashion.com/resizer/v2/BE3DJHNYUNGKFI2HEOCQ7NWZPY.jpg?smart=true&auth=45c13f8ab64085c66e048413ce6929d57fe714da278d147fbb1d001a768a2034&width=1200&height=630)
+Sources: [www.irishtimes.com](https://www.irishtimes.com/world/europe/2026/12/19/police-arrest-hundreds-as-antigovernment-protests-erupt-across-france-amid-christmas-rush/), [ww.fashionnetwork.com](https://ww.fashionnetwork.com/news/French-cities-ramp-up-defences-on-concern-new-unrest-could-disrupt-christmas-shopping,1894690.html), [x.com](https://x.com/HJB_News__/status/2134293251142119877)
 
-Sources: [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/nike-freeze-hiring-cut-travel-174619043.html), [mlq.ai](https://mlq.ai/news/nike-reportedly-freezes-hiring-as-shares-hit-their-lowest-since-2013/), [www.businessoffashion.com](https://www.businessoffashion.com/news/sports/nike-to-freeze-hiring-cut-back-on-travel-in-effort-to-offset-weak-sales/), [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/nike-hiring-freeze-costs-cuts-fiscal-2027-1239506340/), [x.com](https://x.com/KobeissiLetter/status/2133993071616438339)
+Influence score: 7/10 · Engagement seen: X videos of boarded-up boutiques widely shared (counts not shown); Reuters via Irish Times and FashionNetwork · Published: 2026-12-19
 
-Influence score: 8/10 · Engagement seen: X likes 4,374, reposts 548, replies 322 ([post](https://x.com/KobeissiLetter/status/2133993071616438339)) · Published: 2026-12-18 · Update
+### 3. Last-mile carrier UniUni halts all US pickups days before Christmas; DTC brand Ridge says 20,000 orders are stuck
 
-### 12. Update: Ann Summers says the Yotpo reviews-platform breach exposed customer names, emails and purchase histories
+Canadian carrier UniUni told partners it has stopped US pickups and new shipments, including scheduled ones, citing strained driver capacity, with no restart date; Canadian operations continue. Ridge CEO Sean Frank said on X that 20,000 of its orders sat in UniUni warehouses with the lights off and about 10,000 more with former partner Gofo, and that reshipping is costing Ridge over $1 million in extra freight. Published 18 December (US evening) and missed by the previous run.
 
-The lingerie retailer says Yotpo told it on 12 December that customer data held by the reviews provider had been downloaded; passwords and payment details were not affected and its own systems were not breached, and it has informed the ICO. Lakeland, TM Lewin and Simba Sleep are among others reporting exposure, and Drapers' cyber-attack tracker adds Nobody's Child as the latest fashion retailer hit.
-
-**Why it matters for On-Model/PiktID:** Third-party plug-ins on product pages are now a recurring breach route; vendors handling shopper data or photos face tougher security checks.
-
-Sources: [www.retailgazette.co.uk](https://www.retailgazette.co.uk/blog/2026/12/ann-summers-cyber-attack/), [www.drapersonline.com](https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit)
-
-Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-18 · Update
-
-### 13. Me+Em adds a chief product officer and a chief growth officer as it pushes into the US and Europe
-
-The London womenswear brand has hired Shazmeen Malik, who has worked on product strategy for Asos, Gap, American Eagle and Macy's, as chief product officer across design, buying and merchandising, and Harriet Williams as chief growth officer. Both joined in December as Me+Em expands in the US, UK and continental Europe.
-
-Sources: [wwd.com](https://wwd.com/business-news/human-resources/me-and-em-chief-product-growth-officers-plans-international-1239505586/), [www.drapersonline.com](https://www.drapersonline.com/news/me-em-appoints-chief-growth-officer)
-
-Influence score: 4/10 · Engagement seen: not shown · Published: 2026-12-18
-
-## Brands, launches & deals
-
-### 3. Paris sets its January calendars: Grace Wales Bonner's Hermès debut, Hermès' first couture show and Pieter Mulier's first Atelier Versace
-
-Paris men's fall/winter 2027 runs 19-24 January with 39 shows and 29 presentations (36 and 30 last January); Grace Wales Bonner shows her first Hermès menswear on 23 January and Saint Laurent, still without a new creative director, closes the week on the 24th. Spring 2027 couture runs 25-28 January with 31 houses (28 last year), including Hermès' first-ever couture show by Nadège Vanhée on 27 January and Pieter Mulier's first couture for Atelier Versace, back in Paris for the first time since 2017. Newcomers include DSM Kei Ninomiya, Sonia Carrasco, Ssstein, Feng Chen Wang and a first official Toteme menswear presentation; Études Studio, 3.Paradis and Egonlab are absent.
-
-**Why it matters for On-Model/PiktID:** Late-January Paris is the next big burst of runway and front-row imagery; plan On-Model content and outreach around these dates.
-
-Image (link only): [Vogue Business lead image: a guest in a camel cape and black hat arriving at a Paris men's show (recognisable person, link only)](https://assets.vogue.com/photos/6b240b1b1f3ca296f6fa0a46/16:9/w_1280,c_limit/-social-link%20-%202026-12-17T161639.475.jpg)
-
-Sources: [www.vogue.com](https://www.vogue.com/article/the-paris-mens-and-haute-couture-calendars-are-here)
-
-Influence score: 7/10 · Engagement seen: not shown · Published: 2026-12-18
-
-### 7. Vogue Ireland will launch in September 2027, published by Irish luxury group Vyko
-
-Vyko, the Irish luxury group founded this year by former LVMH, Puig and Google executive Ashley McDonnell, will publish the new edition as part of a push to put Irish fashion and culture on the map; the editor-in-chief is yet to be named, BoF reports. It follows Dior's pre-fall 2027 show in Dublin under Jonathan Anderson earlier this month.
-
-Image (link only): [BoF lead image: models in long dresses and cloaks posed on rocks in an Irish landscape (recognisable models, link only)](https://img.businessoffashion.com/resizer/v2/7ASTICALJRBJXPDBS2JPHRNXDM.jpg?smart=true&auth=82eb216adbe342a22da38aebab7e137587b15f34a2e88a13dede5b2adfd7451e&width=1200&height=630)
-
-Sources: [www.businessoffashion.com](https://www.businessoffashion.com/news/media/vogue-to-launch-irish-edition/), [fashionunited.com](https://fashionunited.com/news/business/former-lvmh-executive-launches-irelands-first-luxury-group/2026042771999)
+Sources: [wwd.com](https://wwd.com/sourcing-journal/logistics/uniuni-suspends-us-pickups-stranded-shipments-last-mile-delivery-1239506179/)
 
 Influence score: 6/10 · Engagement seen: not shown · Published: 2026-12-18
 
-### 8. Tapestry slips back on its 2030 leather goal as conventional leather volumes rise about 10%
+### 7. Zozo puts its own executive in charge of Lyst: Utahiro Inui becomes CEO on 1 January and Emma McFerran moves to president
 
-The Coach and Kate Spade owner wants 10% of its leather by weight to come from regenerative farms or waste and 'next-generation' materials; after hitting that a year earlier, it reached 6% in the year to 27 June, per its corporate responsibility report. Leather rose to 61% of its raw materials by weight (from 57%), and 99% still comes from gold- or silver-rated Leather Working Group tanneries.
+Inui, a Zozo executive officer and CEO of Zozo Apparel USA since 2022, led the rollout of Zozo's measurement tools including the Zozomat foot-scanning mat and Zozoglass, and joined Lyst's board after Zozo bought the fashion search platform for $154 million in 2025. McFerran, CEO since 2022 and at Lyst since 2014, takes a new president role focused on partner and industry relationships. Published 18 December and missed by the previous run.
 
-Image (link only): [Sourcing Journal lead image: Elle Fanning with a black Coach shoulder bag in a lobby (public figure, link only)](https://wwd.com/wp-content/uploads/2026/12/Tapestry2026CSR.jpg?w=1000&h=563&crop=1)
+**Why it matters for On-Model/PiktID:** Lyst drives a lot of fashion product-page traffic; a CEO from Zozo's fit-tech side suggests fit and product data will matter more in how listings are found.
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/tapestry-2026-corporate-responsibility-report-1239506206/)
+Image (link only): [FashionUnited lead image: portrait of Utahiro Inui next to the Lyst logo (recognisable person, link only)](https://r.fashionunited.com/mL3Cvrwc5eSsi2cKfHiMeOwn__mjatP3Pn5H851iJM0/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMTgvMjAyNjEyMTgtbHlzdC1pbnVpLTd3MTczZjNlLTIwMjYtMTItMTguanhs.jpeg)
 
-Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-18
-
-### 9. A Los Angeles jury orders Khloé Kardashian's Good American to pay $9m to a laid-off employee with cancer; the brand will appeal
-
-The jury found the size-inclusive denim brand discriminated against former employee Brooke Sassa and denied her reasonable accommodations for non-Hodgkin's lymphoma, awarding $5m in compensatory and $4m in punitive damages. Good American says she was part of a wider workforce reduction and that it will appeal; Kardashian was not a defendant.
-
-Image (link only): [Good American campaign image: a model in light-wash jeans and a black T-shirt on a leather sofa (recognisable model, link only)](https://wwd.com/wp-content/uploads/2026/09/12Shot_260713_GoodAmerican_149.jpg?w=1000&h=563&crop=1)
-
-Sources: [wwd.com](https://wwd.com/sourcing-journal/sj-denim/good-american-ordered-to-pay-9-million-iin-suit-1239505554/)
+Sources: [fashionunited.com](https://fashionunited.com/news/people/lyst-names-zozos-utahiro-inui-ceo-as-emma-mcferran-becomes-president/2026121876389)
 
 Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-18
 
-### 10. Lanvin Group tells shareholders it is moving from stabilising to a commercial recovery, leaning on e-commerce, China sourcing and licensing
+## Brands, launches & deals
 
-At its annual meeting on Friday, chairman Zhen Huang said the year had been one of transformation, citing e-commerce expansion across major markets, use of China's supply chain, more licensing and an asset-light model, and cost cuts. The group now wants to move from stabilising operations to a commercial recovery, WWD reports.
+### 6. Kith marks 25 years of 'The Fellowship of the Ring' with an Elijah Wood campaign and a made-to-order 18k gold One Ring; the drop lands 21 December
 
-**Why it matters for On-Model/PiktID:** An asset-light, e-commerce-led luxury group is a natural target for lower-cost imagery production across several brands.
+Elijah Wood fronts the campaign in a jacket with a row of hobbits printed above the hem, a pullover with a Middle-earth landscape across chest and sleeves, and a washed black tee with a film still in a yellow frame. Beyond clothing, New York jeweller Greg Yüna made an 18-karat gold One Ring with Elvish script, engraved Kith and The Lord of the Rings inside, and there is a Sauron-helmet incense holder and Minas Tirith bookends. It drops Monday 21 December at 11am local time in Kith stores, online and in the app in New York, London, Paris and Tokyo.
 
-Image (link only): [Lanvin pre-fall 2027 look: a model in a pale-blue draped one-shoulder top and black skirt (recognisable model, link only)](https://wwd.com/wp-content/uploads/2026/12/lanvin-unretouched-pre-fall-2027-ctsy-021.jpg)
+Image (link only): [Hypebeast/Kith campaign: Elijah Wood holding the gold ring in Kith's printed jacket (public figure, link only)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fkith-lotr-elijah-wood-portrait-01.jpg)
 
-Sources: [wwd.com](https://wwd.com/business-news/financial/lanvin-group-transformation-commercial-recovery-1239505713/)
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info), [x.com](https://x.com/ModernNotoriety/status/2134369385569730690), [x.com](https://x.com/uptod4te/status/2134122094787277065)
 
-Influence score: 4/10 · Engagement seen: not shown · Published: 2026-12-18
+Influence score: 6/10 · Engagement seen: Modern Notoriety 1,183 likes, 92 reposts; UP TO DATE (Japan) 1,644 likes, 345 reposts · Published: 2026-12-19
+
+### 8. BAPE x LISA capsule drops in pink camo around her 'Alter Ego' persona Kiki; a fan post says the US store's hoodie and cap sold out in eight minutes
+
+The collection, released 19 December at select BAPE stores and online, is built on an exclusive pink BAPE x LISA camo and BAPE's BABY LISA character dressed as Kiki, one of the five personas on LISA's 2025 album: graphic tees, a pink camo hoodie and pants set, a crochet hoodie, rhinestone pieces, caps, keychains and plush charms. In the campaign image LISA wears a white BABY LISA cropped tee, an open-knit pink cardigan and light-wash BAPE shark-face jeans. A fan account claimed the US store's pink camo hoodie and cap sold out within eight minutes (unverified social claim).
+
+Image (link only): [BAPE x LISA campaign: LISA in a BABY LISA cropped tee, pink open-knit cardigan and shark-face jeans (public figure, link only)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info-6.jpg)
+
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info), [x.com](https://x.com/godislaIisa/status/2134320534536212630)
+
+Influence score: 5/10 · Engagement seen: fan post 10.5K views, 954 likes, 226 reposts (sell-out claim unverified) · Published: 2026-12-19 · Unverified social claim inside (see text)
+
+### 9. Jacques Marie Mage turns Kubrick's 'A Clockwork Orange' into two limited frames at $1,190 each
+
+The Ludovico takes its thick rectangular rims from the glasses of Julian, the bodyguard in the 1971 film, with the pattern of Alex DeLarge's bedspread engraved into the metal under the acetate; it comes in six colourways. The mask-like Moloko Velocet borrows its curves from the Korova Milk Bar lettering and the Adams Probe 16 car, in four finishes. Both are on pre-order, with runs of 350 pieces for the Ludovico in 'Shadow' and 200 for the black Moloko Velocet.
+
+**Why it matters for On-Model/PiktID:** Eyewear is an On-Model category; small-run luxury frames are where a full model shoot per colourway is hardest to justify.
+
+![Black Jacques Marie Mage frame with engraved metal arms, folded, on grey (via Hypebeast; largest CDN JPEG)](images/2026/12-20/jacques-marie-mage-clockwork-orange-eyewear.jpg)
+
+[Full resolution](https://drive.google.com/file/d/1JdguTSrRPtRc4NOCg1obFYZfDXrqUCV8/view?usp=drivesdk) · [original](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fkubrick-01.jpg?q=100&w=3000&cbr=1&fit=max&format=jpeg)
+
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info)
+
+Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-19
 
 ## Celebrity & red carpet
 
-### 11. WWD Style Awards on 8 January will honour Ralph Lauren, Selena Gomez and Michelle Pfeiffer, opening Golden Globes week
+### 10. Update: SNL's Christmas episode with host Timothée Chalamet: musical guest Charli XCX warms up in a gold Dsquared2 'Fame' bow mini dress
 
-The third WWD Style Awards, at Regent Santa Monica Beach on 8 January, name Ralph Lauren red carpet visionary, Selena Gomez red carpet style icon and Michelle Pfeiffer visionary founder of the year; Wayman + Micah are stylists of the year and Tiffany & Co. jewellery brand of the year. Lupita Nyong'o will accept for Ralph Lauren and Anya Taylor-Joy for Tiffany; Emma Stone, Kelly Rowland and Colman Domingo are expected. The event precedes the 84th Golden Globes.
+WWD reports that Charli XCX was seen in New York on 17 December, ahead of the 19 December show, in Dsquared2's strapless 'Fame' mini, a metallic gold silk-wool jacquard with an oversized bow wrapped across the bodice, from the label's fall 2024 party collection. She wore it with a black faux-fur coat slipped off the shoulders, sheer black tights and a black velvet sack bag with silver sequins. Timothée Chalamet hosted the episode, the show's last of 2026.
 
-Image (link only): [Selena Gomez at the 83rd Golden Globes in a black Chanel gown with a white feathered wrap (public figure, link only)](https://wwd.com/wp-content/uploads/2026/11/GF1_2072.jpg)
+Image (link only): [WWD lead image: Charli XCX in the gold Dsquared2 bow mini and black fur coat in New York (public figure, link only)](https://wwd.com/wp-content/uploads/2026/12/wwd-charli-xcx-new-york-feature.jpg)
 
-Sources: [wwd.com](https://wwd.com/fashion-news/fashion-features/wwd-style-awards-2027-ralph-lauren-selena-gomez-1239504699/)
+Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/charli-xcx-dsquared2-bow-mini-dress-new-york-1239506734/), [www.thewrap.com](https://www.thewrap.com/creative-content/tv-shows/snl-timothee-chalamet-host-charli-xcx-musical-guest/), [x.com](https://x.com/xcxsource/status/2134432094994448719)
 
-Influence score: 5/10 · Engagement seen: not shown · Published: 2026-12-17
+Influence score: 5/10 · Engagement seen: fan posts only (low counts); WWD post 3 likes · Published: 2026-12-19
+
+### 11. Blake Lively takes suede Hermès out in December weather: a raspberry Birkin with a houndstooth coat in Tribeca
+
+Vogue notes Lively carried two suede Hermès bags in New York within a week: on 14 December in Tribeca, a dark raspberry suede Birkin with gold hardware, worn open, with a checked coat, a burgundy cable-knit slung over her shoulders and chunky brown lug-sole boots; days earlier a brown suede Kelly 28 with a long toffee Vince coat and Hermès hiking boots. Vogue links it to her habit of collecting unusual Birkins and Kellys, including a vintage fuchsia Doblis Birkin.
+
+Image (link only): [Vogue lead image: Blake Lively in a houndstooth coat and burgundy knit under an umbrella in New York (public figure, link only)](https://assets.vogue.com/photos/6b26c6928ad25c548ba692f0/16:9/w_1280,c_limit/2309912879)
+
+Sources: [www.vogue.com](https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19)
+
+Influence score: 4/10 · Engagement seen: not shown · Published: 2026-12-19
 
 ## Social trends (X/TikTok)
 
-No item cleared the bar tonight. The most-engaged fashion posts on X were older looks recirculating (Sabrina Carpenter at Dior's Dublin show, 29K likes; Amal Clooney's 11 Dec Gucci look) or fan chatter without a news angle; see TikTok search insights below.
+### 5. Update: A101's Birkin 25 sold out online and Hermès Turkey is looking into the sale; a quote attributed to A101's owner passes 860K views
+
+Serbestiyet reported late on 17 December (after our item that day) that A101 customer service said the bag was offered online only, in limited numbers, and sold out quickly; the product page shows 'Tükendi' (sold out). An official at Hermès' Nişantaşı boutique in Istanbul said staff had not known about the sale and that Hermès' Turkey unit is examining it. On 19 December the X account Boşuna Tıklama posted a quote attributed to A101 owner Turgut Aydın saying he knew nothing about the bag and pointing to a French perfume company partner; no news outlet was found carrying it (unverified social claim).
+
+**Why it matters for On-Model/PiktID:** Luxury surfacing in discount channels keeps the product photo as the main trust signal, and brands are now checking where their goods appear.
+
+![Reused from 17 Dec: A101 promo poster of the orange Hermès Birkin 25 (A101 on X)](images/2026/12-17/a101-hermes-birkin.jpg)
+
+[Full resolution](https://drive.google.com/file/d/1PjDTYvNX2Ch8WYwzEoKfR4YqU5AZjEeq/view?usp=drivesdk) · [original](https://pbs.twimg.com/media/HZrVaqpWAAALESw?format=jpg&name=orig)
+
+Sources: [serbestiyet.com](https://serbestiyet.com/featured/a101de-1-milyon-249-bin-tllik-birkin-canta-yok-satti-hermesin-turkiye-birimi-satisi-inceliyor-255972/), [x.com](https://x.com/bosunatiklama/status/2134253741515923643)
+
+Influence score: 6/10 · Engagement seen: Boşuna Tıklama post 859.9K views, 3.9K likes, 97 reposts, 121 replies. Sold-out and Hermès Turkey review verified (Serbestiyet); owner quote is an unverified social claim · Published: 2026-12-19 · Unverified social claim inside (see text)
 
 ## TikTok search insights
 
-Creator Search Insights is still not available on desktop for this account (no official banner in search results, only TikTok's AI summary). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**. Two new maker posts (hemming trousers, a DIY fashion fix) joined the sewing and ironing tips from earlier in the week.
+Not available tonight: tiktok.com did not load in the browser (the search page, TikTok Studio and the homepage all timed out, while X and news sites worked), so neither Creator Search Insights nor the TikTok Studio Inspiration stand-in could be checked. No screen-time limit screen was seen.
 
-- sartorial ironing tip ('clean your iron with paracetamol', menswear style advisor): 1.6M views, 135K likes
-- sewing result 'un buen resultado' (#coser #costura): 1.3M views, 29K likes
-- '36 billion' Rolex watch (#rolex #jamtangan): 935K views, 45K likes
-- red-sole shoes worn only twice (Vietnamese post): 792K views, 25K likes
-- shortening trousers while keeping the original hem (#costuracontabita): 768K views, 12K likes
-- DIY fashion fix ('we've all been in this situation', #diy #fashion): 373K views, 31K likes
+Content gaps: not available.
 
-Content gaps: not available without Creator Search Insights.
-
-**Gap On-Model content could fill:** practical garment-care and alteration posts keep trending; a short 'same garment, flat-lay to on-model' reveal fits that how-to, before/after format.
+**Gap On-Model content could fill:** with AI-model disclosure in the news, a short 'real garment, disclosed AI model' before/after (flat-lay to on-model, labelled) answers the question shoppers are now asking.
 
 ## Sources checked
 
-- x.com: signed in; home timeline; Top searches since 17-18 Dec: fashion (min 2,000 likes), wearing/outfit/red carpet/couture (min 5,000), AI fashion / virtual try-on / AI model(s) (min 30), fashion tech / AI photoshoot / AI campaign (min 100), Zara/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada/Gucci/Chanel/Dior/Louis Vuitton/Hermes (min 3,000), premiere/gala/awards + dress (min 3,000), fashion + brand/launch/store/CEO/acquisition (min 500)
-- tiktok.com: signed in; searches 'fashion news' and 'Creator Search Insights'; TikTok Studio Inspiration > Trending > Beauty & Style (no screen-time limit screen)
-- TikTok Creator Search Insights: not available (no official 'View' banner, only TikTok's AI summary); TikTok Studio Inspiration stand-in used
-- theinterline.com (homepage; one new piece, 18 Dec, Sander Ardinois on AI and operations)
-- wwd.com (business, technology), businessoffashion.com (homepage; articles paywalled), voguebusiness.com, vogue.com celebrity style, fashionunited.com (just-in), us.fashionnetwork.com (only job listings loaded), just-style.com, sourcingjournal.com, retaildive.com (apparel), modernretail.co, glossy.co, techcrunch.com (commerce), theverge.com (AI), hypebeast.com (fashion), retailgazette.co.uk, drapersonline.com (paywalled), axios.com
-- Verification: Yahoo Finance (Reuters/Bloomberg) and MLQ for Nike; Grazia and Daily Beast showed the viral Amal Clooney Gucci post was a 11 Dec look (left out)
-- Images: Drive reachable; no image qualified for storage tonight (all candidate images showed recognisable people or store exteriors), so no Drive day folder was created; 7 link-only images
-- Left out: Sabrina Carpenter at Dior pre-fall 2027 in Dublin (29K likes, but the show was covered 5-7 Dec), Amal Clooney in custom Gucci at the Vatican (Gucci post, look from 11 Dec), Anya Taylor-Joy custom Coach gown post (no news source found), Tapstitch $42m Series A (announced 9 Dec), Vogue celebrity posts without readable outfit detail (Zendaya, Queen Letizia, Kendall Jenner), Tom Sachs Nike lawsuit (filed in July)
-- Drive folder for today: none created (no stored images)
+- x.com: signed in; home timeline; Explore trending (Italy, no fashion trends); Top searches since 18-19 Dec: fashion (min 2,000 likes), wearing/outfit/red carpet/couture/gown (min 5,000), AI fashion / virtual try-on / AI model(s) (min 30), fashion tech / AI photoshoot / AI campaign / AI-generated fashion (min 100), Zara/Shein/Nike/Adidas/Uniqlo/LVMH/Kering/Prada/Gucci/Chanel/Dior/Louis Vuitton/Hermes (min 3,000), premiere/gala/awards + dress (min 3,000), fashion + brand/launch/store/CEO/acquisition/collab (min 500); follow-up searches on Asos AI models, Paris protests, Kith, Charli XCX
+- tiktok.com: not reachable tonight (search, TikTok Studio and the homepage all timed out in the browser), so no For You, searches or Studio Inspiration data
+- TikTok Creator Search Insights: could not be checked (TikTok did not load)
+- theinterline.com (homepage; nothing new since 18 Dec)
+- wwd.com (business, technology), businessoffashion.com (homepage), voguebusiness.com (page did not list stories), vogue.com celebrity style, fashionunited.com (news), just-style.com, retaildive.com (apparel), modernretail.co, glossy.co, theverge.com (AI), techcrunch.com (commerce; no new items listed), hypebeast.com (fashion), highsnobiety.com (no links loaded), retailgazette.co.uk, drapersonline.com (paywalled), sourcingjournal.com (via WWD), theguardian.com, fashionista.com, Turkish press (Serbestiyet, CNBC-e)
+- Verification: Reuters via Irish Times and FashionNetwork for the France protests; Serbestiyet for the A101 sell-out and Hermès Turkey review
+- Images: Drive reachable; 1 image stored (Drive + repo preview), 1 reused from 17 Dec, 7 link-only
+- Left out: Nike x Tekken 'King' collection (SNKRS release 18 Dec, announced 10 Dec), Lil Uzi Vert x Vans 'Pink Cosmos' (released 17 Dec), LISA at Bvlgari's Dubai gala (15 Dec), AIUTA Ultra Fidelity try-on (15 Dec), Avengers: Doomsday London premiere (7 Dec), Gap's 124 layoffs (WARN filing 10 Dec), Timothée Chalamet SNL looks (episode not yet aired at run time)
+- Drive folder for today: [12-20](https://drive.google.com/drive/folders/1tn8VjfIyzjvq4g-k8hHQBU6STiV0l4gW)
 
 ## Possible LinkedIn angles
 
-- Meta will turn AI-agent shopping chats into ad signals, and Muse already makes the ad images: who owns the product image when the platform makes the creative?
-- Nike is freezing hiring and travel: when budgets freeze, a photoshoot is one of the first costs to be questioned.
-- An ex-H&M AI chief says the value isn't in bolting AI onto old workflows; for product imagery, that means rethinking the shoot, not speeding up retouching.
+- Asos and the disclosure question: the issue isn't AI models, it's undisclosed ones; labelled, consented models plus the real garment shot is the line to hold.
+- 'Only the bear is real': a viral Muse 2 guide fakes the person, the sweater and the room; in fashion the one thing you can't fake is the product.
+- Boarded-up flagships and stranded parcels in peak week: when the store and the delivery fail, the product page has to do the selling.
