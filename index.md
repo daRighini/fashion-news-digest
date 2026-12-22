@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-22](digests/2026/2026-12-22.md) – Nike ends Kevin Durant's 'lifetime' deal with immediate effect after 19 years, reportedly over his stake in a youth league that rivals Nike's EYBL · [Drive images](https://drive.google.com/drive/folders/1zl4fBcb40K8OSUfm6NhQvzwBqcm6Z1C2)
 - [2026-12-21](digests/2026/2026-12-21.md) – Google Chrome pilots a built-in 'Try it on' button: right-click a product photo on six retailer sites and see a generated image of yourself wearing it · [Drive images](https://drive.google.com/drive/folders/1YN1nF0DPbg5oFNZ_kvt73-LG0sRxHhXv)
 - [2026-12-20](digests/2026/2026-12-20.md) – Guardian investigation: Asos shows some AI-generated models without telling shoppers, as top modelling agencies push for mandatory disclosure · [Drive images](https://drive.google.com/drive/folders/1tn8VjfIyzjvq4g-k8hHQBU6STiV0l4gW)
 - [2026-12-19](digests/2026/2026-12-19.md) – Update: Nike freezes hiring for the rest of its fiscal year and cuts corporate travel; shares touch their lowest level since 2013 · no Drive images tonight

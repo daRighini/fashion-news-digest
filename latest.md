@@ -1,154 +1,168 @@
-# Fashion news digest – 21 December 2026
+# Fashion news digest – 22 December 2026
 
-_10 items, 2 of them fashion tech & AI (Chrome's built-in try-on pilot, the Asos AI-model story spreading). X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 1 image stored on Drive, 2 link-only. A thin Sunday-night window: four items from 18-19 Dec missed by earlier runs are included and labelled._
+_11 items, 3 of them fashion tech & AI (Amazon opening its catalogue to an outside agent, shoppers still wary of agentic buying, an executive AI-mandate report). X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 2 images stored on Drive, 4 link-only. No social-only story made the cut tonight; the X conversation was dominated by Nike and Kevin Durant._
 
 ## Top of the night
 
-1. Google Chrome pilots a right-click 'Try it on' that puts the shopper into retailers' product photos (Nordstrom, Madewell, Arc'teryx and more).
-2. Paris' BHV Marais heads for liquidation after the last bid is rejected; ruling on 11 January, about 660 jobs at risk.
-3. US trade court orders IEEPA tariff refunds for importers that never sued; could exceed $30bn.
+1. Nike ends Kevin Durant's lifetime deal effective immediately, reportedly over his stake in a youth league rivalling Nike's EYBL.
+2. Kering writes down its 30% Valentino stake by about €1.2bn, to roughly €500m.
+3. H&M exits Syre and cancels its $600m recycled-polyester offtake.
 
 ## Fashion tech & AI
 
-### 1. Google Chrome pilots a built-in 'Try it on' button: right-click a product photo on six retailer sites and see a generated image of yourself wearing it
+### 4. Amazon lets a third-party AI agent, Instinct, browse its catalogue through its Shopping MCP, but sends shoppers to Alexa to buy
 
-Chrome's Parisa Tabriz announced on X that Chrome is testing an integrated virtual try-on with pilot partners Rent the Runway, Bonobos, Madewell, Nordstrom, Princess Polly and Arc'teryx. Shoppers right-click a product image, choose 'Try it on', upload a full-body photo once and get a generated picture of themselves in the item; Google's help page says the AI replaces the model in the product photo with the user. The feature needs a signed-in adult account (18+), is not yet in all regions, stores the photo in the user's Google Account and, per Google, does not use it for ads. Tabriz says Google wants feedback before deciding whether to widen the pilot.
+Amazon signed a deal with Instinct so the agent can make personalised recommendations from Amazon's listings for US users via iMessage and RCS, using Amazon's Shopping Model Context Protocol and without logging in. When it is time to check out, Instinct hands the conversation to Alexa for Shopping on Amazon's site or app. TechCrunch calls it the first agent Amazon has let into its catalogue after months of blocking others, including Meta's Muse, which it blocked in September.
 
-**Why it matters for On-Model/PiktID:** Try-on is moving into the browser itself, on top of retailers' own product photos: the quality and consistency of the on-model PDP image becomes the base layer Google's AI works from, and brands that don't control that imagery will see Google's version instead.
+**Why it matters for On-Model/PiktID:** Agents are starting to read retailers' catalogues directly: the product image and data a brand feeds into Amazon or its own store is what an agent will show, so consistent on-model imagery per SKU becomes agent-ready content.
 
-Sources: [x.com](https://x.com/laparisa/status/2134107335425679738), [support.google.com](https://support.google.com/chrome/answer/18507944), [agihunt.info](https://agihunt.info/en/p/1a28c0eecdf8bedb9c64cba1022)
+Sources: [techcrunch.com](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/), [www.theverge.com](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)
 
-Influence score: 8/10 · Engagement seen: X views 4,241; X likes 57; reposts 6; replies 9; bookmarks 7; primary-source post by Chrome executive; also picked up by AGI Hunt · Published: 2026-12-19 · Published 19 Dec and missed by the previous two runs.
+Influence score: 7/10 · Engagement seen: Covered by TechCrunch, The Verge, BoF · Published: 2026-12-21 · Lead image is an Amazon lifestyle/product-UI shot; not stored (no apparel focus).
 
-### 4. Update: the Asos AI-model story goes international over the weekend, from Digital Trends to Indian and Ukrainian outlets, with 'AI fatigue' replies on X
+### 5. Holiday 2026 check: shoppers use AI to research shoes and compare prices, but few let an agent buy for them
 
-The Guardian's finding that Asos shows some AI-generated models without labelling them was re-reported over the weekend by Digital Trends, Hindi daily Amar Ujala, Ukraine's UNN and Fashion Times, and shared on Reddit's r/technology. Digital Trends repeats the insider account that Asos photographs people in fitted suits, places garments on them and generates the model with AI. No new statement from Asos or regulators was found; the agencies' call for mandatory labels remains the open question.
+Footwear News talked to Aptos' Nikki Baird, who sees shoppers asking AI for brand ideas and then switching to retailer sites; she says card companies report agents fail more than half the time to complete a transaction, and retailers worry about returns and 'I didn't buy that' disputes. PwC's Mike Ross sees clear growth in AI for discovery and budgeting but slower uptake of buying through AI. Baird expects AI to help most with fit, by summarising shopper feedback into sharper size advice. It echoes a YouGov poll for Paxon (16 Dec): 78% of UK online shoppers are unlikely to let an AI agent buy for them in the next year.
 
-**Why it matters for On-Model/PiktID:** The disclosure question is now a consumer-facing story in several markets; brands using AI models will be asked whether they label them, so 'disclosed, consented models on real garments' is a sales argument, not just compliance.
+**Why it matters for On-Model/PiktID:** If AI is mostly a discovery layer for now, what wins is the image the assistant shows and the fit signal behind it: clear on-model shots across sizes are the asset that converts after the hand-off to the retailer site.
 
-Sources: [www.digitaltrends.com](https://www.digitaltrends.com/computing/shoppers-are-buying-clothes-modelled-by-people-who-do-not-exist-as-online-retailers-run-to-cut-production-costs/), [x.com](https://x.com/AmarUjalaNews/status/2134802073044869424), [unn.ua](https://unn.ua/en/news/modeling-agencies-urge-brands-to-disclose-the-use-of-ai-generated-models), [www.fashiontimes.co.uk](https://www.fashiontimes.co.uk/asos-ai-generated-models-fashion-transparency-1770103), [x.com](https://x.com/shiningserpent_/status/2134833391237554656)
+Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/holiday-ai-research-price-comparisons-shopping-agents-1239504905/), [www.just-style.com](https://www.just-style.com/news/uk-shoppers-ai-trust-convenience/)
 
-Influence score: 6/10 · Engagement seen: X posts seen 9; many low-count reposts of the story on X (largest seen: Amar Ujala, 1 like); one 'already getting AI fatigue' post with 10 likes · Published: 2026-12-20
+Influence score: 6/10 · Engagement seen: Covered by Footwear News (WWD); Just Style for the YouGov poll · Published: 2026-12-21 · Lead image is an Adobe stock photo; not stored.
+
+### 6. Future Fashion Assembly and PDS Ventures report: executives see design and product development as AI's biggest opportunity for 2027, but lack skills, data and trust
+
+A briefing by Sofia Strazzanti's Future Fashion Assembly with PDS Ventures polled fashion executives: 36% see the biggest AI opportunity in design and product development, 31% in team productivity and skills, 22% in sourcing and order management. 81% say building internal AI skills would help most in 2027; budget was one of the least cited blockers, behind skills, time, data and trust. It recommends judging vendors on five criteria including fashion-specific reasoning and genuinely proprietary data.
+
+**Why it matters for On-Model/PiktID:** Buyers are being told to pick fashion-specific AI vendors with their own data, not general tools: a useful framing for On-Model's pitch against generic image generators.
+
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/fashion-executives-need-to-set-a-practical-ai-mandate-1239506869/)
+
+Influence score: 6/10 · Engagement seen: Covered by Sourcing Journal (WWD) · Published: 2026-12-21 · Lead image is a Getty stock photo; not stored.
 
 ## E-commerce & retail business
 
-### 2. Paris department store BHV Marais heads for liquidation after a court rejects the last takeover bid; ruling due 11 January, about 660 jobs at risk
+### 3. H&M walks away from Syre, selling its stake and cancelling a $600m deal to buy the recycler's textile-to-textile polyester
 
-On 18 December the Paris commercial court did not accept Cédric Meston's offer, the only bid still standing, saying it did not meet the required conditions; unions and the works-council lawyer say the store lacks the cash to keep trading while waiting for another buyer, and franceinfo reports it is heading for liquidation with a decision on 11 January 2027. BHV's president Karl-Stéphane Cottendin called it 'an immense waste' and says the store stays open until 11 January. BHV has been in receivership since 2 November after e-commerce pressure and the controversial Shein corner; the same week 29 brands filed a complaint over unpaid sales proceeds.
+H&M told staff on Monday it is selling its stake in Syre Impact and ending the seven-year offtake agreement, citing differing views on strategy (first reported by Dagens industri; Syre CEO Tim King confirmed to Bloomberg that the supply deal ends entirely). H&M co-founded Syre with Vargas in 2024; its commitment was about two-thirds of the roughly $900m in offtake Syre said it had in June. TPG Rise Climate and other investors have increased their holdings, and Syre, which also works with Nike, Target, Gap and Houdini, is talking to new partners while it reconsiders its planned 150,000-tonne plant in Vietnam.
 
-**Why it matters for On-Model/PiktID:** A 170-year-old Paris store falling after its Shein tie-up is a sharp reminder that physical wholesale is shrinking for mid-market brands, pushing more of their selling onto their own product pages.
+![Bales of discarded clothing used as Syre feedstock (Chanel Productions / courtesy of Syre, via Sourcing Journal)](images/2026/12-22/hm-exits-syre-textile-waste.jpg)
 
-Sources: [www.franceinfo.fr](https://www.franceinfo.fr/economie/commerce/bhv-en-redressement-judiciaire-l-offre-de-reprise-de-cedric-meston-jugee-irrecevable-le-delibere-sera-rendu-le-11-janvier_8335719.html), [www.francemag.fr](https://www.francemag.fr/article/4461/bhv-place-liquidation-judiciaire-quelque-660-emplois-menaces), [luxe.net](https://luxe.net/bhv-liquidation-judiciaire/), [entrevue.fr](https://entrevue.fr/en/economie/bhv-paris-la-liquidation-judiciaire-se-profile-pres-de-660-salaries-menaces/)
+_Bales of discarded clothing used as Syre feedstock (Chanel Productions / courtesy of Syre, via Sourcing Journal)_ · [Full resolution](https://drive.google.com/file/d/1P4YXRgSpr4HDeiJQZY1u3PEwQKUOXtYZ/view?usp=drivesdk)
 
-Influence score: 7/10 · Engagement seen: covered by franceinfo, Ouest-France, Epoch Times FR, Luxe.net, Entrevue; no social counts captured · Published: 2026-12-18 · Hearing on 18 Dec; missed by previous runs. Some outlets wrote that liquidation was already ordered; franceinfo (on site) says the ruling comes on 11 Jan.
+Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/hm-syre-recycled-polyester-offtake-exit-1239509122/)
 
-### 3. US trade court orders tariff refunds for importers that never sued, a ruling that could return more than $30bn; a senator presses Nike, Gap and others not to spend refunds on bonuses
+Influence score: 8/10 · Engagement seen: Covered by Sourcing Journal/WWD, BoF, Dagens industri, Bloomberg · Published: 2026-12-21
 
-Judge Richard Eaton of the Court of International Trade ruled on 18 December that importers who paid the voided IEEPA tariffs but did not file their own lawsuits must also be refunded, including entries liquidated more than 80 days ago; Customs must open its CAPE refund system to class claims within 60 days, and the judge said he will not stay the order if the government appeals. Sourcing Journal says the decision could unlock refunds above $30bn; about $138bn of the $166bn collected has already been returned. Separately, Senator Ed Markey wrote to the 11 companies with the largest refunds, including Nike, Gap Inc., Amazon and Walmart, asking that the money not pad executive pay.
+### 9. Super Saturday lifts US mall traffic about 22% week on week, but footfall still trails last year; UK footfall dampened by rain
 
-**Why it matters for On-Model/PiktID:** Smaller apparel and footwear importers may get cash back in Q1 2027, money that can fund delayed content and e-commerce projects.
+Preliminary MRI Software data reported by WWD show mall foot traffic up an average of 21.7% over the weekend, helped by good weather and 40-60% discounts, though below last year's level. The NRF had projected a record 173.8 million US shoppers for the last Saturday before Christmas. Shoppers are expected to spend more but buy fewer items; in the UK, Drapers reports Super Saturday footfall was dampened by wet weather.
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/trade/trade-court-cit-trump-tariff-refunds-class-action-suit-1239506433/), [www.retaildive.com](https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/)
+Sources: [wwd.com](https://wwd.com/business-news/retail/super-saturday-shopper-traffic-surge-mri-software-1239508045/), [www.drapersonline.com](https://www.drapersonline.com/news/super-saturday-footfall-dampened-by-wet-weather)
 
-Influence score: 6/10 · Engagement seen: Sourcing Journal/WWD and Retail Dive coverage; no social counts captured · Published: 2026-12-18 · Ruling on 18 Dec; missed by previous runs.
-
-### 8. Update: Veronica Beard tells customers their names, emails and order details were exposed in the Yotpo reviews-platform breach
-
-Veronica Beard emailed shoppers on Saturday that Yotpo, which runs reviews on its site, told it on 10 December that an unauthorised party had accessed Yotpo data including some Veronica Beard customer information. Depending on what customers shared, that may include name, email and order number, date and product; payment details and passwords were not involved and the brand's own site and checkout were not accessed. It warns of targeted phishing that cites real orders. It joins Ann Summers, Liverpool FC and Wimbledon among retailers named in the breach.
-
-**Why it matters for On-Model/PiktID:** Every plug-in on a product page (reviews, try-on, imagery tools) is now a data-risk question in vendor reviews; privacy-by-design is a buying criterion.
-
-Sources: [wwd.com](https://wwd.com/fashion-news/fashion-scoops/veronica-beard-alerts-customers-data-security-incident-yotpo-service-provider-1239506825/)
-
-Influence score: 5/10 · Engagement seen: WWD report; no social counts captured · Published: 2026-12-19
-
-### 9. Three fires in five days kill four garment workers in India, putting factory fire safety back under scrutiny
-
-Sourcing Journal's weekly labour round-up reports an electrical fire on 11 December at a Pratibha Syntex unit in Madhya Pradesh's Dhar district that killed two workers, and a 13 December fire at an unlicensed three-storey hosiery and innerwear unit in Madhyamgram, West Bengal, operating without fire-safety clearance, where a worker was trapped by smoke with no second exit; police have registered a case against the management. Local reports point to short circuits and large stocks of fabric and dyes in both cases.
-
-Sources: [wwd.com](https://wwd.com/sourcing-journal/sustainability/on-the-line-factory-fires-india-mas-holdings-closures-1239506265/)
-
-Influence score: 4/10 · Engagement seen: Sourcing Journal/WWD; no social counts captured · Published: 2026-12-18 · Published 18 Dec; missed by previous runs. Sourcing/labour story filed under business.
+Influence score: 5/10 · Engagement seen: Covered by WWD, Drapers, Retail Dive (NRF projection) · Published: 2026-12-21 · Drapers article paywalled; only its headline was read.
 
 ## Brands, launches & deals
 
-### 7. Palace and Oakley tease a second snow collection: a camo puffer and pants with Oakley's Ellipse logo across the back
+### 1. Nike ends Kevin Durant's 'lifetime' deal with immediate effect after 19 years, reportedly over his stake in a youth league that rivals Nike's EYBL
 
-Palace Skateboards and Oakley previewed their return to the slopes with a single image: a puffer with an olive hood and shoulder panel over rust, tan and brown camouflage, Oakley's white Ellipse across the back and the Palace wordmark below, worn with blue mirrored goggles. Hypebeast says the matching snow pants flip the colours (mostly olive with a camo knee patch); no release date or prices were given. Their first snowboarding collection came out in 2024.
+Nike told Footwear News that Durant 'is no longer a Nike athlete, effective immediately', thanking him and wishing him well. ESPN's Shams Charania reported the reason as a contract breach: Durant's investment in the Futures Basketball League, an under-18 circuit launching in spring 2027 that competes with Nike's Elite Youth Basketball League. LeBron James is also an investor but stays with Nike (his spokesman says 'nothing has changed'), with ESPN reporting talks on his stake. Durant, who signed with Nike as a rookie in 2007, had 19 signature shoes and a lifetime deal since 2023; in a statement via Boardroom he said he was 'shocked and saddened'. Sportico puts his 2026-27 endorsement income at $50m.
 
-**Why it matters for On-Model/PiktID:** Streetwear-meets-technical outerwear drops sell on back and detail views of logos and colour blocking, exactly the shots brands need consistently for every colourway.
+**Why it matters for On-Model/PiktID:** Nike's biggest athlete split in years lands days after an 11% revenue drop and a hiring freeze: expect the KD line's sell-through, a new sneaker free agent and athlete-brand content to dominate sportswear attention into January.
 
-![Palace x Oakley camo puffer seen from behind on a snowy slope, hood up and goggles on, face not visible (Hypebeast teaser image; original AVIF on Drive)](images/2026/12-21/palace-oakley-snow-teaser.jpg)
+Image (link only): [Kevin Durant (WWD/Footwear News lead image, Alex Slitz/Getty Images; public figure, link only)](https://wwd.com/wp-content/uploads/2026/12/nike-ends-kevin-durant-partnership-001.jpg)
 
-[Full resolution](https://drive.google.com/file/d/1NYXTo48Wb4zDP0oXhIVqS4MnrIvXuqwI/view?usp=drivesdk) · [original](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fpalace-oakley-camo-snow-tw.jpg?cbr=1&q=100)
+Sources: [wwd.com](https://wwd.com/footwear-news/sneaker-news/nike-ends-kevin-durant-partnership-1239509143/), [www.sportico.com](https://www.sportico.com/business/sponsorship/2026/nike-ends-relationship-kevin-durant-1234961294/), [x.com](https://x.com/ShamsCharania/status/2135135302440353792), [x.com](https://x.com/ShamsCharania/status/2135188316995612991), [x.com](https://x.com/BleacherReport/status/2135134377793273960), [x.com](https://x.com/TheSteinLine/status/2135202548370018656)
 
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser)
+Influence score: 9/10 · Engagement seen: X shams reason post likes 29,294; X shams reason post reposts 5,534; X shams reason post replies 1,209; X bleacher report likes 4,252; X shams espn story likes 2,493; top story on X fashion/sport searches overnight; Durant statement via Boardroom spread within the hour · Published: 2026-12-21
 
-Influence score: 5/10 · Engagement seen: Hypebeast feature; no social counts captured · Published: 2026-12-20
+### 2. Kering writes down its 30% Valentino stake by about €1.2bn, valuing it near €500m against the €1.7bn it paid in 2023
+
+Kering said on Monday that after reassessing Valentino's trajectory it will book a non-cash impairment of about €1.2bn in its 2026 accounts; Vogue Business says that puts the stake at €500m. Kering stresses there is no cash or dividend impact, and it will also review the put options on the remaining 70%, exercisable in 2028 and 2029, with the effect shown in full-year results on 10 February 2027. Valentino's 2025 revenue fell 15% to €1.12bn with a €103m loss, and the house denied rumours about Alessandro Michele's departure last week; Vogue Business notes Kering shares are down 50% this year.
+
+**Why it matters for On-Model/PiktID:** A writedown this size signals luxury owners are cutting costs and resetting valuations, which usually means tighter content budgets and more pressure to produce product imagery cheaply in 2027.
+
+Image (link only): [Valentino pre-fall 2027 look: pink beret, fuzzy pink cardigan over a coral ribbed shirt, pale grey pleated trousers, snakeskin slippers (courtesy of Valentino via WWD; model recognisable, link only)](https://wwd.com/wp-content/uploads/2026/12/VALENTINO_PRE-FALL_27_LOOK_063.jpg)
+
+Sources: [wwd.com](https://wwd.com/fashion-news/fashion-features/kering-updates-valuation-valentino-investment-1239507676/), [www.vogue.com](https://www.vogue.com/article/kering-cuts-the-valuation-of-its-valentino-stake)
+
+Influence score: 8/10 · Engagement seen: Covered by WWD, Vogue Business, BoF (front page) · Published: 2026-12-21
+
+### 7. On signs a 14,400 sq ft flagship lease at 767 Fifth Avenue, in the former temporary Dior space, and drops a Year of the Goat capsule
+
+An On spokesperson confirmed to Footwear News a lease at the base of New York's GM Building, with 160 feet of wraparound glass and 38-foot ceilings, in the space that housed a temporary Dior boutique; it will be On's fourth NYC store and the brand now has 23 US locations. Q3 sales rose 17.2% to CHF931.4m, with apparel up 38.7%. Separately, On released a limited Lunar New Year 'Year of the Goat' collection: the Cloudmonster 3 Hyper, Cloud X 5 and Cloudtilt Moon in festive colours, plus apparel carrying a golden-ratio goat emblem.
+
+![On Year of the Goat campaign: runner's legs in black shorts, burgundy socks and a cream/burgundy On trainer (via Hypebeast; no face visible; CDN serves AVIF)](images/2026/12-22/on-year-of-the-goat-capsule.jpg)
+
+_On Year of the Goat campaign: runner's legs in black shorts, burgundy socks and a cream/burgundy On trainer (via Hypebeast; no face visible; CDN serves AVIF)_ · [Full resolution](https://drive.google.com/file/d/1Qr8jtirDtpTVrwRm2oi5nqiHDXIs4CVu/view?usp=drivesdk)
+
+Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/on-running-fifth-avenue-flagship-store-lease-details-1239508955/), [hypebeast.com](https://hypebeast.com/2026/12/on-year-of-the-goat-lunar-new-year-limited-collection-campaign-release-info)
+
+Influence score: 6/10 · Engagement seen: Covered by Footwear News (WWD), Hypebeast · Published: 2026-12-21
+
+### 10. Citizens of Humanity Group hires Tim Yang and Tony Lee as menswear designers and plans an Agolde store in New York and a Citizens store in LA for 2027
+
+The LA denim group behind Citizens of Humanity and Agolde named Tim Yang and Tony Lee to lead menswear, BoF reports, and will open an Agolde store in New York and a Citizens of Humanity store in Los Angeles in 2027.
+
+Sources: [www.businessoffashion.com](https://www.businessoffashion.com/news/retail/citizens-of-humanity-group-appoints-menswear-designers/)
+
+Influence score: 4/10 · Engagement seen: Covered by BoF · Published: 2026-12-21 · BoF article body paywalled; facts from BoF's standfirst and caption.
+
+### 11. The North Face Purple Label's SS27 'Mountain Ivy' lookbook pairs a red collarless down jacket with knee-length denim shorts
+
+nanamica's Purple Label shows 14 men's looks inspired by Berkeley's outdoor culture: a rolled-sleeve red puffer over a denim shirt with dark denim shorts and boat shoes, a navy 65/35 Mountain Parka over a grey hoodie, and a blue Stroll Coat over a checked shirt. Japanese prices put the down jacket and parka at ¥49,500 each and the denim shorts at ¥26,400; no release date yet.
+
+Image (link only): [Lookbook image: blue Stroll Coat over a checked shirt (via Hypebeast; model recognisable, link only)](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fthe-north-face-purple-label-ss27-mountain-ivy-collection-lookbook-blue-stroll-coat-tw.jpg?cbr=1&q=90)
+
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/the-north-face-purple-label-ss27-mountain-ivy-collection-lookbook)
+
+Influence score: 4/10 · Engagement seen: Covered by Hypebeast · Published: 2026-12-21
 
 ## Celebrity & red carpet
 
-### 5. Anya Taylor-Joy goes sheer in Schiaparelli spring 2027 for the SNL after-party in New York
+### 8. Kylie Jenner wraps her New York week in a black satin bateau-neck minidress with a cascading asymmetric hem and near-sheer pumps
 
-After the last SNL episode of 2026, Anya Taylor-Joy arrived at the after-party in a sheer black Schiaparelli spring 2027 dress with a mock turtleneck, hourglass boning in solid black and a curved basque waist with a narrow plunging U cut-out, running into a pencil skirt. WWD notes a black quilted mini bag with a gold clasp, peep-toe pumps, soft winged liner and pink lip. The look closes a month of naked-dressing for her Dune: Part Three press run and went round X and TikTok (InStyle's post, fan clips).
+Leaving her hotel on Saturday night, Kylie Jenner wore a black satin minidress with a bateau neckline and an asymmetric hem that falls in a waterfall over one thigh, with low-denier black tights and black pumps that turn slightly translucent in the light. Vogue frames it as a defence of the miniskirt after Prada's spring 2027 push for midis. It follows her 'sexy spy' Gucci leather trench dress for Timothée Chalamet's SNL after-parties, covered yesterday.
 
-Image (link only): [Anya Taylor-Joy arriving at an SNL after-party in New York in the sheer Schiaparelli dress (WWD lead image, GC Images; public figure, link only)](https://wwd.com/wp-content/uploads/2026/12/Anya-Taylor-Joy-Schiaparelli-New-York-City.jpg?crop=0px%2C104px%2C1219px%2C681px&resize=1000%2C563)
+Image (link only): [Kylie Jenner in the black satin bateau-neck minidress in New York (Vogue lead image, Backgrid; public figure, link only)](https://assets.vogue.com/photos/6b296667f29406a3dc7e11a6/16:9/w_1280,c_limit/BGUS_3765170_006.jpg)
 
-Sources: [wwd.com](https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-schiaparelli-mini-dress-saturday-night-live-1239507213/), [x.com](https://x.com/InStyle/status/2134793514084966448), [x.com](https://x.com/axlrose995/status/2134599551730557077)
+Sources: [www.vogue.com](https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21)
 
-Influence score: 6/10 · Engagement seen: InStyle X likes 23; InStyle X bookmarks 20; fan clip @axlrose995: 2.9K likes; TikTok search 'fashion news': 'Anya's NYC Dune fashion spree' 2,893 likes (8h) · Published: 2026-12-20
-
-### 6. Kylie Jenner does all-black leather 'sexy spy' dressing for Timothée Chalamet's SNL after-parties
-
-Kylie Jenner joined host Timothée Chalamet at two after-parties following Saturday's SNL holiday episode, in a plunging black leather jacket with matching leather gloves and an all-black look, hair down and middle-parted; she captioned her Instagram Story 'I feel like a sexy spy tonight'. Vogue frames the night as the couple's coordinated date-night dressing, with friend Stassie Karanikolaou also along. No designer credits were given in the sources checked.
-
-Image (link only): [Timothée Chalamet and Kylie Jenner leaving the SNL after-parties in New York (Vogue lead image, Backgrid; public figures, link only)](https://assets.vogue.com/photos/6b27f5bd11eaab92a7e6682c/16:9/w_1280,c_limit/BGUS_3764772_003.jpg)
-
-Sources: [www.yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-dresses-sexy-spy-144039515.html), [www.vogue.com](https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12), [www.tmz.com](https://www.tmz.com/photos/2026/12/20/kylie-jenner-and-timothee-chalamet-head-to-snl-afterparties/)
-
-Influence score: 5/10 · Engagement seen: covered by Us Weekly (via Yahoo), Vogue, TMZ, AOL, Fashion Times; no social counts captured · Published: 2026-12-20
-
-## Social trends (X/TikTok)
-
-### 10. TikTok creator accuses fast-fashion label Supermade of selling a Yaku Stapleton SS27 piece before the designer could produce it; the post is trending in Beauty & Style
-
-A post trending in TikTok Studio's Beauty & Style inspiration feed accuses 'Supermade' of copying a Yaku Stapleton piece unveiled at the designer's SS27 show around 21 September and selling it within about a month, before Stapleton had produced it. It drew 385K views and 74K likes, a high like rate that signals strong agreement. Not confirmed by any news source or by either brand.
-
-Sources: [www.tiktok.com](https://www.tiktok.com/tiktokstudio/inspiration)
-
-Influence score: 4/10 · Engagement seen: TikTok views 385,000; TikTok likes 74,000 · Unverified social claim
+Influence score: 5/10 · Engagement seen: Covered by Vogue (celebrity style) · Published: 2026-12-21
 
 ## TikTok search insights
 
-Creator Search Insights did not appear for the signed-in account (no official banner in search; TikTok Studio Inspiration still shows only Trending / Recommended / My inspiration). Stand-in below: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**.
+Creator Search Insights was not available for the signed-in account (no 'View' banner, no sidebar entry, nothing in TikTok Studio). Stand-in: **trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords**.
 
 | Trending post | Views / likes |
 |---|---|
-| DIY fix for a baggy crotch (#fashion #diy) | 1.8M views, 212K likes |
-| sartorial ironing tip ('clean your iron with paracetamol', menswear style advisor) | 1.7M views, 142K likes |
-| '36 billion' Rolex watch (#rolex #jamtangan #watch) | 977K views, 47K likes |
-| red-sole shoes worn only twice (Vietnamese post) | 842K views, 26K likes |
-| heirloom earrings remade into matching sets (#jewelry #heirloom) | 597K views, 59K likes |
-| western workwear outfit for sub-zero days (#westernfashion) | 413K views, 20K likes |
-| Supermade vs Yaku Stapleton copy accusation (#fashion) | 385K views, 74K likes |
+| DIY fix for a baggy crotch (#fashion #diy) | 1.9M views, 228K likes |
+| 'Safe to say we've all been in this situation' clothing fix (#diy #fashion) | 458K views, 40K likes |
+| red-sole shoes bought for 20M VND, worn twice (Vietnamese post) | 846K views, 27K likes |
+| '36 billion' Rolex watch (#rolex #jamtangan) | 998K views, 49K likes |
+| heirloom earrings remade into matching sets (#jewelry #heirloom) | 606K views, 60K likes |
+| western workwear outfit for sub-zero days (#westernfashion) | 443K views, 21K likes |
+| Supermade vs Yaku Stapleton copy accusation (#fashion) | 400K views, 78K likes |
+| small eyewear brand answers 'not good enough' criticism (#productdesign #eyewear) | 390K views, 14K likes |
+| sneaker sole replacement repair (Russian, #ремонтобуви) | 389K views, 8.7K likes |
 
 Content gaps: not available (CSI not available).
 
-**Gap On-Model content could fill:** fit and construction posts (the baggy-crotch fix, ironing tips) win huge saves; a short 'same garment, fit shown on three body types' clip made from one flat-lay would ride that format.
+**Gap On-Model content could fill:** fixes and fit posts keep topping the fashion slice (baggy-crotch fix, clothing repairs, sole swaps); a short 'how this fits on different bodies' clip generated from one flat-lay would sit in that format.
 
 ## Sources checked
 
-- x.com: signed in; home timeline (For you); Explore trending (Italy, no fashion trends) and Today's news; Top and Latest searches: fashion news, AI fashion, virtual try-on, fashion week, red carpet, AI models fashion, fashion tech; follow-ups on the Chrome try-on post and the Dior Lady Dior post (campaign already covered on 12 Dec, not repeated)
-- tiktok.com: signed in; search 'fashion news' (videos tab returned few results); TikTok Studio Inspiration > Trending > Beauty & Style read; no screen-time limit screen; red-carpet posts seen on X from 'TZMMEDIAA' were parody (fictional MTV carpet) and were ignored
-- TikTok Creator Search Insights: not found (search for 'Creator Search Insights' showed only TikTok's AI summary, no official 'View' banner; Studio Inspiration still only Trending / Recommended / My inspiration); stand-in used
-- theinterline.com (homepage; nothing new since 18 Dec)
-- businessoffashion.com (latest; nothing new since 18 Dec), voguebusiness.com (page did not list stories), wwd.com (homepage, celebrity), sourcingjournal.com (via WWD), drapersonline.com (paywalled), just-style.com, retaildive.com, modernretail.co, techcrunch.com (commerce; nothing new), theverge.com, hypebeast.com, highsnobiety.com (no links loaded), vogue.com (celebrity style; paywalled text), fashionunited.com (page did not list stories), franceinfo.fr, digitaltrends.com, Fashion TLDR week in review, Digital Fashion Academy week 51
-- Images: Drive reachable; 1 image stored (Drive + repo preview), 2 link-only (public figures)
-- Left out: Dior Lady Dior 2027 campaign with Rihanna re-posted by Dior (150K views; launched in November, covered 12 Dec), Inditex passing LVMH (covered 17 Dec), Valentino/Michele denial (covered 17 Dec), Lemme sold to The Quality Group (supplements, not fashion), WSJ on Chinese brands abroad (15 Dec), Muse Video 2 'lookbook ad' posts (low reach)
-- Drive folder for today: [12-21](https://drive.google.com/drive/folders/1YN1nF0DPbg5oFNZ_kvt73-LG0sRxHhXv)
+- x.com: signed in; home timeline (Following-style feed: YSL Spring 27 campaign, McQueen SS27 pre-collection, WWD, Gucci, D&G posts); Explore trending (Italy, no fashion trends); Top and Latest searches: fashion news, AI fashion, virtual try-on, fashion week, red carpet, fashion tech, AI models fashion; follow-up searches on Nike/Kevin Durant
+- tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'red carpet outfit', 'AI fashion' (results mostly older than the window; a 'fashion news' recap on the Asos AI-model story already covered); For You feed loaded but captions not readable; TikTok Studio Inspiration > Trending > Beauty & Style read; no screen-time limit screen
+- TikTok Creator Search Insights: not found (search shows only TikTok's AI summary, no official 'View' banner; sidebar has no entry; Studio Inspiration still only Trending / Recommended / My inspiration); stand-in used. Note: some trending hair posts now carry the #creatorsearchinsights hashtag
+- theinterline.com (homepage; newest piece 21 Dec on microplastics, no news item)
+- businessoffashion.com (latest), wwd.com (homepage), sourcingjournal.com (via WWD), footwear news (via WWD), just-style.com, retaildive.com, modernretail.co, drapersonline.com (headlines; articles paywalled), techcrunch.com (commerce), theverge.com, hypebeast.com, vogue.com (celebrity style), voguebusiness.com (via vogue.com), sportico.com; highsnobiety.com and fashionunited.com pages did not list stories; WebFetch refused WWD links, so articles were read in the browser
+- Images: Drive reachable; 2 images stored (Drive + repo preview), 4 link-only (2 public figures, 2 recognisable models); 3 stock/UI lead images skipped
+- Left out: Nike Q2 results and hiring freeze (covered 18-19 Dec), Chrome 'Try it on' (21 Dec), Asos AI models (20-21 Dec), Tom Sachs/Nike lawsuit (17 Dec), Muse Video 2 AI lookbook-ad posts on X (covered 20 Dec), Rosé at LACMA (November event re-posted), Max Mara pre-fall review (16 Dec), TaylorMade sale (golf equipment), Vogue's Margot Robbie wedge piece (text did not load)
+- Drive folder for today: [12-22](https://drive.google.com/drive/folders/1zl4fBcb40K8OSUfm6NhQvzwBqcm6Z1C2)
 
 ## Possible LinkedIn angles
 
-- Google just put a 'Try it on' button in Chrome on top of your product photos: your PDP imagery is now the raw material for someone else's AI.
-- BHV's fall after the Shein corner: when department-store shelf space disappears, the product page is the shop window that's left.
-- Asos, one week on: the AI-model story is everywhere; brands that label and get consent will be the ones not explaining themselves in January.
+- Amazon just let an outside AI agent read its catalogue: your product images are now being shown by machines you don't control, so make them consistent.
+- Shoppers use AI to discover, then buy on your site: the on-model photo is where the hand-off is won or lost.
+- 'Pick fashion-specific AI with proprietary data': executives' own 2027 AI checklist, and what it means for imagery vendors.
