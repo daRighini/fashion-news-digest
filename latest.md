@@ -1,156 +1,150 @@
-# Fashion news digest – 24 December 2026
+# Fashion news digest – 25 December 2026
 
-_13 items, 3 of them fashion tech & AI (Foot Locker's AI-model outfit tool, The Interline's 2026 rearview, Lumesa's 'brand DNA' imagery). Christmas Eve news day led by luxury deals and LVMH's China reset. X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 2 images stored on Drive, 7 link-only._
+_12 items, 4 of them fashion tech & AI (the Dutch ban on Ray-Ban Meta glasses, CLO–Optitex pattern exchange, CreateMe's robot-made T-shirt, MoMu's Follow the Moth). A quiet Christmas Day news cycle led by Gucci's pricing row and eyewear. X and TikTok checked while signed in; Creator Search Insights not available, TikTok Studio stand-in used. 3 images stored on Drive, 3 link-only._
 
 ## Top of the night
 
-1. The Arnault family bids €426 a share for the rest of Christian Dior SE, tidying the holding chain that controls LVMH.
-2. Foot Locker's new Fits tool shows shoppers full outfits on an AI-generated model they pick, built from a photo of what they own.
-3. Louis Vuitton is reported to be resetting China: a new country head, cheaper entry items and talks about selling on Tmall.
+1. Codacons takes Gucci to Italy's antitrust watchdog after CEO Bellettini was filmed saying the GG Marmont had been overpriced as quality fell.
+2. A Dutch court bans sales of Meta's Ray-Ban camera glasses in the Netherlands over covert filming; EssilorLuxottica is cleared, Meta will appeal.
+3. EssilorLuxottica buys Canada's New Look Vision Group (~500 stores, ~€380m sales), its third deal this month.
 
 ## Fashion tech & AI
 
-### 2. Foot Locker launches Fits: upload a photo of something you own and see full outfits on an AI-generated model you choose
+### 2. Amsterdam court orders Meta to stop selling its Ray-Ban camera glasses in the Netherlands, saying the recording light is not enough to protect bystanders
 
-Foot Locker added Fits to its app, built with Stylitics on its new Strata retail AI platform. Shoppers photograph sneakers, apparel or accessories they already own and get head-to-toe outfit suggestions built from Foot Locker products, then see the complete look on an AI-generated model they pick, swap pieces and add sizes to the bag. CTO Amit Shah told FN the aim is to show how new pieces fit into an existing wardrobe.
+In an interim ruling in a case brought by Consumentenbond, Offlimits and The Firewall, the Amsterdam District Court told Meta to halt Dutch sales immediately and stop processing recordings of Dutch residents, including for AI training, with penalties of €100,000 a day (capped at €10m) from 18 January. The court found the discreet design and weak recording LED make covert filming too easy and that Meta stays responsible for selling the glasses without effective safeguards. Claims against EssilorLuxottica were dismissed; Meta says it disagrees and will appeal.
 
-**Why it matters for On-Model/PiktID:** A mass retailer now lets shoppers choose the AI model wearing the outfit: on-model generation is moving from the studio to the storefront, and it needs clean, consistent imagery for every SKU.
+**Why it matters for On-Model/PiktID:** The first national sales ban on fashion-branded AI wearables sets a privacy bar for camera-equipped eyewear in Europe, the same GDPR logic behind EraseID's face anonymisation.
 
-Image (link only): [Fits app screens: a Knicks graphic tee uploaded by a shopper, outfit grid of caps, shorts and sneakers, a full look on an AI model and a model picker (FN/WWD; shows a recognisable unnamed model, link only)](https://wwd.com/wp-content/uploads/2026/12/Foot-Locker.jpg)
+Image (link only): [Close-up of a model wearing black Ray-Ban Meta Gen 2 frames with a silver ear cuff (Meta, via Digital Trends; recognisable unnamed model, link only)](https://cdn.dtmg.xyz/uploads/2026/03/meta-smart-glasses-1.jpg)
 
-Sources: [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/foot-locker-fits-ai-shopping-tool-details-1239511276/)
+Sources: [www.sbs.com.au](https://www.sbs.com.au/news/article/dutch-court-orders-meta-to-stop-selling-smart-glasses/b2rm04t8m), [www.digitaltrends.com](https://www.digitaltrends.com/wearables/ray-ban-meta-smart-glasses-sales-ban-netherlands/)
 
-Influence score: 8/10 · Engagement seen: coverage: FN/WWD interview with Foot Locker's CTO, 23 Dec · Published: 2026-12-23
+Influence score: 8/10 · Engagement seen: coverage: Reuters via SBS (25 Dec), Digital Trends, Fstoppers, PPC Land; viral explainer on X by @itselvar (video) · Published: 2026-12-24
 
-### 5. The Interline's 2026 rearview: right direction, wrong timing on AI, but AI product imagery is 'the most obvious' use case and now an arms race
+### 6. CLO and Optitex plan a two-way bridge between 3D design reviews and 2D pattern-making, due in the first half of 2027
 
-The Interline graded its ten January predictions and concluded it read fashion tech's direction correctly but was too optimistic on timing: AI automation is happening in pockets rather than company-wide, PLM vendors were slow to add AI while AI-native start-ups moved in, and homegrown AI tools proved riskier than expected. It calls replacing studio photography with AI the most obvious use case, with clear cost logic, describes generative PDP imagery as an arms race with Zalando betting heavily on it, and warns that marketing campaigns as 'not synthetic' without clear labelling can backfire on trust.
+Optitex has joined CLO's Ecosystem Partnership Program, and the two plan an integration in which edits made during a 3D garment review in CLO flow back into Optitex PDS for pattern cutters, and the reverse. It will use CLO's CPX format, which carries 3D garment data alongside the 2D pattern, so geometry, stitches, internal lines and notches survive the round trip, something plain DXF exchange can't do.
 
-**Why it matters for On-Model/PiktID:** The leading fashion-tech trade title calls AI product imagery the clearest-ROI AI case heading into 2027, with labelling and trust as the differentiator.
+**Why it matters for On-Model/PiktID:** Cleaner 3D-to-pattern pipelines mean more brands holding accurate digital garments early, the raw material for AI-generated on-model imagery before samples exist.
 
-Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/23/2026-the-fashion-technology-rearview/)
+Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/23/clo-optitex-two-way-pattern-exchange/)
 
-Influence score: 7/10 · Engagement seen: coverage: The Interline year-end analysis, 23 Dec · Published: 2026-12-23
+Influence score: 5/10 · Engagement seen: coverage: The Interline, 23 Dec (late evening) · Published: 2026-12-23
 
-### 7. Lumesa pitches 'brand DNA' AI imagery: a brand's photo guide turned into 200+ rules, with AI and human checks on every image
+### 7. CreateMe sells its first robot-assembled, zero-stitch T-shirt: a $75 US-made black crewneck with bonded seams
 
-In a Sourcing Journal Q&A, Lumesa CEO Vita Mallela says each client's photography guide, reference images and standards are translated into more than 200 parameters covering model specs, poses, lighting, framing, backgrounds and how stitching and logos should look. Brands submit a shot list and approve results; Lumesa's team generates, an automated QC screens each image against the rules and human reviewers sign off before delivery. On-model, product-only, lifestyle, 360-degree video and virtual try-on all draw from the same rule set.
+Californian robotics firm CreateMe launched a direct-to-consumer men's crewneck in 170gsm American cotton jersey, shipping in early January. Every seam is bonded rather than sewn: its Pixel tech prints millimetre-scale adhesive dots whose spacing controls how each seam stretches, and the MeRA platform bonds flat panels before robots finish the shirt on 3D forms. The Interline reads it as a halo project whose future depends on economics at scale.
 
-**Why it matters for On-Model/PiktID:** Competitor intelligence: a managed-service rival is selling brand consistency at catalogue scale plus human QC, the same axes On-Model's templates and quality checks compete on.
+**Why it matters for On-Model/PiktID:** Automated, near-shore garment assembly is edging toward market; faster drops shorten the window to produce product imagery before launch.
 
-Image (link only): [Two images labelled 'AI-generated': a pink buttoned knit top with a brown skirt, and a cream trench coat with a monogram crossbody bag and headscarf (Lumesa via Sourcing Journal; recognisable faces, link only)](https://wwd.com/wp-content/uploads/2026/12/Lumesa.png)
+Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/23/createme-zero-stitch-t-shirt/)
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/how-lumesa-turns-brand-dna-into-enterprise-visual-commerce-1239509496/)
+Influence score: 5/10 · Engagement seen: coverage: The Interline, 23 Dec (late evening); launched 16 Dec · Published: 2026-12-23
 
-Influence score: 6/10 · Engagement seen: coverage: Sourcing Journal (WWD) interview, 23 Dec · Published: 2026-12-23
+### 9. 'Follow the Moth', a MoMu hackathon prototype, turns 539 archive images into a game of rebuilding an 18th-century gown from its pattern pieces
+
+Built in two days by the four-person TEKH team at MoMu's November hackathon in Antwerp, the browser prototype has a fictional clothes moth eat through a robe à l'anglaise from the museum's study collection, leaving visitors to reassemble it from flat pattern pieces. It won the European Fashion Heritage Association Innovation Prize. The Interline uses it to argue that brand archives sit mostly static and analogue, and that AI 'refresh this garment' tools don't capture how pieces were actually cut and made.
+
+**Why it matters for On-Model/PiktID:** Archives are an under-used imagery source: heritage pieces digitised properly can feed reissues and campaigns.
+
+![Screen from the Follow the Moth prototype: a pale green striped silk robe à l'anglaise on a mannequin with a moth-eaten hole (TEKH/MoMu, via The Interline; served as WebP)](images/2026/12-25/follow-the-moth-momu.jpg)
+
+[Full resolution (Drive)](https://drive.google.com/file/d/1UodU0rLgKnRExKTNnU1AggikpDcBRCfy/view?usp=drivesdk) · [original](https://www.theinterline.com/wp-content/uploads/2026/12/Follow-the-Moth-at-MoMu.png)
+
+Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/23/follow-the-moth-momu-fashion-archives/)
+
+Influence score: 4/10 · Engagement seen: coverage: The Interline, 23 Dec (late evening) · Published: 2026-12-23
 
 ## E-commerce & retail business
 
-### 3. Louis Vuitton plans a China reset: a new country head, more entry-price products and talks about selling some items on Alibaba's Tmall
+### 4. Update: Storm Arabella cuts into last-minute shopping, but trackers keep calling a mid-single-digit US holiday gain and a first $1 trillion season
 
-Bloomberg reports, as relayed by Seoul Economic Daily and German financial press, that LVMH is looking for a new head of Louis Vuitton China less than two years into Daniel DiCicco's tenure, with LV Korea's Kevin Song, North Asia president Robert Calsadiya and Loro Piana's Anne Jung among names mentioned and Bernard Arnault said to be handling it personally. The reported review follows a double-digit China decline (JL Warren Capital estimates about 23% in Q4), repeated price rises and a backlash over a lawsuit against tea brand Molitea, and includes more accessible fashion and leather goods, China-only designs and supplying some products to Tmall, which would be unusual for the brand. Jefferies trimmed its LVMH target to €370.
+WWD canvassed sales trackers and analysts on 23-24 Dec: severe weather across much of the US curtailed final gift runs and El Niño hurt seasonal apparel and accessories, yet forecasts issued earlier in the season stand. Strong Thanksgiving and Super Saturday traffic (NRF expected nearly 174m shoppers that day) pulled demand forward, and Amazon, Walmart, Kohl's and Target pushed same-day delivery for shoppers avoiding stores. Downtown and local stores were seen faring better than malls.
 
-**Why it matters for On-Model/PiktID:** If Louis Vuitton lists on Tmall, luxury's marketplace taboo cracks in its key growth market, and each marketplace brings its own image specs and volume demands.
+**Why it matters for On-Model/PiktID:** A weather-hit final week shifts even more demand online, where product imagery carries the sale.
 
-Sources: [en.sedaily.com](https://en.sedaily.com/world/2026/12/23/louis-vuitton-weighs-korea-chief-kevin-song-for-china-role), [ad-hoc-news.de](https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/louis-vuitton-weighs-a-cheaper-line-and-tmall-sales-as-brokers-trim-lvmh-targets/70696422)
+Sources: [wwd.com](https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/)
 
-Influence score: 8/10 · Engagement seen: coverage: Bloomberg report (22 Dec) via Seoul Economic Daily and ad-hoc-news, 23 Dec; X: LV China shake-up posts circulating (low engagement) · Published: 2026-12-23
+Influence score: 6/10 · Engagement seen: coverage: WWD retail, 24 Dec; Sourcing Journal earlier flagged the storm risk · Published: 2026-12-24 · **Update**
 
-### 6. WWD: luxury and designer brands are slowly warming to Amazon, Walmart and TikTok Shop marketplaces
+### 5. Glossy: the week after Christmas, retail's 'Q5', now rivals Black Friday as shoppers spend gift cards and return gifts
 
-WWD reports that big marketplaces are becoming harder for designer brands to ignore. Walmart's marketplace now lists items such as a $525 Rag & Bone maxidress and a $444 Vince wool-cashmere polo, and Capri CEO John Idol called Michael Kors' Amazon shop, opened in 2025, 'very, very successful', alongside a TikTok store opened in August, with marketing spend heading towards 10% of sales. Others hold out: Lafayette 148 CEO Deirdre Quinn says she has been approached but is not ready.
+LTK data shared with Glossy shows nearly two-thirds of last year's holiday sales fell outside Black Friday-Cyber Monday week, with post-Christmas sales worth around 30% of the season, close to BFCM. NRF expects 72% of Americans to shop that week, and LogicBroker data puts post-Christmas returns at about 18.6% of holiday sales. Brands are stacking sales: Good American runs three back-to-back events through 31 Dec and Nordstrom a 50%-off end-of-year sale.
 
-**Why it matters for On-Model/PiktID:** Every marketplace a brand joins multiplies the compliant on-model and packshot images it needs, usually on tight timelines.
+**Why it matters for On-Model/PiktID:** Returns and self-gifting peak together, so the PDP image has to get fit and colour right the second time round.
 
-Sources: [wwd.com](https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458/)
+Sources: [www.glossy.co](https://www.glossy.co/fashion/how-the-week-after-christmas-became-a-sales-period-that-rivals-black-friday/)
 
-Influence score: 7/10 · Engagement seen: coverage: WWD business feature, 23 Dec · Published: 2026-12-23
-
-### 9. Update: Barbour tells customers their names, contact details and order histories were taken in the Yotpo reviews-platform breach
-
-Barbour emailed customers on Tuesday evening that names, email addresses, phone numbers and past order details were stolen via Yotpo, the reviews platform it used until July 2026; it says passwords and payment data were not involved and its own website was unaffected. Yotpo says it learned of the claims on 10 December and contained the access by 14 December. The Telegraph lists Liverpool FC, the All England Lawn Tennis Club, Lakeland, TM Lewin, Simba Sleep and Barnes & Noble among others affected; Drapers' cyber-attack tracker now leads with Barbour.
-
-**Why it matters for On-Model/PiktID:** Third-party e-commerce plug-ins holding customer data are the weak link, so a GDPR-first data posture (as with EraseID) is a real argument in vendor reviews.
-
-Sources: [www.yahoo.com](https://www.yahoo.com/news/world/articles/hackers-steal-barbour-customers-personal-061031904.html), [www.drapersonline.com](https://www.drapersonline.com/news/cyber-attack-tracker-scamp-dude-and-meshki-latest-fashion-retailers-hit)
-
-Influence score: 6/10 · Engagement seen: coverage: The Telegraph via Yahoo News, Drapers tracker, 23 Dec · Published: 2026-12-23 · Update
-
-### 10. Cut-price carrier UniUni goes into receivership, leaving e-commerce brands paying to reship stranded holiday orders
-
-A Canadian court placed UniUni in receivership with FTI Consulting as receiver after Royal Bank of Canada alleged the last-mile carrier had no cash and missed a debt payment, with about $28.2m outstanding. UniUni had already suspended US pickups last week; its Canadian operations continue. Brands such as Ridge, with tens of thousands of orders held up, say they are spending over $1m on pricier carriers to deliver before Christmas.
-
-Sources: [wwd.com](https://wwd.com/sourcing-journal/logistics/uniuni-placed-in-receivership-amid-holiday-packages-freeze-1239511179/)
-
-Influence score: 5/10 · Engagement seen: coverage: Sourcing Journal (WWD), 23 Dec · Published: 2026-12-23
+Influence score: 5/10 · Engagement seen: coverage: Glossy, 23 Dec (evening) · Published: 2026-12-23
 
 ## Brands, launches & deals
 
-### 1. The Arnault family offers €426 a share for the Christian Dior stock it doesn't already own, the next step in collapsing its holding chain above LVMH
+### 1. Italy's Codacons asks the antitrust authority to probe Gucci's GG Marmont pricing after a leaked town hall in which CEO Francesca Bellettini said Gucci had overcharged
 
-The Arnault family proposed on Wednesday to buy all remaining Christian Dior SE shares at €426 each, equal to 95% of the company's net asset value; the roughly 2.44% free float is worth about €1.63bn. The offer goes to France's AMF in January and should open in the first quarter of 2027, after the regulator granted mandatory-offer waivers last Friday and subject to a Christian Dior shareholder vote on 30 December. Under the plan announced in September, the family holdings merge into Christian Dior, which becomes a partnership renamed Agache holding 49.76% of LVMH and 65.55% of its voting rights, with Bernard Arnault as managing partner; there is no forced buyout.
+Consumer association Codacons filed a complaint with Italy's competition watchdog on 24 Dec over possible unfair commercial practices around the GG Marmont bag. It follows leaked footage from a Gucci town hall in Florence in which Bellettini traced the bag's price rising from about €1,700 to €2,300 while the leather cost fell from €80 to €40 per square foot, and said quality had been cut to protect margins. WWD notes a newer, higher-quality lambskin Marmont launched in mid-2025 without a price rise; Gucci could not be reached for comment. It is the latest of several leaks from the same meeting, after the FT reported Kering CEO Luca de Meo calling staff 'depressed'.
 
-Image (link only): [Bernard Arnault seated in a dark navy jacket over a blue turtleneck, with a long blue wool scarf (WWD lead image; public figure, link only)](https://wwd.com/wp-content/uploads/2026/10/STF09410-3.jpg)
+**Why it matters for On-Model/PiktID:** Luxury's price-versus-quality gap is now a regulatory and social-media story: brands will be pushed to show materials and craft more transparently on product pages.
 
-Sources: [wwd.com](https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/), [x.com](https://x.com/wwd/status/2135852157484052666), [finimize.com](https://finimize.com/content/arnault-family-offers-to-buy-remaining-christian-dior-shares)
+![Silver metallic quilted GG Marmont shoulder bag with chain strap, packshot (WWD file image)](images/2026/12-25/gucci-gg-marmont-codacons.jpg)
 
-Influence score: 9/10 · Engagement seen: x wwd post: 13 reposts, 49 likes, 25 bookmarks (~5h after posting) · coverage: WWD, Finimize, Global Banking & Finance Review and others on 23-24 Dec · Published: 2026-12-23
+[Full resolution (Drive)](https://drive.google.com/file/d/1C2Lyb8uQWrET80bPnMfqMNNcrvjZjjN5/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2024/12/gucci-gg-marmont-bag.jpg)
 
-### 8. Dior dresses Paris Saint-Germain's players in Jonathan Anderson's tailoring, shot by Theo Wenner
+Sources: [wwd.com](https://wwd.com/business-news/business-features/codacons-complaint-gucci-pricing-1239511903/), [x.com](https://x.com/fattoquotidiano/status/2135762750584336579), [x.com](https://x.com/Agenzia_Ansa/status/2136166658351697952), [x.com](https://x.com/jblprofessor/status/2135921787112431636)
 
-Dior posted a new campaign of PSG players in the wardrobe it designs as the club's official tailor, photographed by Theo Wenner. Design Scene describes it as a new chapter of a partnership that began in 2021 under Kim Jones, now led by Jonathan Anderson: the Montaigne suit, sportswear-influenced and relaxed tailoring, Oxford and boat shoes and the black Dior Oblique jacquard Jett messenger bag, in midnight blue, black and white.
+Influence score: 8/10 · Engagement seen: x_posts: @jblprofessor (Thai) 715 reposts, 376 likes; @fattoquotidiano 85 reposts, 168 likes; ANSA 15 likes; also covered by Il Fatto Quotidiano, ANSA, WWD; coverage: WWD (Milan), 24 Dec · Published: 2026-12-24
 
-Image (link only): [A PSG player in the locker room in an open-collar white shirt, loose navy tie and navy trousers, reaching into a black Dior bag (Dior on X, photo Theo Wenner; public figure, link only)](https://pbs.twimg.com/media/HaPGrFzWwAAoBna?format=jpg&name=orig)
+### 3. EssilorLuxottica agrees to buy Canada's New Look Vision Group, about 500 optical stores with roughly €380m in 2025 sales
 
-Sources: [x.com](https://x.com/Dior/status/2135782489239285856), [www.designscene.net](https://www.designscene.net/2026/12/dior-x-paris-saint-germain.html)
+The Ray-Ban maker is acquiring New Look Vision Group, a Montreal-based vision-care and luxury optical retailer whose banners include New Look Eyewear, Vogue Optical, Morgenthal Frederics and Robert Marc NYC. Terms were not disclosed and closing is expected in the second half of 2027. It is EssilorLuxottica's third move this month, after a 2% stake in Giorgio Armani and a 65.1% stake in plastics maker Mazzucchelli 1849; CEO Francesco Milleri tied the deal to clinical AI, early diagnostics and wearables.
 
-Influence score: 6/10 · Engagement seen: x dior post: 49.3K views, 1,644 likes, 262 reposts, 22 replies, 136 bookmarks (at check, ~9h after posting) · Published: 2026-12-23
+**Why it matters for On-Model/PiktID:** Eyewear's biggest group keeps buying retail reach in North America: more doors and banners mean more eyewear SKUs needing consistent on-face imagery.
 
-### 11. Louis Vuitton's Keith Haring collection lands in stores on 1 January, from a $1,830 pochette to a $1,550 mule with a figure for a heel
+![Round metal eyewear frames clamped upright on a workbench during manufacturing, gloved hand in frame (EssilorLuxottica, via WWD)](images/2026/12-25/essilorluxottica-new-look-vision.jpg)
 
-Hypebeast previews the collection Nicolas Ghesquière first showed at the Cruise 2027 show at the Frick: five themes (Genesis, Brazil, Figures, Patches and Maze) across ready-to-wear, luggage, accessories, fragrance and 13 limited-edition Artycapucines bags. The Monogram Pochette Accessoires Vintage carries five coloured Haring figures ($1,830), and on the Motion Mule a single figure forms the 5.5 cm heel ($1,550). Vuitton credits a 1984 piece of its luggage hand-painted by Haring as the starting point.
+[Full resolution (Drive)](https://drive.google.com/file/d/1ZaWl9v3UtIpjc5IROobJsH1O4hnulCGw/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2025/12/Eyewear-manufacturing-at-EssilorLuxottica.jpeg)
 
-![Louis Vuitton Monogram Pochette Accessoires Vintage with five coloured Keith Haring figures (Louis Vuitton, via Hypebeast); original AVIF on Drive](images/2026/12-24/louis-vuitton-keith-haring-pochette.jpg)
+Sources: [wwd.com](https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/), [x.com](https://x.com/EssiLux/status/2136001435636740470), [x.com](https://x.com/Reuters/status/2136016560531583214)
 
-_Louis Vuitton Monogram Pochette Accessoires Vintage with five coloured Keith Haring figures (Louis Vuitton, via Hypebeast); original AVIF on Drive_ · [Full resolution](https://drive.google.com/file/d/1aKF15YmSbG91LABnDvhsnQVdvLMCur6n/view?usp=drivesdk)
+Influence score: 7/10 · Engagement seen: x_posts: @EssiLux announcement 4 reposts, 8 likes; Reuters 18 likes; WWD 5 likes; coverage: WWD, Reuters, Euronews, 24 Dec · Published: 2026-12-24
 
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/louis-vuitton-keith-haring-collection-bags-motion-mule-2027-release-info)
+### 11. Finnish fibre maker Spinnova pushes its Nasdaq listing to January or February 2027, citing market conditions
 
-Influence score: 5/10 · Engagement seen: coverage: Hypebeast, 23 Dec; X recap posts mention pre-orders · Published: 2026-12-23
+Spinnova, which turns wood pulp and other cellulose into textile fibre mechanically, had aimed to complete a US IPO and dual listing by the end of 2026, targeting at least $15m in gross proceeds; its SEC registration filed in August is not yet effective. CEO Janne Poranen says preparations continue; Helsinki trading carries on.
 
-### 13. DKSH sells Swiss watch brand Maurice Lacroix to Turkey's Saat&Saat for CHF 17m
+Sources: [wwd.com](https://wwd.com/sourcing-journal/sustainability/spinnova-ipo-unifi-next-level-sedex-1239509666/)
 
-DKSH agreed to sell Maurice Lacroix, which it has owned since 2011, to Istanbul-based watch distributor and retailer Saat&Saat for 17 million Swiss francs (about $19.6m), closing around the end of Q1 2027. The brand made about CHF 33m in net sales last year, led by its Aikon line, and keeps its manufacturing site in Saignelégier; Saat&Saat calls it its first step into owning a global Swiss brand.
+Influence score: 3/10 · Engagement seen: coverage: Sourcing Journal 'Material World', 23 Dec · Published: 2026-12-23
 
-![Maurice Lacroix Aikon watch with a carbon dial, bronze-tone case and black rubber strap (Maurice Lacroix, via WWD); original PNG on Drive](images/2026/12-24/maurice-lacroix-aikon-watch.jpg)
+### 12. Facetasm founder Hiromichi Ochiai becomes Team Japan's first fashion director for the LA 2028 Olympics
 
-_Maurice Lacroix Aikon watch with a carbon dial, bronze-tone case and black rubber strap (Maurice Lacroix, via WWD); original PNG on Drive_ · [Full resolution](https://drive.google.com/file/d/1-NRwznmcq_64bxFbBRkJbxCV826-QLje/view?usp=drivesdk)
+The Japanese Olympic Committee created the role to bring a fashion perspective to the delegation's official wardrobe, with Ochiai, who also directs FamilyMart's Convenience Wear line, overseeing concept, design advice and supervision, mainly for ceremonial wear, together with the JOC Athletes' Committee and the design and manufacturing partners.
 
-Sources: [wwd.com](https://wwd.com/accessories-news/watches/swiss-watch-brand-maurice-lacroix-changing-hands-1239510868/)
+Sources: [hypebeast.com](https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics)
 
-Influence score: 5/10 · Engagement seen: coverage: WWD, 23 Dec · Published: 2026-12-23
+Influence score: 3/10 · Engagement seen: coverage: Hypebeast, 23 Dec · Published: 2026-12-23
 
 ## Celebrity & red carpet
 
-### 4. Clint Eastwood dies at 96; Vogue looks back at how he turned workwear denim into a Western-antihero uniform
+### 8. Emily in Paris signs off: costume designer Marylin Fitoussi explains Lily Collins's strapless floral ballgown for the series' final scene
 
-Clint Eastwood died on Tuesday at his ranch in Carmel, California, of natural causes, a family spokesperson confirmed. Vogue's tribute traces his denim: for A Fistful of Dollars he bought black Levi's on Hollywood Boulevard and bleached and roughed them up himself, and by The Good, the Bad and the Ugly dark denim, striped shirting, cropped sheepskin and a poncho had become his look; vintage Levi's collectors still argue over the exact model. On X, #ClintEastwood and his film titles were trending, and style tributes were posting on TikTok.
+Netflix released the sixth and final season on 24 Dec. In Vogue, Fitoussi says creator Darren Star first found the finale look too dressy for an impromptu wedding, until Collins argued Emily would always arrive over the top; the result is a strapless floral ballgown with an exposed bustier and full skirt, after a red alternative was considered. Vogue and British Vogue both ran the story, and Netflix's set photo of Collins and Lucas Bravo drew 3.4K likes on X.
 
-Image (link only): [Clint Eastwood seated in a pale yellow button cardigan over a white crew-neck T-shirt and mid-blue jeans (Getty, via Vogue; public figure, link only)](https://assets.vogue.com/photos/6b2c7762d431780b7ec4c7be/16:9/w_1280,c_limit/GettyImages-524192136%20(2).jpg)
+Image (link only): [Lily Collins in the strapless floral bustier ballgown beside creator Darren Star and a 'Fin' chair on a Paris street, behind the scenes (Netflix, via Vogue; public figures, link only)](https://assets.vogue.com/photos/6b2d5f2499754d7ae39df80d/16:9/w_1280,c_limit/EIP_S6_BTS_00114R.jpg)
 
-Sources: [www.vogue.com](https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23), [www.aljazeera.com](https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96), [www.upi.com](https://www.upi.com/Entertainment_News/Movies/2026/12/22/clint-eastwood-dies/2651797990869)
+Sources: [www.vogue.com](https://www.vogue.com/article/the-story-final-look-on-emily-in-paris), [x.com](https://x.com/netflix/status/2136084476849504417), [x.com](https://x.com/voguemagazine/status/2135991616259436817)
 
-Influence score: 8/10 · Engagement seen: x trending: #ClintEastwood 41.5K posts; Dirty Harry 52.7K, Gran Torino 23.9K, Million Dollar Baby 20.5K posts (X trending, Italy view) · coverage: Al Jazeera, UPI, TMZ, Deadline, Hollywood Reporter, Vogue · Published: 2026-12-23
+Influence score: 6/10 · Engagement seen: x_posts: @netflix set photo 330 reposts, 3,471 likes; @netflix launch video ~3.6K likes; @voguemagazine 9,496 views, 28 likes; @BritishVogue 11 likes · Published: 2026-12-24
 
-### 12. Mariah Carey shops for cowboy hats in Aspen in a red ribbed minidress and Gucci Galleria boots
+### 10. Vogue readers' most-followed celebrity style of 2026: Zendaya first, then Michelle Obama, Rihanna, Kim Kardashian and Taylor Swift
 
-Vogue caught Mariah Carey at Aspen's Kemo Sabe in a red ribbed long-sleeve minidress, black tights and knee-high Gucci Galleria boots with the red-and-green web stripe, plus frameless shield sunglasses with a G logo, a look she has now worn more than once this trip. She fronted Gucci's holiday campaign in November.
+Ranking the stars its audience read about most this year, Vogue put Zendaya at number one, followed by Michelle Obama, Rihanna, Kim Kardashian, Taylor Swift, Kendall Jenner, Dakota Johnson, Jennifer Lawrence, Céline Dion (whose 16-night Paris residency came with daily designer pap walks) and, jointly, Harry Styles and Zoë Kravitz.
 
-Image (link only): [Mariah Carey at night in Aspen in a red ribbed high-neck knit and dark shield sunglasses (Backgrid, via Vogue; public figure, link only)](https://assets.vogue.com/photos/6b2be04aae9833c2540d6e14/16:9/w_1280,c_limit/BGUS_3766067_010.jpg)
+Image (link only): [Collage of five of the celebrities, faces cropped: burgundy fur coat, white shaggy coat with jeans, sheer burgundy rose-knit dress, copper fringed knit dress, white lace gown with feathered stole (Vogue; public figures, link only)](https://assets.vogue.com/photos/6b24451697821f6c36d6d4b5/16:9/w_1280,c_limit/Stylish_Celebs.jpg)
 
-Sources: [www.vogue.com](https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23)
+Sources: [www.vogue.com](https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026), [x.com](https://x.com/voguemagazine/status/2136118703670620363)
 
-Influence score: 5/10 · Engagement seen: coverage: Vogue celebrity-style story, 23 Dec · Published: 2026-12-23
+Influence score: 4/10 · Engagement seen: x_posts: @voguemagazine 5 reposts, 18 likes; coverage: Vogue, 24 Dec · Published: 2026-12-24
 
 ## TikTok search insights
 
@@ -158,30 +152,30 @@ _Creator Search Insights is still not available for the signed-in account. Stand
 
 | Trending post | Views / likes |
 |---|---|
-| giant stocking sleeping bag, learned to sew for it (#giantstocking) | 2.4M views, 186K likes |
-| how to never suffer from a baggy crotch again (#fashion #diy) | 2.1M views, 243K likes |
-| start 'cooking up' your baggy jumpers (#fashion #diy) | 568K views, 49K likes |
-| how to replace the sole on sneakers (#ремонтобуви) | 419K views, 9.3K likes |
-| small eyewear brand answers 'not good enough' criticism (#productdesign #eyewear #levis) | 407K views, 14K likes |
+| giant stocking sleeping bag, learned to sew for it (#giantstocking) | 2.7M views, 206K likes |
+| how to never suffer from a baggy crotch again (#fashion #diy) | 2.1M views, 251K likes |
+| start 'cooking up' your baggy jumpers (#fashion #diy) | 634K views, 56K likes |
+| recreating John Marston's hat from Red Dead Redemption | 374K views, 27K likes |
 
 Content gaps: not available (CSI not available).
 
-**Gap On-Model content could fill:** DIY fit fixes and repairs (baggy crotch, knitwear, sole swaps) keep leading the fashion slice for a second night; a before/after fit clip of one garment rendered on several body types would fit that format.
+**Gap On-Model content could fill:** DIY fit fixes (baggy crotch, oversized knitwear) lead the fashion slice for a third night; a short clip showing one garment rendered true-to-fit on several body types speaks directly to that fit anxiety.
 
 ## Sources checked
 
-- x.com: signed in; home timeline (WWD Dior tender-offer post, Dior PSG campaign, Gucci, McQueen, Vogue France); Explore trending (#ClintEastwood 41.5K posts and his film titles trending) and News tab; Top/Latest searches: fashion news, fashion week, red carpet, AI fashion, virtual try-on, fashion tech, AI models fashion, e-commerce fashion; Top searches with like thresholds: outfit, Vogue, big luxury houses, Christmas outfit
-- tiktok.com: signed in; searches 'Creator Search Insights', 'fashion news', 'clint eastwood style', 'AI fashion model' (no in-window fashion-news video strong enough to rank); TikTok Studio Inspiration > Trending > Beauty & Style read; no screen-time limit screen
-- TikTok Creator Search Insights: not found (search shows only TikTok's AI summary and lookalike accounts, no official 'View' banner; Studio Inspiration still Trending / Recommended / My inspiration); stand-in used
-- theinterline.com (homepage; new 23 Dec 'Fashion Technology Rearview')
-- wwd.com (homepage + articles), businessoffashion.com (headlines; latest items already covered), voguebusiness.com, vogue.com (celebrity style), glossy.co, retaildive.com, modernretail.co, sourcingjournal.com, just-style.com, drapersonline.com (headlines; articles paywalled), hypebeast.com, techcrunch.com (commerce), aljazeera.com, designscene.net, sedaily.com; fashionunited.com news page and highsnobiety.com listed no stories
-- Browser MCP dropped once mid-run and recovered after a reconnect; WebFetch was refused for WWD (read in the browser) and one Vogue link
-- Images: Drive reachable; 2 images stored (Drive original + repo JPEG preview), 7 link-only (5 public figures, 2 with recognisable unnamed or AI-generated models); WWD marketplace illustration and other non-apparel lead images skipped
-- Left out: A$AP Rocky's Chanel holiday dressing (Chanel shoes already covered 23 Dec), Valentino CFO (23 Dec), Visa/Adobe holiday data (23 Dec), Nike/Kevin Durant (22 Dec), Kering-Valentino (22 Dec), Walmart creator ads programme (undated, likely 22 Dec), JCPenney Q3 (weak fit), Chalhoub acquisition plans (older), Gucci's new ambassador Lee Young-ae (low engagement), AI-fashion promo posts on X (self-promotion, no news)
-- Drive folder for today: https://drive.google.com/drive/folders/1Hicy8mMGZl4sozgiI3ay_r5pNMx1mpoW
+- x.com: signed in; home timeline For you and Following (Ralph Lauren and Burberry holiday posts, Vogue/British Vogue Emily in Paris stories, Glossy year review, ELLE, InStyle); Explore trending list did not load; Top/Latest searches: fashion news, fashion week, red carpet, AI fashion, virtual try-on, fashion tech, AI models fashion, e-commerce fashion, christmas outfit, outfit (min 5,000 likes); topic searches: Dior christmas, Gucci Marmont, Bellettini, Emily in Paris final look, EssilorLuxottica
+- tiktok.com: signed in; Creator Search Insights search; TikTok Studio Inspiration > Trending > Beauty & Style read; no screen-time limit screen
+- TikTok Creator Search Insights: not found (search returns only TikTok's AI summary describing the tool, no official 'View' banner; Studio Inspiration still Trending / Recommended / My inspiration); stand-in used
+- theinterline.com (four new pieces dated 23 Dec, published late evening: CLO-Optitex, CreateMe, Follow the Moth, Gemell)
+- wwd.com (homepage + articles, read in the browser; WebFetch blocked), businessoffashion.com (headlines), voguebusiness.com (no new stories), vogue.com (celebrity style + articles), glossy.co, retaildive.com, modernretail.co, sourcingjournal.com, hypebeast.com, digitaltrends.com, sbs.com.au (Reuters); fashionunited.com news page listed no stories
+- Christmas Day run: thin news flow, no Christmas Day celebrity outfits published yet
+- Browser MCP dropped once early in the run and recovered after a reconnect; WebFetch asked for permission on theinterline.com and glossy.co homepages (read via search results and the browser instead)
+- Images: Drive reachable; 3 images stored (Drive original + repo JPEG preview), 3 link-only (2 public-figure images, 1 recognisable unnamed model); CreateMe factory, CLO/Optitex logos, Nordstrom gift cards and other non-apparel lead images skipped
+- Left out: Gemell €1.3m pre-seed (covered 7 Dec), BoF on modelling agencies and AI-model disclosure (covered 20 Dec), Foot Locker Fits and Dior tender offer (24 Dec), JCPenney Q3 (weak fit), Dior Christmas windows and Wonyoung holiday post (no news), AI-fashion prompt/promo posts on X (self-promotion), our own @on_model_ai post
+- Drive folder for today: https://drive.google.com/drive/folders/1gxW58h7qfr02YnpEcHLWBsXTnawx5e8v
 
 ## Possible LinkedIn angles
 
-- Foot Locker now lets shoppers choose the AI model wearing their outfit: on-model generation has moved from the photo studio to the storefront.
-- 'Brand DNA' in 200 parameters: the AI-imagery race is now about consistency at catalogue scale, not one-off demo shots.
-- Luxury's marketplace taboo is cracking (LV and Tmall talks, Michael Kors on Amazon): every new channel multiplies the product imagery a brand needs.
+- Gucci's leaked 'price up, leather cost down' slide is a reminder: shoppers now judge quality from the product page, so imagery has to show material and craft honestly.
+- A court just banned camera glasses over a too-small recording light: privacy-by-design (face anonymisation, consent) is becoming a sales requirement for fashion tech, not a nice-to-have.
+- From CLO–Optitex to robot-bonded T-shirts, the garment is going digital end to end; the brands with clean digital product data will be first to generate their whole catalogue's imagery.
