@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-26](digests/2026/2026-12-26.md) – Harris Poll for Mirakl: half of online Black Friday shoppers used an AI assistant, but 72% of them hit a problem, most often stock or prices the AI got wrong · [Drive images](https://drive.google.com/drive/folders/1X4JTUCXxgM_xITGlUuMM-3HjRUWNpIHl)
 - [2026-12-25](digests/2026/2026-12-25.md) – Italy's Codacons asks the antitrust authority to probe Gucci's GG Marmont pricing after a leaked town hall in which CEO Francesca Bellettini said Gucci had overcharged · [Drive images](https://drive.google.com/drive/folders/1gxW58h7qfr02YnpEcHLWBsXTnawx5e8v)
 - [2026-12-24](digests/2026/2026-12-24.md) – The Arnault family offers €426 a share for the Christian Dior stock it doesn't already own, the next step in collapsing its holding chain above LVMH · [Drive images](https://drive.google.com/drive/folders/1Hicy8mMGZl4sozgiI3ay_r5pNMx1mpoW)
 - [2026-12-23](digests/2026/2026-12-23.md) – US holiday spending runs about 5% ahead of last year, with online growing roughly twice as fast as stores; Adobe puts online apparel at $45.8bn, up 8.1% · [Drive images](https://drive.google.com/drive/folders/1S6Hu52tfozmZVaPUGPFjoI3JqnVmH3Uq)

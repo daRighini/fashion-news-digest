@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T03:58:59+01:00",
+  "drive_day_folder_url": "https://drive.google.com/drive/folders/1X4JTUCXxgM_xITGlUuMM-3HjRUWNpIHl",
+  "sources_checked": [
+    "x.com: signed in; home timeline For you (ELLE, Vogue, InStyle, British Vogue, WWD, Who What Wear); Explore trending (Italy, Christmas-dominated, no fashion topics); Top searches: fashion, outfit, christmas outfit, red carpet, fashion week, wearing (with like thresholds, since 25 Dec), AI fashion, virtual try-on, fashion tech, e-commerce fashion, fashion news, boxing day sale; topic searches: Princess of Wales christmas, Sandringham outfit, Chrome 'try it on'",
+    "tiktok.com: signed in; searches: Creator Search Insights, fashion news, kate middleton christmas outfit, sbs gayo daejeon red carpet, AI fashion (search grid showed no view counts); TikTok Studio Inspiration > Trending > Beauty & Style read; no screen-time limit screen",
+    "TikTok Creator Search Insights: not found (search returns only TikTok's AI summary describing the tool, no official 'View' banner; Studio Inspiration still Trending / Recommended / My inspiration); stand-in used",
+    "theinterline.com (no new pieces since 23 Dec, all covered)",
+    "wwd.com, businessoffashion.com, voguebusiness.com, vogue.com, vogue.co.uk, instyle.com, glossy.co, retaildive.com, modernretail.co, sourcingjournal.com, just-style.com, drapersonline.com (paywall), fashionunited.uk/.com (member teasers), hypebeast.com, highsnobiety.com (no links), thetab.com, sbsstar.net, en.koreadaily.com, mirakl.com; TechCrunch/The Verge via search (nothing new in fashion)",
+    "Boxing Day run: very thin news flow after Christmas; several items are 23-24 Dec stories not covered in earlier digests",
+    "WebFetch permission requests timed out (no one to approve); all articles read in the browser MCP instead",
+    "Images: Drive reachable; 1 image stored (Drive original + repo JPEG preview), 3 link-only (2 public-figure images, 1 recognisable unnamed/possibly AI models); Mirakl, Walmart, Shein, Missacc, Source Fashion images not used (no apparel or not checked)",
+    "Left out: Chrome 'Try it on' (covered 21 Dec), Wolf & Badger AI storefront (covered 11 Dec), Debenhams try-on (18 Dec), Kering-Valentino write-down, H&M-Syre, Nike-Durant (covered 22-24 Dec), Vanast try-on model (CVPR paper from April, resurfaced on X), Valentino Tokyo holiday photo booth (minor), AI-fashion promo posts on X, our own @on_model_ai post",
+    "Drive folder for today: https://drive.google.com/drive/folders/1X4JTUCXxgM_xITGlUuMM-3HjRUWNpIHl"
+  ],
+  "tiktok_search_insights": {
+    "source": "TikTok Studio > Inspiration > Trending > Beauty & Style (all regions): trending posts, not search keywords (Creator Search Insights not available)",
+    "trending_keywords": [
+      {
+        "keyword": "giant stocking sleeping bag, learned to sew for it (#giantstocking)",
+        "category": "Beauty & Style (DIY sewing)",
+        "metric": "2.9M views, 222K likes"
+      },
+      {
+        "keyword": "how to never suffer from a baggy crotch again (#fashion #diy)",
+        "category": "Beauty & Style (fit fix)",
+        "metric": "2.3M views, 261K likes"
+      },
+      {
+        "keyword": "start 'cooking up' your baggy jumpers (#fashion #diy)",
+        "category": "Beauty & Style (knitwear fix)",
+        "metric": "661K views, 58K likes"
+      },
+      {
+        "keyword": "making a pair of shoes for Dr. Doom (#doomsday #marvel)",
+        "category": "Beauty & Style (footwear making)",
+        "metric": "355K views, 21K likes"
+      },
+      {
+        "keyword": "to all men who wondered how expensive the outfit is (#fashion #diy #design)",
+        "category": "Beauty & Style (DIY outfit cost)",
+        "metric": "322K views, 50K likes"
+      }
+    ],
+    "content_gaps": []
+  },
+  "items": [
+    {
+      "id": "2026-12-26-mirakl-harris-half-of-black-friday-shoppers-used-ai",
+      "rank": 1,
+      "category": "Fashion tech & AI",
+      "headline": "Harris Poll for Mirakl: half of online Black Friday shoppers used an AI assistant, but 72% of them hit a problem, most often stock or prices the AI got wrong",
+      "summary": "A survey of 4,049 adults in France, Germany, the UK and the US, run the week after Black Friday, found 49% of online deal shoppers used AI for at least part of their shopping, with Europe ahead (France 60%, Germany 54%) of the US (44%) and UK (42%). 72% of recent AI shoppers ran into at least one issue, typically an out-of-stock product or an expired price or promotion. Trust falls at each step towards payment: 69% would let AI compare products and prices, but only 30% would let it buy without approval, and 78% want the final say. FashionUnited picked the study up on 22 Dec.",
+      "why_it_matters": "Agents already shape fashion discovery, and they fail on bad catalogue data: accurate, complete product imagery and attributes are what an AI shopping agent can trust.",
+      "influence_score": 7,
+      "engagement": {
+        "coverage": "Mirakl release (16 Dec); FashionUnited UK/.com/.fr (22 Dec)"
+      },
+      "entities": {
+        "brands": [],
+        "people": [
+          "Steve Statis Tzikakis"
+        ],
+        "companies": [
+          "Mirakl",
+          "The Harris Poll"
+        ],
+        "events": [
+          "Black Friday 2026"
+        ]
+      },
+      "source_urls": [
+        "https://www.mirakl.com/news/holiday-season-2026-half-online-shoppers-used-ai-but-three-in-four-ai-shoppers-hit-problem/",
+        "https://fashionunited.uk/news/business/study-half-of-online-shoppers-already-use-ai/2026122291963"
+      ],
+      "image": null,
+      "published_at": "2026-12-16",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-asos-ai-models-spokesperson-explains-ai-studio",
+      "rank": 2,
+      "category": "Fashion tech & AI",
+      "headline": "Update: Asos defends its AI studio, saying personalised shopping 'needs far more content than traditional shoots alone can provide', as the backlash moves to TikTok",
+      "summary": "Speaking to The Tab, an Asos spokesperson said the retailer uses AI in its studio to show products in ways that suit shoppers' style, interests and occasions, that every product is still photographed physically, and that a quality-control team reviews images. The piece repeats the insider account of fit models shot in tight Lycra-style suits with garments placed over them, and quotes model Brett Staniland warning on jobs and representation and predicting that mandatory AI disclosure next year will turn customers off. Fashion-journalist TikTok recaps are also leading their weekly round-ups with the story.",
+      "why_it_matters": "The first big-retailer defence of AI models rests on content volume and personalisation, exactly the On-Model pitch, so disclosure and accuracy controls will decide who wins trust.",
+      "influence_score": 7,
+      "engagement": {
+        "coverage": "The Tab (23 Dec); follows Guardian investigation (19 Dec, covered 20-21 Dec)",
+        "tiktok": "@lucytalksfashion weekly fashion-news recap leads with 'asos secretly using AI models' (views not shown)"
+      },
+      "entities": {
+        "brands": [
+          "Asos"
+        ],
+        "people": [
+          "Brett Staniland"
+        ],
+        "companies": [
+          "Asos"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://thetab.com/2026/12/23/asos-explains-as-anger-mounts-over-its-replacement-of-models-with-ai-generated-people",
+        "https://www.tiktok.com/@lucytalksfashion/video/7721838364000996630"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://cdn.thetab.com/uploads/2026/12/Kierans-Picasso-level-featured-images-13-3.png",
+        "image_link": "https://cdn.thetab.com/uploads/2026/12/Kierans-Picasso-level-featured-images-13-3.png",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "The Tab collage of two Asos product images: a model in a brown ribbed sleeveless roll-neck on the app screen, and a close-up with gold heart earrings (recognisable unnamed models, possibly AI-generated; link only)"
+      },
+      "published_at": "2026-12-23",
+      "verified": true,
+      "is_update": true
+    },
+    {
+      "id": "2026-12-26-princess-of-wales-christmas-day-sandringham",
+      "rank": 3,
+      "category": "Celebrity & red carpet",
+      "headline": "The Princess of Wales walks to church at Sandringham in a bow-trimmed brown wool coat and a Lock & Co. pillbox she first wore there in 2014",
+      "summary": "For the royal family's Christmas Day walk to St Mary Magdalene, Catherine wore a new brown wool coat with prominent bows by Maria de la Orden (per InStyle), a chocolate Lock & Co. pillbox hat re-worn from Christmas 2014, Cassandra Goad green chrome-diopside drop earrings ($5,252, first worn on the October Oman state visit), a Gucci checked wool-twill midi skirt, a burgundy Chanel bag and brown suede Gianvito Rossi boots. British Vogue frames it as revisiting a royal favourite. Harriet Sperling, at her first Sandringham Christmas after marrying Peter Phillips, wore a plum velvet Suzannah London dress with a matching fascinator.",
+      "why_it_matters": "Re-wearing plus one new hero piece is the dominant celebrity styling story of the season; the brown-on-brown palette is the colour cue retailers will push into January.",
+      "influence_score": 7,
+      "engagement": {
+        "x": "@RoyallyBelle_ 3.1K likes, 193 reposts, 99 replies; @ThoughtCatalog video 1.7K likes; @BritishVogue 182 likes, 20 reposts; @voguemagazine 95 likes",
+        "coverage": "InStyle, British Vogue, Vogue, HELLO! Canada, woman&home"
+      },
+      "entities": {
+        "brands": [
+          "Maria de la Orden",
+          "Lock & Co.",
+          "Cassandra Goad",
+          "Gucci",
+          "Chanel",
+          "Gianvito Rossi",
+          "Suzannah London"
+        ],
+        "people": [
+          "Catherine, Princess of Wales",
+          "Harriet Sperling",
+          "Peter Phillips"
+        ],
+        "companies": [],
+        "events": [
+          "Royal Christmas Day service, Sandringham"
+        ]
+      },
+      "source_urls": [
+        "https://www.instyle.com/kate-middleton-christmas-earrings-2026-12415259",
+        "https://www.vogue.co.uk/gallery/kate-middleton-christmas-day-outfits",
+        "https://www.instyle.com/harriet-sperling-christmas-sandringham-2026-12414982",
+        "https://x.com/RoyallyBelle_/status/2136486233450635342"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://www.instyle.com/thmb/iM3RcLvcuQ1ScC4j2rJrxzxLV-o=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2311661566-8797653132064e7a9acc45427287255d.jpg",
+        "image_link": "https://www.instyle.com/thmb/iM3RcLvcuQ1ScC4j2rJrxzxLV-o=/750x0/filters:no_upscale():max_bytes(150000):strip_icc():format(webp)/GettyImages-2311661566-8797653132064e7a9acc45427287255d.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Princess of Wales close-up in chocolate felt pillbox hat, green drop earrings and grey-brown coat with black roll-neck, Christmas Day 2026 (Getty, via InStyle; public figure, link only)"
+      },
+      "published_at": "2026-12-25",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-sbs-gayo-daejeon-30th-red-carpet",
+      "rank": 4,
+      "category": "Celebrity & red carpet",
+      "headline": "SBS Gayo Daejeon turns 30 with two Christmas red carpets: Jisoo in a black halter gown with a keyhole and thigh-high slit, IVE's Jang Won-young in low-rise beaded denim",
+      "summary": "SBS's year-end music show ran over two nights for the first time, live from KINTEX in Ilsan on 24 and 25 Dec. On night two BLACKPINK's Jisoo wore a floor-length black halter-neck gown with a keyhole cut-out and high side slit; on night one Jang Won-young paired a white faux-fur crop top with wide, low-rise jeans covered in bead embellishment, and many acts went for Christmas reds, all-white or black. Fan accounts on X pushed red-carpet clips of ITZY's Ryujin in a backless dress and CORTIS's Martin into the tens of thousands of likes.",
+      "why_it_matters": "K-pop red carpets drive outsized social reach for styling; low-rise and embellished denim keep showing up as a youth trend signal.",
+      "influence_score": 6,
+      "engagement": {
+        "x": "@eomcoertis_ (CORTIS Martin) 22K likes, 8.2K reposts; @thinkaboutryu (Ryujin backless dress) 9.4K likes, 1.2K reposts; @AboutMusicYT 7.7K likes; @MIDCYS (ITZY) 4.5K likes; @pourlesjolies (Jisoo) 1.7K likes",
+        "tiktok": "many fan red-carpet clips under 'sbs gayo daejeon red carpet' (views not shown)"
+      },
+      "entities": {
+        "brands": [],
+        "people": [
+          "Jisoo",
+          "Jang Won-young",
+          "Ryujin",
+          "Martin (CORTIS)"
+        ],
+        "companies": [
+          "SBS"
+        ],
+        "events": [
+          "2026 SBS Gayo Daejeon 30th"
+        ]
+      },
+      "source_urls": [
+        "https://sbsstar.net/pages/sbs-gayo-daejeon-2026.html",
+        "https://sbsstar.net/article/N1008910015/blackpinks-jisoo-lights-up-the-sbs-gayo-daejeon-red-carpet-with-an-elegant-smile",
+        "https://en.koreadaily.com/jang-won-young-2026-sbs-gayo-daejeon/",
+        "https://x.com/thinkaboutryu/status/2136353084049916161",
+        "https://x.com/eomcoertis_/status/2136346586347409650"
+      ],
+      "image": {
+        "preview_path": null,
+        "drive_url": null,
+        "drive_file_id": null,
+        "original_url": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/25/30001108656_1280.jpg",
+        "image_link": "https://img.sbs.co.kr/newsnet/etv/upload/2026/12/25/30001108656_1280.jpg",
+        "width": null,
+        "height": null,
+        "bytes": null,
+        "caption": "Jisoo on the SBS Gayo Daejeon 30th red carpet in a black halter gown with keyhole cut-out and thigh-high slit (SBS; public figure, link only)"
+      },
+      "published_at": "2026-12-25",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-shein-shares-below-ipo-groupe-dynamite-rally",
+      "rank": 5,
+      "category": "E-commerce & retail business",
+      "headline": "Year-end scorecard: Shein closes 27% below its IPO price while Canada's Groupe Dynamite jumps 39% in four weeks on a raised outlook",
+      "summary": "FashionUnited notes Shein shares closed at HK$35.58 on 23 Dec, 26.7% below the HK$48.56 paid at the IPO, making it one of the weaker fashion listings since trading began on 1 September. In the same analysis series, Groupe Dynamite (Garage, Dynamite) rose 38.8% in the four weeks to 23 Dec after raising its outlook. Shein's European sales were hit by new EU fees on e-commerce imports, as reported in November.",
+      "why_it_matters": "Investors are rewarding brick-and-click specialty fashion over ultra-cheap cross-border e-commerce, as EU import fees bite.",
+      "influence_score": 5,
+      "engagement": {
+        "coverage": "FashionUnited (24 Dec, member analysis; figures from article teasers)"
+      },
+      "entities": {
+        "brands": [
+          "Shein",
+          "Garage",
+          "Dynamite"
+        ],
+        "people": [],
+        "companies": [
+          "Shein",
+          "Groupe Dynamite"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://fashionunited.uk/news/business/shein-shares-down-27-since-september-ipo/2026122491984",
+        "https://fashionunited.uk/news/business/analysis-groupe-dynamite-wins-back-investors-with-raised-outlook/2026122491983"
+      ],
+      "image": null,
+      "published_at": "2026-12-24",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-walmart-creator-for-advertisers-pilot",
+      "rank": 6,
+      "category": "E-commerce & retail business",
+      "headline": "Walmart pilots 'Creator for Advertisers': brands brief its creator network, and the content runs as paid Meta and TikTok ads measured by Walmart Connect",
+      "summary": "Walmart is joining its four-year-old creator network with its retail-media arm: advertisers submit a brief, Walmart matches creators who make the content, and it is activated as paid social campaigns using Walmart audience data. P&G is among the participants; lessons from the pilot will decide when it opens more widely. Walmart cites Madison & Wall forecasts that paid media behind creator content grows 44% to $52bn in 2026.",
+      "why_it_matters": "Retail media is turning creator content into the default ad unit, raising demand for fast, on-brand product visuals around each campaign.",
+      "influence_score": 5,
+      "engagement": {
+        "coverage": "Retail Dive (23 Dec)"
+      },
+      "entities": {
+        "brands": [
+          "Walmart"
+        ],
+        "people": [
+          "Megan Timberlake"
+        ],
+        "companies": [
+          "Walmart",
+          "Walmart Connect",
+          "Procter & Gamble",
+          "Meta",
+          "TikTok",
+          "Madison & Wall"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+      ],
+      "image": null,
+      "published_at": "2026-12-23",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-sofia-coppola-uniqlo-ut-important-flowers",
+      "rank": 7,
+      "category": "Brands, launches & deals",
+      "headline": "Sofia Coppola's Important Flowers imprint gets a UNIQLO UT women's collection: four white graphic tees, due in Japan in March 2027",
+      "summary": "UNIQLO previewed four white AIRism Cotton T-shirts printed with images from The Important Flowers Planner, a project of Coppola's photography and film imprint. One shows a snapshot-style rose photo over a streaky blue block; others pair a monochrome floral with a yellow strip and a small off-centre image on pale pink, with the imprint's name in pink inside the collar. No exact release day was given.",
+      "why_it_matters": "Graphic-tee drops live or die on fast, consistent on-model imagery across many prints and sizes.",
+      "influence_score": 4,
+      "engagement": {
+        "coverage": "Hypebeast (25 Dec)"
+      },
+      "entities": {
+        "brands": [
+          "UNIQLO",
+          "UT",
+          "Important Flowers"
+        ],
+        "people": [
+          "Sofia Coppola"
+        ],
+        "companies": [
+          "Fast Retailing"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://hypebeast.com/2026/12/sofia-coppola-uniqlo-ut-important-flowers-t-shirts-japan-release"
+      ],
+      "image": {
+        "preview_path": "images/2026/12-26/sofia-coppola-uniqlo-ut.jpg",
+        "drive_url": "https://drive.google.com/file/d/1BGZ5dIYqcqHsdtQWFK5WtHW2SbfBiM1z/view?usp=drivesdk",
+        "drive_file_id": "1BGZ5dIYqcqHsdtQWFK5WtHW2SbfBiM1z",
+        "original_url": "https://hypebeast.com/image/2026/12/25/sofia-coppola-uniqlo-ut-important-flowers-tw.jpg",
+        "image_link": null,
+        "width": 1200,
+        "height": 630,
+        "bytes": 25000,
+        "caption": "White UNIQLO UT tee with a Polaroid-style rose photo over a blue block print, worn on a torso, face not shown (UNIQLO, via Hypebeast; served as AVIF)"
+      },
+      "published_at": "2026-12-25",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-missacc-ai-virtual-try-on-dresses",
+      "rank": 8,
+      "category": "Fashion tech & AI",
+      "headline": "Bridal and occasionwear brand Missacc adds AI virtual try-on for US shoppers: upload a photo, see the dress on you",
+      "summary": "Launched on 24 Dec, the feature lets eligible US customers pick a dress and upload a photo to get an AI-generated image of themselves wearing it, offered as a visual reference without any fit guarantee. It sits alongside Missacc's home try-on and fit-sample services; it excludes Illinois and keeps photos for up to 30 days. The brand runs its own factory and offers custom sizing from 0 to 26W.",
+      "why_it_matters": "Try-on is spreading to small DTC brands, and the Illinois carve-out and 30-day photo retention show biometric-privacy rules shaping the product.",
+      "influence_score": 4,
+      "engagement": {
+        "coverage": "press release via News Minimalist (24 Dec)"
+      },
+      "entities": {
+        "brands": [
+          "Missacc"
+        ],
+        "people": [],
+        "companies": [
+          "Missacc"
+        ],
+        "events": []
+      },
+      "source_urls": [
+        "https://www.newsminimalist.com/articles/missacc-launches-ai-virtual-try-on-for-online-dress-shopping-in-the-us-1bb20216"
+      ],
+      "image": null,
+      "published_at": "2026-12-24",
+      "verified": true,
+      "is_update": false
+    },
+    {
+      "id": "2026-12-26-source-fashion-male-models-catwalk",
+      "rank": 9,
+      "category": "Brands, launches & deals",
+      "headline": "Sourcing show Source Fashion puts male models on its catwalk for the first time at ExCeL London, 19-21 January",
+      "summary": "More than 40% of the show floor now has menswear capabilities, says event director Suzanne Ellingham, so the thrice-daily catwalk, styled by Rebekah Roy under the 'ReGen Futures' theme, will add menswear from exhibitors including Volpe1943, Calvi Blanks, Coton Code Garments x House of Agam and Southern Enterprises.",
+      "why_it_matters": "A January trade show where UK brands meet manufacturers is a natural place to meet buyers who need imagery before samples exist.",
+      "influence_score": 3,
+      "engagement": {
+        "coverage": "Just Style (23 Dec)"
+      },
+      "entities": {
+        "brands": [
+          "Volpe1943",
+          "Calvi Blanks",
+          "Coton Code Garments",
+          "House of Agam",
+          "Southern Enterprises"
+        ],
+        "people": [
+          "Suzanne Ellingham",
+          "Rebekah Roy"
+        ],
+        "companies": [
+          "Source Fashion"
+        ],
+        "events": [
+          "Source Fashion, ExCeL London, Jan 2027"
+        ]
+      },
+      "source_urls": [
+        "https://www.just-style.com/news/source-fashion-male-catwalk/"
+      ],
+      "image": null,
+      "published_at": "2026-12-23",
+      "verified": true,
+      "is_update": false
+    }
+  ]
+}
