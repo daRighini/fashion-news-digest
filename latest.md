@@ -1,128 +1,153 @@
-# Fashion news digest – 27 December 2026
+# Fashion news digest – 28 December 2026
 
-_9 items, 3 of them fashion tech & AI. A thin post-Christmas cycle. **X and TikTok were not checked**: the browser connection needed a new sign-in, so this run used web sources only, and no images could be downloaded (1 link-only)._
+_11 items, 3 of them fashion tech & AI. Another thin holiday cycle, so several items are 22-24 Dec stories not covered before. **X and TikTok were not checked**: the browser tools were missing from this run, so web sources only and no images downloaded (2 link-only)._
 
 ## Top of the night
 
-1. Amazon is in early talks to let OpenAI's and Meta's shopping agents into its store (FT); data access and commissions are unresolved.
-2. FashionUnited's AI-marketing round-up: About You reports 9.2% more GMV from AI product images, and Asos says AI Studios cover 25% of products.
-3. Rain cuts UK Boxing Day footfall 11% by 5pm (high streets -15.5%); Kylie Jenner's two-dress Kardashian Christmas Eve leads celebrity style.
+1. Kiko Kostadinov puts his decade-long ASICS partnership on indefinite pause (Instagram, 27 Dec).
+2. Rachel Zoe's paid ChatGPT styling reel draws fire from top stylists: AI styling becomes a creator-economy flashpoint.
+3. Burberry names actress Sun Qian a global ambassador; Tory Burch launches its Lunar New Year capsule with a Sandra Ng microdrama.
 
 ## Fashion tech & AI
 
-### 1. Update: Amazon is in early talks to let OpenAI's and Meta's shopping agents into its store, days after opening up to Instinct
+### 2. Rachel Zoe's paid ChatGPT styling reel draws fire from celebrity stylists, turning AI styling into a creator-economy flashpoint
 
-The Financial Times reported on 25 Dec that Amazon is discussing how to connect OpenAI's and Meta's shopping assistants to its marketplace. Nothing is signed and the talks are described as slow and early; the sticking points are how much customer data the agents would see and keep, whether Amazon could later charge a commission on sales they send, and payment for Amazon's own data. Blocking outside agents has a visible cost: BrightEdge data cited in the coverage shows Amazon's share of ChatGPT's US shopping citations around Cyber Monday falling from 61.7% to 2.6%, while Walmart's rose to 24.8%. Meta declined to comment and OpenAI did not respond.
+Stylist and TV personality Rachel Zoe posted a sponsored Instagram reel (tagged #ChatGPTPartner) showing how she uses ChatGPT to restyle holiday outfits from her own wardrobe. Stylists including Harry Lambert, who called it "so depressing", Kate Tricarico and Erin Noël criticised the post, while some followers defended her; Zoe's representatives did not comment to Fox News. Zoe had already demoed ChatGPT styling at a Los Angeles event on 18 Nov. The story ran from 22 to 24 Dec (Mashable, Fox News, WERSM) and was not in earlier digests.
 
-**Why it matters for On-Model/PiktID:** If the biggest marketplace opens to general-purpose agents, product imagery and attributes become what those agents read and rank, for every fashion seller listed there.
+**Why it matters for On-Model/PiktID:** OpenAI is paying top fashion names to normalise AI styling; the backlash shows the line people draw is replacing human taste, not using AI as a tool.
 
-Sources: [ecomdaily.com](https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/), [www.digitaltoday.co.kr](https://www.digitaltoday.co.kr/en/view/144001/amazon-weighs-opening-shopping-to-external-ai-talks-with-openai-meta-after-instinct-deal)
+Sources: [www.foxnews.com](https://www.foxnews.com/entertainment/rachel-zoe-faces-industry-backlash-revealing-depressing-ai-styling-routine.amp), [wersm.com](https://wersm.com/rachel-zoe-chatgpt-ai-styling-backlash/)
 
-Influence score: 8/10 · Engagement seen: coverage: Financial Times (25 Dec, paywalled, not opened); Ecomdaily, DigitalToday, Social News XYZ and others (25-26 Dec) · Published: 2026-12-25 · update
+Influence score: 7/10 · Engagement seen: coverage: Fox News (22 Dec), Mashable (23 Dec), WERSM (24 Dec), The Zoe Report · Published: 2026-12-22
 
-### 2. FashionUnited rounds up where AI is paying off in fashion marketing: About You says AI product images drove 9.2% more GMV than studio shots
+### 7. Creative Bloq's 'worst AI slop of 2026' list names Skechers' subway ads and Gucci's Milan teaser images
 
-A FashionUnited explainer (24 Dec, written with AI assistance) collects company- and vendor-reported results from narrow AI uses in fashion marketing. On imagery: About You's Scayle Studios generates product shots and video from one photo and reports 9.2% more gross merchandise volume than studio photography; Asos says its AI Studios now cover 25% of product volume; Bonprix uses an in-house app with AI backgrounds for 70,000-80,000 assets a year; Tendam uses Modelia to plan shoots and animate stills; JD Sports adapts creator shots per market with its own model. On copy and data, Berden says time to publish a product fell 80%, and Primark preferred Claude in a two-month description pilot that produced 70% more descriptions a day.
+Creative Bloq's year-end round-up (24 Dec, syndicated on Yahoo) of the most criticised AI-made brand campaigns includes two fashion names: Skechers, for AI ads in New York subway stations with a generic illustrated look and inconsistent logo after similar criticism the year before, and Gucci, for AI-generated social images promoting its February Milan Fashion Week show. The list also features Colgate, Samsung and Just Eat.
 
-**Why it matters for On-Model/PiktID:** It's a ready list of named European retailers already buying AI product imagery and video, with figures to benchmark On-Model's pitch against (most are self-reported).
+**Why it matters for On-Model/PiktID:** The criticism is about generic, flawed AI output; fashion buyers will ask for product-accurate, on-brand results before they put AI imagery in front of shoppers.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/ai-in-marketing-and-brand-content-what-you-can-do-now/2026122476461)
+Sources: [www.yahoo.com](https://www.yahoo.com/entertainment/articles/worst-ai-slop-2026-colgate-140000050.html)
 
-Influence score: 7/10 · Engagement seen: coverage: FashionUnited (.com, 24 Dec) · Published: 2026-12-24
+Influence score: 5/10 · Engagement seen: coverage: Creative Bloq, syndicated on Yahoo Entertainment (24 Dec) · Published: 2026-12-24
 
-### 6. Bodi.Me's plus-size study shows linear grading leaves dresses too tight at the hip from EU 54
+### 11. Try-on vendor Kivisense touts its live try-on and gesture-controlled AR mirror from GITEX's Dubai startup show
 
-Fit-tech company Bodi.Me ran a two-year study using US, UK and European body data, including more than 300 women measured in Atlanta, New York and Philadelphia in 2025. Comparing three ways of grading a fitted woven dress from EU 36 to 62, it found that two grades adding 4 cm per size at bust, waist and hip fell short of the largest wearer's hip from EU 54, while the third added excess room at the waist. A proposed fourth grade with independent increments from EU 42 kept ease within target across all 14 sizes, but still needs testing on wearers. The Interline wrote it up on 23 Dec.
+In a press release issued on 27 Dec, Kivisense says it demonstrated live virtual try-on for clothing, eyewear, jewellery, watches, shoes and bags, plus an AR mirror with a built-in camera and hands-free product switching, at GITEX Expand North Star (8-10 Dec, Dubai). No retail clients or results are named; this is company-issued material.
 
-**Why it matters for On-Model/PiktID:** Plus-size fit is where on-model imagery most often misleads; showing each size on a matching body type needs grading data like this behind it.
+**Why it matters for On-Model/PiktID:** In-store try-on mirrors are still pitched mostly on demos; shopper-facing results are what retailers will want to see.
 
-Sources: [www.theinterline.com](https://www.theinterline.com/2026/12/23/bodi-me-plus-size-garment-grading/)
+Sources: [www.globenewswire.com](https://www.globenewswire.com/news-release/2026/12/27/3427535/0/en/kivisense-showcases-ai-powered-virtual-try-on-and-ar-retail-innovations-at-gitex-dubai-2026.html)
 
-Influence score: 5/10 · Engagement seen: coverage: The Interline (23 Dec); first presented at 3DBODY.TECH, Lugano, 21 Oct · Published: 2026-12-23
+Influence score: 3/10 · Engagement seen: coverage: GlobeNewswire press release (27 Dec), FLUF repost · Published: 2026-12-27
 
 ## E-commerce & retail business
 
-### 3. Rain hits UK Boxing Day: footfall down 11% year on year by 5pm, high streets down 15.5%, after a flat morning
+### 5. Update: Frasers Group lifts its Burberry exposure to 8.1%, mostly through sold put options
 
-MRI Software's live counts showed UK retail footfall almost level at midday on 26 Dec (-0.2%; shopping centres +6%, market towns +10.5%), before worsening weather pulled it down to -11% by 5pm, with high streets -15.5%, retail parks -10.8% and shopping centres -2%. The comparison is with Boxing Day 2025, which MRI called its strongest rise in more than a decade (+4.4%). Barclays expected Boxing Day spend to fall to £3.0bn from £3.6bn, even though more adults said they planned to shop the Boxing Day (37%) and January (65%) sales. MRI's full-day figures are due on 27 Dec.
+A filing published on 21 Dec shows Mike Ashley's Frasers Group crossed a threshold on 18 Dec, taking its voting-rights exposure in Burberry from 6.05% to 8.10% (about 29.5m voting rights), FashionUnited reported on 23 Dec. Most of it comes from sold put options expiring in March and September 2027, which could oblige Frasers to buy the shares; strike prices and intentions are not disclosed. The stake was 4.16% in July and 7.42% in October; Frasers also holds positions in Hugo Boss, Mulberry and Under Armour.
 
-**Why it matters for On-Model/PiktID:** A weaker in-store Boxing Day pushes more of the January sales online, where product-page imagery does the selling.
+Sources: [fashionunited.com](https://fashionunited.com/news/business/frasers-group-increases-stake-in-burberry-to-8-1-percent/2026122376445)
 
-Sources: [365retail.co.uk](https://365retail.co.uk/uk-boxing-day-footfall-2026-mri-software/), [www.lbc.co.uk](https://www.lbc.co.uk/article/035e830cba914a2b9cd8ca47375d836d-5HjdpwZ_2/)
+Influence score: 5/10 · Engagement seen: coverage: FashionUnited (.com/.uk/.de/.fr/.es, 23 Dec), Milano Finanza · Published: 2026-12-23 · update
 
-Influence score: 7/10 · Engagement seen: coverage: PA via LBC, 365 Retail, AOL and others (26 Dec) · Published: 2026-12-26
+### 6. Saudi Fashion Commission: fashion and beauty added $34bn to the Kingdom's economy in 2025, and Shein and Namshi hold three-quarters of specialist online sales
 
-### 8. Shein's 2026 US trends report: price is the main reason to shop online for 63% of customers, and capri pants topped their category in 44 states
+The commission's annual report puts the sector at 2.7% of Saudi GDP in 2025 (2.6% a year earlier), with the retail market at $32.1bn, up from about $23.5bn in 2021 and forecast at $42.6bn by 2030, Arab News reported on 23 Dec. The sector employs about 364,000 people, 61% of Saudi nationals in it are women, and about 53% of surveyed consumers mostly shop online. Shein and Namshi together take 76.4% of specialist fashion e-commerce value.
 
-Shein's self-published report, based on a customer survey and its own sales, says about 63% of surveyed customers shop online mainly on price and nearly two-thirds spend under $100 a month on fashion. Cotton-blend fitted capri pants ranked first in their category in 44 of 50 states and criss-cross flat sandals in 40; tank tops led apparel in 28 states. Looking to 2027, 61.9% chose neutrals as their top colour and 53.5% expect their style to become more timeless. The survey is self-reported and not representative.
+**Why it matters for On-Model/PiktID:** A fast-growing, online-first Gulf market dominated by two platforms; regional sellers need localised, modest-fashion-aware product imagery at scale.
 
-Sources: [prnewswire.com](https://prnewswire.com/news-releases/shein-unveils-2026-us-trends-report-revealing-the-styles-and-shopping-habits-that-defined-the-year-302974395.html)
+Sources: [arabnews.com](https://arabnews.com/lifestyle/saudi-fashion-commissions-annual-report-highlights-industry-growth-3017484), [english.aawsat.com](https://english.aawsat.com/fashion/5355980-fashion-commission-fashion-beauty-industry-contributed-27-saudi-gdp-2025)
 
-Influence score: 4/10 · Engagement seen: coverage: PR Newswire (23 Dec) · Published: 2026-12-23
+Influence score: 5/10 · Engagement seen: coverage: Arab News, Asharq Al-Awsat, Al Watan (23 Dec); WWD/Sourcing Journal · Published: 2026-12-23
+
+### 8. Delhi High Court bars Shein's Reliance-run India operator from using T-Series music in its social ads
+
+On 24 Dec the court granted T-Series (Super Cassettes Industries) interim relief against NextGen Fast Fashion, the Reliance Retail Ventures subsidiary that runs Shein in India, over unlicensed use of its songs in Instagram and other social ads, BW LegalWorld reports. The defendants are restrained from infringing directly or indirectly; future breaches must be flagged in writing and acted on at once. The case goes to mediation on 7 Jan 2027 and back to court on 9 Feb.
+
+**Why it matters for On-Model/PiktID:** Rights in social ad creative (music, faces, images) are being enforced against fast-fashion platforms; licensing clean, owned assets matters more.
+
+Sources: [www.bwlegalworld.com](https://www.bwlegalworld.com/article/delhi-high-court-restrains-shein-s-india-operator-from-infringing-t-series-copyright-639918), [retailboss.co](https://retailboss.co/delhi-court-restricts-shein-india-ads-using-t-series-recordings/)
+
+Influence score: 5/10 · Engagement seen: coverage: BW LegalWorld (24 Dec), RetailBoss · Published: 2026-12-24
+
+### 10. Indonesian customs seized 1,226 tonnes of illegally imported used clothing and shoes in 2026
+
+Through 20 Dec, customs made 577 seizures of compressed bales of second-hand clothes, shoes, bags and toys worth about Rp69bn, entering via Sumatra, the Riau Islands, Bali and Jakarta's Tanjung Priok, CNN Indonesia reported on 23 Dec (Bisnis put the rise in enforcement at 68%). Used-goods imports are banned under trade regulation 47/2025; the Finance Ministry's Suahasil Nazara floated burning seized bales as fuel in coal power plants.
+
+Sources: [www.cnnindonesia.com](https://www.cnnindonesia.com/ekonomi/20261223173350-532-1442425/bea-cukai-sita-1226-ton-baju-bekas-impor-senilai-rp69-m-pada-2026), [ekonomi.bisnis.com](https://ekonomi.bisnis.com/read/20261223/9/2031755/bea-cukai-gagalkan-1226-ton-impor-pakaian-bekas-selama-2026-penindakan-naik-68)
+
+Influence score: 4/10 · Engagement seen: coverage: CNN Indonesia, Bisnis.com, IDN Times (23 Dec); Retail Brief Asia (27 Dec) · Published: 2026-12-23
 
 ## Brands, launches & deals
 
-### 5. Jefferies cuts 2027 earnings forecasts for Zegna, Prada and Brunello Cucinelli as Chinese shoppers pull back
+### 1. Kiko Kostadinov puts his ASICS partnership on indefinite pause after about a decade of collaborations
 
-Fewer Chinese trips to Europe and weaker luxury appetite led Jefferies to lower its 2027 earnings-per-share forecasts by 11% for Zegna, 4% for Prada Group and 1% for Brunello Cucinelli, the South China Morning Post reported on 24 Dec. The bank sees the Zegna flagship brand holding up relatively well (5.2% organic growth forecast for Q4), but expects continued losses at Thom Browne to weigh on group profit.
+Designer Kiko Kostadinov said on Instagram on 27 Dec that his long-running ASICS work is going on hold ("Now is time for a pause"), thanking the brand's development team, Sneaker News and Hypebeast report. The collaboration, which helped bring technical ASICS runners onto luxury runways (GEL-Kayano, GEL-Quantum and this year's split-toe Tabi models), has no stated reason or end date for the pause, and coverage does not say what happens to scheduled releases. He stepped back once before, in 2020, saying the shoes were becoming better known than his own label.
 
-Sources: [scmp.com](https://scmp.com/business/companies/article/3379153/chinas-luxury-shoppers-are-pulling-back-and-european-fashion-houses-are-feeling-it)
+**Why it matters for On-Model/PiktID:** One of the defining designer-sportswear collabs is going quiet; collab footwear relies on heavy launch imagery, and ASICS's next partner will need it.
 
-Influence score: 6/10 · Engagement seen: coverage: South China Morning Post (24 Dec) · Published: 2026-12-24
+Sources: [sneakernews.com](https://sneakernews.com/2026/12/27/kiko-kostadinov-pauses-asics-partnership/), [hypebeast.com](https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement)
 
-### 7. FullBeauty presses DXL shareholders to back its merger, recommitting to a $20m lender-funded tender at $0.85 a share
+Influence score: 7/10 · Engagement seen: coverage: Sneaker News and Hypebeast (27 Dec); Khanlist aggregation · Published: 2026-12-27
 
-Plus-size retailer FullBeauty (FBB Holdings) says that if Destination XL Group shareholders approve the merger, its lenders will fund a cash tender for up to 23.5 million DXL shares at $0.85, up to $20m, more than double DXL's undisturbed price. Lenders would also cut about $91m of debt, and Oaktree and CEO Jim Fogarty would invest $9.7m at about $1.34 a share. DXL's board opposes the deal, has ended talks with PLP and recommends against Zodiac's rival tender; FullBeauty calls DXL's '$0.36 per tendered share' figure misleading.
+### 4. Tory Burch casts Hong Kong comedy star Sandra Ng and her daughter in a three-part Year of the Sheep microdrama
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/fullbeauty-reaffirms-20-million-dollar-tender-offer-commitment-in-proposed-dxl-merger/2026122576464)
+Tory Burch's Chinese New Year campaign is 'A New Year Story', a three-episode microdrama directed by Christine Yuan in which Sandra Ng plays herself flying abroad to surprise her daughter Jillian Chan and flatmate Yilan Hua (a model), WWD reported. The capsule it promotes (bags, shoes, ready-to-wear, jewellery) leans on red and shearling, with floral-embroidered T Monogram pieces, sheep hang tags and red packets shaped like the Romy bag. It goes on sale from Monday 28 Dec in Greater China and Asia-Pacific stores, select US and European stores and online.
 
-Influence score: 5/10 · Engagement seen: coverage: FashionUnited (25 Dec) · Published: 2026-12-25
+**Why it matters for On-Model/PiktID:** Short serial video is becoming the campaign format for Lunar New Year; brands will need many more on-model shots and clips per capsule.
+
+Sources: [wwd.com](https://wwd.com/fashion-news/designer-luxury/tory-burch-year-of-the-sheep-microdrama-1239511798/), [msnbctv.news](https://msnbctv.news/exclusive-tory-burch-taps-hong-kong-star-sandra-ng-for-year-of-the-sheep-microdrama/)
+
+Influence score: 6/10 · Engagement seen: coverage: WWD exclusive (27-28 Dec), re-posted by aggregators · Published: 2026-12-28
 
 ## Celebrity & red carpet
 
-### 4. Kardashian-Jenner Christmas Eve: Kylie Jenner changes from a red 'snow'-dusted Celia Kritharioti plunge dress into gold beading; Kim leads with a Lorraine Schwartz necklace
+### 3. Burberry names Chinese actress Sun Qian a global brand ambassador
 
-At the family's annual Christmas Eve party on 24 Dec, Kylie Jenner posed first in a red, snow-flecked plunge dress by Greek couturier Celia Kritharioti (E! describes it as red latex with snowflake designs), then switched to a sleeveless, form-fitting beaded gold dress, ELLE reports. Kim Kardashian teased her look through a Lorraine Schwartz diamond necklace, and Khloé shared a strapless metallic dress; designers for Kim's, Khloé's and Kendall's garments were not given in the coverage read. Elsewhere on Christmas social feeds, Jennifer Lopez posed in a silver sequined dress.
+WWD reported on 28 Dec (exclusive) that Burberry has signed Sun Qian, known for 'Wild Bloom', 'Love Story in the 1970s' and 2026's 'The Early Spring', as global ambassador. She has worked with Loewe and Celine and has about 8.5m Weibo and 1.2m Instagram followers. Chief creative officer Daniel Lee called her "effortlessly elegant"; the signing follows Burberry's 'Ever Forward' exhibition in Shanghai, which closed its 170th-anniversary year. No look or campaign images were described.
 
-**Why it matters for On-Model/PiktID:** Two looks a night is now standard for the family's party: holiday partywear sells on the outfit-change story, so one product needs several styled shots.
+**Why it matters for On-Model/PiktID:** Luxury keeps investing in China through local faces; each ambassador means a stream of localised campaign and product imagery.
 
-Image (link only): [Kylie Jenner's two Christmas Eve party dresses (ELLE lead image, credit Instagram; public figure, link only; image not viewed this run, chosen from its caption)](https://s.yimg.com/lo/mysterio/api/9d1743da7dae116438e26ca267ae507b8c99b27ace619078cdf5e02cb3a26f5a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Felle_570%2F212fbe052ec878158e5ea60b91038b01.jpg)
+Image (link only): [WWD lead image for the Sun Qian announcement (public figure, link only; image not viewed this run, chosen as the article's lead image)](https://media.zenfs.com/en/wwd_409/b21cba113a7738edb85fc8eb1c3baa1c.jpg)
 
-Sources: [www.yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/kylie-jenner-snow-dusted-plunge-170733996.html), [www.yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/inside-kardashian-jenner-familys-christmas-174639247.html), [www.inbella.com](https://www.inbella.com/1810073/stars-celebrating-christmas-2026-jennifer-lopez-khloe-kardashian-kate-middleton-and-more/)
+Sources: [www.yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/exclusive-burberry-names-buzzy-chinese-015500374.html), [wwd.com](https://wwd.com/fashion-news/fashion-scoops/burberry-chinese-actress-sun-qian-brand-ambassador-1239512134/)
 
-Influence score: 7/10 · Engagement seen: coverage: E! Online and ELLE (syndicated on Yahoo, 25 Dec); INBELLA round-up (26 Dec) · Published: 2026-12-25
+Influence score: 6/10 · Engagement seen: coverage: WWD exclusive, syndicated on Yahoo (28 Dec); sun qian followers: about 8.5m Weibo, 1.2m Instagram (per WWD) · Published: 2026-12-28
+
+### 9. Mariah Carey's Aspen Christmas wardrobe: fur coats, Gucci Horsebit and monogram boots, and Western hats
+
+Hola! tracked Mariah Carey's holiday looks in Aspen (24 Dec): a cropped sage jacket with oversized chocolate fur trim, black trousers, a corset belt and cognac pointed boots on a Chrome Hearts shopping trip; a cream turtleneck with a belted black jacket and over-the-knee Gucci Horsebit boots; a long grey-and-cream fur over a black midi with beige Gucci monogram stilettos on 21 Dec; and a caramel coat with embroidered cowboy boots and hat. WWD also covered her fur coats on 27 Dec.
+
+Image (link only): [Mariah Carey in Aspen (Hola! lead image, credit BACKGRID/GROSBY GROUP; public figure, link only; image not viewed this run, chosen from its alt text)](https://www.hola.com/us/horizon/landscape/1200/94ec5908eb85-bkgmcson26122002.jpg)
+
+Sources: [www.hola.com](https://www.hola.com/us/celebrities/20261224942938/mariah-carey-diva-glamour-aspen-christmas/), [wwd.com](https://wwd.com/pop-culture/celebrity-news/mariah-carey-dramatic-fur-coats-christmas-aspen-1239512607/)
+
+Influence score: 5/10 · Engagement seen: coverage: Hola! USA (24 Dec), WWD (27 Dec), Complex, The Fashion Spot · Published: 2026-12-24
 
 ## Social trends (X/TikTok)
 
-### 9. FashionUnited's 17 most talked-about fashion moments of 2026, from Bad Bunny's Zara Super Bowl to Dior's six-fingered AI debate
-
-FashionUnited's year-end list ranks the moments that drove the most online conversation in 2026. It includes Bad Bunny's Zara-designed Super Bowl halftime looks, Zendaya and Law Roach's 'method dressing' press tours, Chanel's minimal 'half shoe', the cancelled Met John Galliano exhibition, humanoid robots at Vogue World Milan, Kylie Jenner as the first non-Angel to wear the Victoria's Secret Fantasy Bra, and Pantone's Aqua Splash as 2027 colour. Two AI-adjacent entries: the robots' mostly negative reception, and Dior's animated Christmas short drawing an AI debate over a six-fingered hand.
-
-**Why it matters for On-Model/PiktID:** Both AI moments on the list were backlash stories, a reminder that visible AI flaws, not AI itself, are what audiences punish.
-
-Sources: [fashionunited.com](https://fashionunited.com/news/fashion/fashions-most-talked-about-moments-of-2026/2026122676415)
-
-Influence score: 4/10 · Engagement seen: coverage: FashionUnited (26 Dec) · Published: 2026-12-26
+_No X/TikTok trend items tonight: social platforms could not be checked (browser unavailable)._
 
 ## TikTok search insights
 
-_Not available tonight: the browser MCP (signed-in TikTok session) could not connect, so neither Creator Search Insights nor the TikTok Studio Inspiration stand-in was read._
+_Not available tonight: the browser MCP (signed-in TikTok session) was not available, so neither Creator Search Insights nor the TikTok Studio Inspiration stand-in was read._
 
 **Gap On-Model content could fill:** not assessed this run; last read (26 Dec) pointed to DIY fit fixes and 'what does the outfit cost' explainers.
 
 ## Sources checked
 
-- x.com: not checked – the browser MCP needed a new sign-in and was refused at connection, so no X timeline, Explore or searches this run
-- tiktok.com: not checked (same browser MCP sign-in failure); TikTok Studio stand-in not read
+- x.com: not checked – the browser MCP tools were not available in this session (second night running), so no X timeline, Explore or searches
+- tiktok.com: not checked (browser MCP unavailable); TikTok Studio stand-in not read
 - TikTok Creator Search Insights: not checked (browser unavailable)
-- theinterline.com (on holiday break; Bodi.Me piece from 23 Dec not covered before; Gemell funding is from 3 Dec, skipped)
-- fashionunited.com (just-in list read), wwd.com, glossy.co, scmp.com, 365retail.co.uk, lbc.co.uk (PA), prnewswire.com, ecomdaily.com, digitaltoday.co.kr, yahoo.com (E!, ELLE), inbella.com, retail-week.com, nrf.com, puck.news (teaser); BoF, Vogue Business, Retail Dive, Sourcing Journal, Hypebeast, TechCrunch via WebSearch (nothing new in window)
-- Images: no downloads possible without the browser (workspace can't reach image hosts), so no Drive uploads or repo previews; 1 link-only public-figure image (Kylie Jenner, ELLE); Drive folder reachable but nothing uploaded
-- Left out: Glossy AI shopping-agent brief (covered 23 Dec), agencies' AI-model disclosure push (covered 20-21 Dec), NRF returns preview (18 Dec), Tapstitch $42m (9 Dec), Gemell (3 Dec), Zara try-on figures (old), Bluestar-Hurley sock/underwear licence (minor), Nordstrom/WWD Boxing Day shopping posts
+- theinterline.com (still on holiday break; newest pieces 23 Dec, all covered)
+- fashionunited.com (business and fashion lists), sneakernews.com, yahoo.com (WWD, Creative Bloq, Marie Claire syndication), hola.com, wersm.com, foxnews.com (via search), arabnews.com, bwlegalworld.com, cnnindonesia.com, retailnews.asia, globenewswire.com, msnbctv.news (WWD repost), 15minutenews.com (style feed), digitalfashionacademy.com, just-style.com (teaser), glossy.co (no new pieces in window)
+- Blocked or not fetched: wwd.com (tollbit redirect), hypebeast.com (robots unreachable), businessoffashion.com (site error), drapersonline.com (robots), nytimes.com (permission timed out); BoF, Vogue Business, Retail Dive, Modern Retail, Sourcing Journal, TechCrunch, The Verge via WebSearch (nothing new in window)
+- Images: no downloads possible without the browser (workspace can't reach image hosts), so no Drive uploads or repo previews; 2 link-only public-figure images (Sun Qian/WWD, Mariah Carey/Hola!), neither viewed
 - Drive: folder reachable; no day folder created (no images to upload)
+- Left out: Kendall Jenner's Schiaparelli Christmas Eve look (Kardashian party covered 27 Dec), Ye and Bianca Censori wedding film (couldn't open), Wonbin/Bulgari Seoul pop-up, Explora Journeys x Emily in Paris, NYT best style photos of 2026 (not opened), lululemon class-action notices, Zara try-on figures (old), Glossy AI pieces (Dec 2025/Jan 2026)
 
 ## Possible LinkedIn angles
 
-- Amazon lost its ChatGPT shopping visibility (61.7% to 2.6% of citations) by blocking agents. For fashion brands the lesson is the same: be readable by AI, starting with your product images and data.
-- About You says AI product imagery outsold studio shots by 9.2% in GMV. What should brands measure before and after switching?
-- Bodi.Me shows linear grading breaks from EU 54. Showing every size on a matching body is a fit-data problem before it's an image problem.
+- Rachel Zoe's ChatGPT reel shows where the line is: people accept AI as a tool, not as a replacement for taste. The same holds for AI product imagery.
+- 'Worst AI slop of 2026' lists punish generic, flawed output, not AI itself. Product accuracy is the bar for fashion imagery.
+- Tory Burch's Lunar New Year microdrama: serial short video is the new campaign format, and it multiplies the on-model content each capsule needs.
