@@ -1,419 +1,486 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T03:49:40+01:00",
-  "drive_day_folder_url": null,
-  "sources_checked": [
-    "x.com: not checked – the browser MCP tools were not available in this session (second night running), so no X timeline, Explore or searches",
-    "tiktok.com: not checked (browser MCP unavailable); TikTok Studio stand-in not read",
-    "TikTok Creator Search Insights: not checked (browser unavailable)",
-    "theinterline.com (still on holiday break; newest pieces 23 Dec, all covered)",
-    "fashionunited.com (business and fashion lists), sneakernews.com, yahoo.com (WWD, Creative Bloq, Marie Claire syndication), hola.com, wersm.com, foxnews.com (via search), arabnews.com, bwlegalworld.com, cnnindonesia.com, retailnews.asia, globenewswire.com, msnbctv.news (WWD repost), 15minutenews.com (style feed), digitalfashionacademy.com, just-style.com (teaser), glossy.co (no new pieces in window)",
-    "Blocked or not fetched: wwd.com (tollbit redirect), hypebeast.com (robots unreachable), businessoffashion.com (site error), drapersonline.com (robots), nytimes.com (permission timed out); BoF, Vogue Business, Retail Dive, Modern Retail, Sourcing Journal, TechCrunch, The Verge via WebSearch (nothing new in window)",
-    "Images: no downloads possible without the browser (workspace can't reach image hosts), so no Drive uploads or repo previews; 2 link-only public-figure images (Sun Qian/WWD, Mariah Carey/Hola!), neither viewed",
-    "Drive: folder reachable; no day folder created (no images to upload)",
-    "Left out: Kendall Jenner's Schiaparelli Christmas Eve look (Kardashian party covered 27 Dec), Ye and Bianca Censori wedding film (couldn't open), Wonbin/Bulgari Seoul pop-up, Explora Journeys x Emily in Paris, NYT best style photos of 2026 (not opened), lululemon class-action notices, Zara try-on figures (old), Glossy AI pieces (Dec 2025/Jan 2026)"
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T04:01:09+01:00",
+ "drive_day_folder_url": "https://drive.google.com/drive/folders/1dRXGemfM8GoA-2-LWollYu7xE4IF1He5",
+ "sources_checked": [
+  "x.com: signed in; home timeline (For you), Explore (Trending, Entertainment: no fashion trends, Italy-heavy politics), searches since 27 Dec: fashion news, AI fashion, virtual try-on (Latest), \"AI models\" fashion, red carpet, fashion tech (Latest), fashion e-commerce, outfit viral",
+  "tiktok.com: signed in; For You feed (no posts rendered), searches: fashion news, red carpet outfit, AI fashion, ai fashion show trend, Creator Search Insights; no screen-time limit screen",
+  "TikTok Creator Search Insights: not found (search shows only the AI summary and creator videos, no official banner; not in sidebar; TikTok Studio Analytics still Overview/Content/Viewers/Followers; Inspiration still Trending/Recommended/My inspiration). Stand-in used: Studio Inspiration > Trending > Beauty & Style",
+  "theinterline.com (holiday break; newest pieces 23 Dec, all covered)",
+  "wwd.com incl. Sourcing Journal and Footwear News (read in the browser), glossy.co, pagesix.com/style, hypebeast.com/fashion, drapersonline.com, just-style.com, retaildive.com, modernretail.co, businessoffashion.com (news list; most pieces paywalled), vogue.com/business and celebrity style, harpersbazaar.com, elle.com, techcrunch.com/commerce, petapixel.com, fashionunited.com (article via WebFetch; list pages render empty)",
+  "Not useful: highsnobiety.com (homepage rendered no articles), voguebusiness.com/latest (404, now under vogue.com/business), FashionUnited list pages (empty in browser); WebFetch permission requests timed out, so articles were read in the browser",
+  "Images: 5 apparel/product images stored (Drive + repo previews); 2 link-only public-figure images (Jennifer Lopez, Brooks Nader); RomperJack item left without image (PetaPixel lead is a generic stock photo of a model)",
+  "Drive: day folder 2026/12-29 created and 5 originals uploaded: https://drive.google.com/drive/folders/1dRXGemfM8GoA-2-LWollYu7xE4IF1He5",
+  "Left out: Dior's Lady Dior 2027 post with Rihanna on X (2.4K likes; campaign covered 21 Dec), Burberry/Sun Qian X post (covered 28 Dec), McQueen SS27 pre-collection post on X, Kering-Valentino write-down, Arnault Dior tender offer, Foot Locker Fits, Glossy AI agents piece, Glossy 'Q5' sales week (all covered 22-25 Dec), Vogue Ireland launch (18 Dec), BoF 50-plus influencers and bargain-hunter pieces (paywalled), Lenskart Harry Potter frames (2024 launch resurfacing on X), our own @on_model_ai post"
+ ],
+ "tiktok_search_insights": {
+  "source": "TikTok Studio > Inspiration > Trending > Beauty & Style (all regions): trending posts, not search keywords (Creator Search Insights not available)",
+  "trending_keywords": [
+   {
+    "keyword": "giant stocking sleeping bag, learned to sew for it (#giantstocking)",
+    "category": "Beauty & Style (DIY sewing)",
+    "metric": "3M views, 234K likes"
+   },
+   {
+    "keyword": "shoe repair: full soles, wood-grain bottoms, brass toe plates on wing tips (#shoerepair #asmr)",
+    "category": "Beauty & Style (footwear)",
+    "metric": "445K views, 38K likes"
+   },
+   {
+    "keyword": "#hairstyle (top three trending posts in the category)",
+    "category": "Beauty & Style (hair, beauty-adjacent)",
+    "metric": "3.7M / 2.5M / 741K views"
+   }
   ],
-  "tiktok_search_insights": null,
-  "items": [
-    {
-      "id": "2026-12-28-kiko-kostadinov-pauses-asics",
-      "rank": 1,
-      "category": "Brands, launches & deals",
-      "headline": "Kiko Kostadinov puts his ASICS partnership on indefinite pause after about a decade of collaborations",
-      "summary": "Designer Kiko Kostadinov said on Instagram on 27 Dec that his long-running ASICS work is going on hold (\"Now is time for a pause\"), thanking the brand's development team, Sneaker News and Hypebeast report. The collaboration, which helped bring technical ASICS runners onto luxury runways (GEL-Kayano, GEL-Quantum and this year's split-toe Tabi models), has no stated reason or end date for the pause, and coverage does not say what happens to scheduled releases. He stepped back once before, in 2020, saying the shoes were becoming better known than his own label.",
-      "why_it_matters": "One of the defining designer-sportswear collabs is going quiet; collab footwear relies on heavy launch imagery, and ASICS's next partner will need it.",
-      "influence_score": 7,
-      "engagement": {
-        "coverage": "Sneaker News and Hypebeast (27 Dec); Khanlist aggregation"
-      },
-      "entities": {
-        "brands": [
-          "ASICS",
-          "Kiko Kostadinov"
-        ],
-        "people": [
-          "Kiko Kostadinov"
-        ],
-        "companies": [
-          "ASICS"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://sneakernews.com/2026/12/27/kiko-kostadinov-pauses-asics-partnership/",
-        "https://hypebeast.com/2026/12/kiko-kostadinov-asics-partnership-pause-announcement"
-      ],
-      "image": null,
-      "published_at": "2026-12-27",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-rachel-zoe-chatgpt-styling-backlash",
-      "rank": 2,
-      "category": "Fashion tech & AI",
-      "headline": "Rachel Zoe's paid ChatGPT styling reel draws fire from celebrity stylists, turning AI styling into a creator-economy flashpoint",
-      "summary": "Stylist and TV personality Rachel Zoe posted a sponsored Instagram reel (tagged #ChatGPTPartner) showing how she uses ChatGPT to restyle holiday outfits from her own wardrobe. Stylists including Harry Lambert, who called it \"so depressing\", Kate Tricarico and Erin Noël criticised the post, while some followers defended her; Zoe's representatives did not comment to Fox News. Zoe had already demoed ChatGPT styling at a Los Angeles event on 18 Nov. The story ran from 22 to 24 Dec (Mashable, Fox News, WERSM) and was not in earlier digests.",
-      "why_it_matters": "OpenAI is paying top fashion names to normalise AI styling; the backlash shows the line people draw is replacing human taste, not using AI as a tool.",
-      "influence_score": 7,
-      "engagement": {
-        "coverage": "Fox News (22 Dec), Mashable (23 Dec), WERSM (24 Dec), The Zoe Report"
-      },
-      "entities": {
-        "brands": [
-          "ChatGPT"
-        ],
-        "people": [
-          "Rachel Zoe",
-          "Harry Lambert",
-          "Kate Tricarico",
-          "Erin Noël"
-        ],
-        "companies": [
-          "OpenAI"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.foxnews.com/entertainment/rachel-zoe-faces-industry-backlash-revealing-depressing-ai-styling-routine.amp",
-        "https://wersm.com/rachel-zoe-chatgpt-ai-styling-backlash/"
-      ],
-      "image": null,
-      "published_at": "2026-12-22",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-burberry-sun-qian-ambassador",
-      "rank": 3,
-      "category": "Celebrity & red carpet",
-      "headline": "Burberry names Chinese actress Sun Qian a global brand ambassador",
-      "summary": "WWD reported on 28 Dec (exclusive) that Burberry has signed Sun Qian, known for 'Wild Bloom', 'Love Story in the 1970s' and 2026's 'The Early Spring', as global ambassador. She has worked with Loewe and Celine and has about 8.5m Weibo and 1.2m Instagram followers. Chief creative officer Daniel Lee called her \"effortlessly elegant\"; the signing follows Burberry's 'Ever Forward' exhibition in Shanghai, which closed its 170th-anniversary year. No look or campaign images were described.",
-      "why_it_matters": "Luxury keeps investing in China through local faces; each ambassador means a stream of localised campaign and product imagery.",
-      "influence_score": 6,
-      "engagement": {
-        "coverage": "WWD exclusive, syndicated on Yahoo (28 Dec)",
-        "sun_qian_followers": "about 8.5m Weibo, 1.2m Instagram (per WWD)"
-      },
-      "entities": {
-        "brands": [
-          "Burberry",
-          "Loewe",
-          "Celine"
-        ],
-        "people": [
-          "Sun Qian",
-          "Daniel Lee"
-        ],
-        "companies": [
-          "Burberry"
-        ],
-        "events": [
-          "Burberry 'Ever Forward' exhibition, Shanghai"
-        ]
-      },
-      "source_urls": [
-        "https://www.yahoo.com/entertainment/celebrity/fashion/articles/exclusive-burberry-names-buzzy-chinese-015500374.html",
-        "https://wwd.com/fashion-news/fashion-scoops/burberry-chinese-actress-sun-qian-brand-ambassador-1239512134/"
-      ],
-      "image": {
-        "preview_path": null,
-        "drive_url": null,
-        "drive_file_id": null,
-        "original_url": "https://media.zenfs.com/en/wwd_409/b21cba113a7738edb85fc8eb1c3baa1c.jpg",
-        "image_link": "https://media.zenfs.com/en/wwd_409/b21cba113a7738edb85fc8eb1c3baa1c.jpg",
-        "width": null,
-        "height": null,
-        "bytes": null,
-        "caption": "WWD lead image for the Sun Qian announcement (public figure, link only; image not viewed this run, chosen as the article's lead image)"
-      },
-      "published_at": "2026-12-28",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-tory-burch-sandra-ng-microdrama",
-      "rank": 4,
-      "category": "Brands, launches & deals",
-      "headline": "Tory Burch casts Hong Kong comedy star Sandra Ng and her daughter in a three-part Year of the Sheep microdrama",
-      "summary": "Tory Burch's Chinese New Year campaign is 'A New Year Story', a three-episode microdrama directed by Christine Yuan in which Sandra Ng plays herself flying abroad to surprise her daughter Jillian Chan and flatmate Yilan Hua (a model), WWD reported. The capsule it promotes (bags, shoes, ready-to-wear, jewellery) leans on red and shearling, with floral-embroidered T Monogram pieces, sheep hang tags and red packets shaped like the Romy bag. It goes on sale from Monday 28 Dec in Greater China and Asia-Pacific stores, select US and European stores and online.",
-      "why_it_matters": "Short serial video is becoming the campaign format for Lunar New Year; brands will need many more on-model shots and clips per capsule.",
-      "influence_score": 6,
-      "engagement": {
-        "coverage": "WWD exclusive (27-28 Dec), re-posted by aggregators"
-      },
-      "entities": {
-        "brands": [
-          "Tory Burch"
-        ],
-        "people": [
-          "Sandra Ng",
-          "Jillian Chan",
-          "Yilan Hua",
-          "Tory Burch",
-          "Christine Yuan"
-        ],
-        "companies": [
-          "Tory Burch"
-        ],
-        "events": [
-          "Chinese New Year 2027 (Year of the Sheep)"
-        ]
-      },
-      "source_urls": [
-        "https://wwd.com/fashion-news/designer-luxury/tory-burch-year-of-the-sheep-microdrama-1239511798/",
-        "https://msnbctv.news/exclusive-tory-burch-taps-hong-kong-star-sandra-ng-for-year-of-the-sheep-microdrama/"
-      ],
-      "image": null,
-      "published_at": "2026-12-28",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-frasers-burberry-8-1-percent",
-      "rank": 5,
-      "category": "E-commerce & retail business",
-      "headline": "Update: Frasers Group lifts its Burberry exposure to 8.1%, mostly through sold put options",
-      "summary": "A filing published on 21 Dec shows Mike Ashley's Frasers Group crossed a threshold on 18 Dec, taking its voting-rights exposure in Burberry from 6.05% to 8.10% (about 29.5m voting rights), FashionUnited reported on 23 Dec. Most of it comes from sold put options expiring in March and September 2027, which could oblige Frasers to buy the shares; strike prices and intentions are not disclosed. The stake was 4.16% in July and 7.42% in October; Frasers also holds positions in Hugo Boss, Mulberry and Under Armour.",
-      "why_it_matters": null,
-      "influence_score": 5,
-      "engagement": {
-        "coverage": "FashionUnited (.com/.uk/.de/.fr/.es, 23 Dec), Milano Finanza"
-      },
-      "entities": {
-        "brands": [
-          "Burberry",
-          "Flannels",
-          "Harvey Nichols"
-        ],
-        "people": [
-          "Michael Murray"
-        ],
-        "companies": [
-          "Frasers Group",
-          "Burberry",
-          "Hugo Boss",
-          "Mulberry",
-          "Under Armour"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://fashionunited.com/news/business/frasers-group-increases-stake-in-burberry-to-8-1-percent/2026122376445"
-      ],
-      "image": null,
-      "published_at": "2026-12-23",
-      "verified": true,
-      "is_update": true
-    },
-    {
-      "id": "2026-12-28-saudi-fashion-commission-34bn",
-      "rank": 6,
-      "category": "E-commerce & retail business",
-      "headline": "Saudi Fashion Commission: fashion and beauty added $34bn to the Kingdom's economy in 2025, and Shein and Namshi hold three-quarters of specialist online sales",
-      "summary": "The commission's annual report puts the sector at 2.7% of Saudi GDP in 2025 (2.6% a year earlier), with the retail market at $32.1bn, up from about $23.5bn in 2021 and forecast at $42.6bn by 2030, Arab News reported on 23 Dec. The sector employs about 364,000 people, 61% of Saudi nationals in it are women, and about 53% of surveyed consumers mostly shop online. Shein and Namshi together take 76.4% of specialist fashion e-commerce value.",
-      "why_it_matters": "A fast-growing, online-first Gulf market dominated by two platforms; regional sellers need localised, modest-fashion-aware product imagery at scale.",
-      "influence_score": 5,
-      "engagement": {
-        "coverage": "Arab News, Asharq Al-Awsat, Al Watan (23 Dec); WWD/Sourcing Journal"
-      },
-      "entities": {
-        "brands": [
-          "Shein",
-          "Namshi"
-        ],
-        "people": [],
-        "companies": [
-          "Saudi Fashion Commission",
-          "Shein",
-          "Namshi"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://arabnews.com/lifestyle/saudi-fashion-commissions-annual-report-highlights-industry-growth-3017484",
-        "https://english.aawsat.com/fashion/5355980-fashion-commission-fashion-beauty-industry-contributed-27-saudi-gdp-2025"
-      ],
-      "image": null,
-      "published_at": "2026-12-23",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-creative-bloq-ai-slop-2026-skechers-gucci",
-      "rank": 7,
-      "category": "Fashion tech & AI",
-      "headline": "Creative Bloq's 'worst AI slop of 2026' list names Skechers' subway ads and Gucci's Milan teaser images",
-      "summary": "Creative Bloq's year-end round-up (24 Dec, syndicated on Yahoo) of the most criticised AI-made brand campaigns includes two fashion names: Skechers, for AI ads in New York subway stations with a generic illustrated look and inconsistent logo after similar criticism the year before, and Gucci, for AI-generated social images promoting its February Milan Fashion Week show. The list also features Colgate, Samsung and Just Eat.",
-      "why_it_matters": "The criticism is about generic, flawed AI output; fashion buyers will ask for product-accurate, on-brand results before they put AI imagery in front of shoppers.",
-      "influence_score": 5,
-      "engagement": {
-        "coverage": "Creative Bloq, syndicated on Yahoo Entertainment (24 Dec)"
-      },
-      "entities": {
-        "brands": [
-          "Skechers",
-          "Gucci"
-        ],
-        "people": [],
-        "companies": [
-          "Skechers",
-          "Gucci",
-          "Kering"
-        ],
-        "events": [
-          "Milan Fashion Week February 2026"
-        ]
-      },
-      "source_urls": [
-        "https://www.yahoo.com/entertainment/articles/worst-ai-slop-2026-colgate-140000050.html"
-      ],
-      "image": null,
-      "published_at": "2026-12-24",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-shein-india-t-series-order",
-      "rank": 8,
-      "category": "E-commerce & retail business",
-      "headline": "Delhi High Court bars Shein's Reliance-run India operator from using T-Series music in its social ads",
-      "summary": "On 24 Dec the court granted T-Series (Super Cassettes Industries) interim relief against NextGen Fast Fashion, the Reliance Retail Ventures subsidiary that runs Shein in India, over unlicensed use of its songs in Instagram and other social ads, BW LegalWorld reports. The defendants are restrained from infringing directly or indirectly; future breaches must be flagged in writing and acted on at once. The case goes to mediation on 7 Jan 2027 and back to court on 9 Feb.",
-      "why_it_matters": "Rights in social ad creative (music, faces, images) are being enforced against fast-fashion platforms; licensing clean, owned assets matters more.",
-      "influence_score": 5,
-      "engagement": {
-        "coverage": "BW LegalWorld (24 Dec), RetailBoss"
-      },
-      "entities": {
-        "brands": [
-          "Shein",
-          "T-Series"
-        ],
-        "people": [
-          "Purushaindra Kumar Kaurav"
-        ],
-        "companies": [
-          "NextGen Fast Fashion",
-          "Reliance Retail Ventures",
-          "Super Cassettes Industries"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.bwlegalworld.com/article/delhi-high-court-restrains-shein-s-india-operator-from-infringing-t-series-copyright-639918",
-        "https://retailboss.co/delhi-court-restricts-shein-india-ads-using-t-series-recordings/"
-      ],
-      "image": null,
-      "published_at": "2026-12-24",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-mariah-carey-aspen-christmas-2026",
-      "rank": 9,
-      "category": "Celebrity & red carpet",
-      "headline": "Mariah Carey's Aspen Christmas wardrobe: fur coats, Gucci Horsebit and monogram boots, and Western hats",
-      "summary": "Hola! tracked Mariah Carey's holiday looks in Aspen (24 Dec): a cropped sage jacket with oversized chocolate fur trim, black trousers, a corset belt and cognac pointed boots on a Chrome Hearts shopping trip; a cream turtleneck with a belted black jacket and over-the-knee Gucci Horsebit boots; a long grey-and-cream fur over a black midi with beige Gucci monogram stilettos on 21 Dec; and a caramel coat with embroidered cowboy boots and hat. WWD also covered her fur coats on 27 Dec.",
-      "why_it_matters": null,
-      "influence_score": 5,
-      "engagement": {
-        "coverage": "Hola! USA (24 Dec), WWD (27 Dec), Complex, The Fashion Spot"
-      },
-      "entities": {
-        "brands": [
-          "Gucci",
-          "Chrome Hearts",
-          "Ralph Lauren"
-        ],
-        "people": [
-          "Mariah Carey"
-        ],
-        "companies": [],
-        "events": [
-          "Aspen holidays 2026"
-        ]
-      },
-      "source_urls": [
-        "https://www.hola.com/us/celebrities/20261224942938/mariah-carey-diva-glamour-aspen-christmas/",
-        "https://wwd.com/pop-culture/celebrity-news/mariah-carey-dramatic-fur-coats-christmas-aspen-1239512607/"
-      ],
-      "image": {
-        "preview_path": null,
-        "drive_url": null,
-        "drive_file_id": null,
-        "original_url": "https://www.hola.com/us/horizon/landscape/1200/94ec5908eb85-bkgmcson26122002.jpg",
-        "image_link": "https://www.hola.com/us/horizon/landscape/1200/94ec5908eb85-bkgmcson26122002.jpg",
-        "width": null,
-        "height": null,
-        "bytes": null,
-        "caption": "Mariah Carey in Aspen (Hola! lead image, credit BACKGRID/GROSBY GROUP; public figure, link only; image not viewed this run, chosen from its alt text)"
-      },
-      "published_at": "2026-12-24",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-indonesia-used-clothing-seizures-2026",
-      "rank": 10,
-      "category": "E-commerce & retail business",
-      "headline": "Indonesian customs seized 1,226 tonnes of illegally imported used clothing and shoes in 2026",
-      "summary": "Through 20 Dec, customs made 577 seizures of compressed bales of second-hand clothes, shoes, bags and toys worth about Rp69bn, entering via Sumatra, the Riau Islands, Bali and Jakarta's Tanjung Priok, CNN Indonesia reported on 23 Dec (Bisnis put the rise in enforcement at 68%). Used-goods imports are banned under trade regulation 47/2025; the Finance Ministry's Suahasil Nazara floated burning seized bales as fuel in coal power plants.",
-      "why_it_matters": null,
-      "influence_score": 4,
-      "engagement": {
-        "coverage": "CNN Indonesia, Bisnis.com, IDN Times (23 Dec); Retail Brief Asia (27 Dec)"
-      },
-      "entities": {
-        "brands": [],
-        "people": [
-          "Suahasil Nazara"
-        ],
-        "companies": [
-          "Indonesian Directorate General of Customs and Excise"
-        ],
-        "events": []
-      },
-      "source_urls": [
-        "https://www.cnnindonesia.com/ekonomi/20261223173350-532-1442425/bea-cukai-sita-1226-ton-baju-bekas-impor-senilai-rp69-m-pada-2026",
-        "https://ekonomi.bisnis.com/read/20261223/9/2031755/bea-cukai-gagalkan-1226-ton-impor-pakaian-bekas-selama-2026-penindakan-naik-68"
-      ],
-      "image": null,
-      "published_at": "2026-12-23",
-      "verified": true,
-      "is_update": false
-    },
-    {
-      "id": "2026-12-28-kivisense-live-try-on-gitex",
-      "rank": 11,
-      "category": "Fashion tech & AI",
-      "headline": "Try-on vendor Kivisense touts its live try-on and gesture-controlled AR mirror from GITEX's Dubai startup show",
-      "summary": "In a press release issued on 27 Dec, Kivisense says it demonstrated live virtual try-on for clothing, eyewear, jewellery, watches, shoes and bags, plus an AR mirror with a built-in camera and hands-free product switching, at GITEX Expand North Star (8-10 Dec, Dubai). No retail clients or results are named; this is company-issued material.",
-      "why_it_matters": "In-store try-on mirrors are still pitched mostly on demos; shopper-facing results are what retailers will want to see.",
-      "influence_score": 3,
-      "engagement": {
-        "coverage": "GlobeNewswire press release (27 Dec), FLUF repost"
-      },
-      "entities": {
-        "brands": [
-          "Kivisense"
-        ],
-        "people": [
-          "Steven Zhang"
-        ],
-        "companies": [
-          "Kivisense"
-        ],
-        "events": [
-          "GITEX Expand North Star 2026"
-        ]
-      },
-      "source_urls": [
-        "https://www.globenewswire.com/news-release/2026/12/27/3427535/0/en/kivisense-showcases-ai-powered-virtual-try-on-and-ar-retail-innovations-at-gitex-dubai-2026.html"
-      ],
-      "image": null,
-      "published_at": "2026-12-27",
-      "verified": true,
-      "is_update": false
-    }
-  ]
+  "content_gaps": []
+ },
+ "items": [
+  {
+   "id": "2026-12-29-gucci-responds-codacons-marmont",
+   "rank": 1,
+   "category": "Brands, launches & deals",
+   "headline": "Update: Gucci answers Codacons' antitrust complaint, saying the leaked Bellettini clips are out of context and it will cooperate with the regulator",
+   "summary": "On 28 Dec Gucci responded to the complaint Italian consumer group Codacons filed on 24 Dec with the competition authority over GG Marmont bag pricing. A spokesperson said the circulating videos are selected excerpts from an internal town hall in Florence in early December that 'do not reflect the substance or spirit of the discussion', and that Gucci will provide any clarification the authority needs. In the clips CEO Francesca Bellettini traces the bag's price rising from about €1,700 to €2,300 while leather cost fell from about €80 to €40 per square foot; WWD notes a new-generation Marmont in lamb leather launched in mid-2025 without a price rise. Codacons argues buyers may have paid for quality that wasn't there, citing Italy's consumer code on misleading practices.",
+   "why_it_matters": "Luxury's price-versus-quality gap is now a regulatory and reputational issue; accurate, detailed product imagery that shows materials honestly becomes part of the trust story.",
+   "influence_score": 7,
+   "engagement": {
+    "coverage": "WWD (28 Dec, 15:27 UTC), FashionUnited (28 Dec), FashionUnited post on X (1 like)",
+    "x_post": "https://x.com/FashionUnited/status/2137527874760401135"
+   },
+   "entities": {
+    "brands": [
+     "Gucci"
+    ],
+    "people": [
+     "Francesca Bellettini",
+     "Luca de Meo"
+    ],
+    "companies": [
+     "Kering",
+     "Codacons",
+     "Autorità Garante della Concorrenza e del Mercato"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/business-news/business-features/gucci-responds-antitrust-complaint-bellettini-video-1239513140/",
+    "https://fashionunited.com/news/fashion/guccis-bellettini-says-we-ripped-off-the-consumer-as-codacons-files-antitrust-complaint/2026122876470"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-29/gucci-marmont.jpg",
+    "drive_url": "https://drive.google.com/file/d/1i9f3erPsdaiEalmCTffKZCJ2DCnaV1OP/view?usp=drivesdk",
+    "drive_file_id": "1i9f3erPsdaiEalmCTffKZCJ2DCnaV1OP",
+    "original_url": "https://wwd.com/wp-content/uploads/2026/09/Gucci-preowned-mini-marmont-shoulder-bag-sale.jpeg",
+    "image_link": null,
+    "width": 1500,
+    "height": 1500,
+    "bytes": 677261,
+    "caption": "Black quilted GG Marmont mini shoulder bag with gold GG hardware, product shot on white (WWD lead image, originally from a September 2026 pre-owned sale story)"
+   },
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": true
+  },
+  {
+   "id": "2026-12-29-wgaca-customs-fraud-lawsuit",
+   "rank": 2,
+   "category": "E-commerce & retail business",
+   "headline": "US government sues luxury resale platform What Goes Around Comes Around, alleging $30m+ in dodged duties and illegal exotic-skin imports",
+   "summary": "The US Attorney's Office for the Southern District of New York, CBP and the Fish and Wildlife Service filed a complaint last week in Manhattan federal court against WGACA and CEO Seth Weisser, Sourcing Journal reported on 28 Dec. They allege that from 2010 to at least 2023 the company avoided more than $30m in duties and fees and brought in over 1,000 crocodile, alligator, python and lizard items without wildlife paperwork, using staff luggage, undervalued labels, cowhide mislabelling and more than $100m of Japanese parcels sent without formal entry. WGACA did not respond to the outlet's request for comment.",
+   "why_it_matters": "Resale platforms run on sourcing and provenance claims; enforcement pressure will push them toward better item documentation, including consistent product photography.",
+   "influence_score": 6,
+   "engagement": {
+    "coverage": "Sourcing Journal on WWD (28 Dec, 19:13 UTC), WWD homepage lead"
+   },
+   "entities": {
+    "brands": [
+     "What Goes Around Comes Around"
+    ],
+    "people": [
+     "Seth Weisser",
+     "Jamie McDonald",
+     "Doug Ault"
+    ],
+    "companies": [
+     "What Goes Around Comes Around",
+     "US Customs and Border Protection",
+     "US Fish and Wildlife Service"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/sourcing-journal/industry-news/what-goes-around-comes-around-lawsuit-customs-fraud-exotic-skins-trade-duties-1239513805/"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-29/wgaca.jpg",
+    "drive_url": "https://drive.google.com/file/d/15oDHhUuJTtU9QpYaQ0Fv0mphf3Sa0wbP/view?usp=drivesdk",
+    "drive_file_id": "15oDHhUuJTtU9QpYaQ0Fv0mphf3Sa0wbP",
+    "original_url": "https://wwd.com/wp-content/uploads/2026/12/wgaca.jpg",
+    "image_link": null,
+    "width": 1000,
+    "height": 673,
+    "bytes": 185928,
+    "caption": "WGACA store window: two mannequins in black and denim looks with a Chanel surfboard and balls (no people)"
+   },
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-glossy-edited-discounting-2026",
+   "rank": 3,
+   "category": "E-commerce & retail business",
+   "headline": "Edited data for Glossy: Asos cut the share of its range on sale from 61% to 44% in 2026, Aritzia and Ssense also discounted less",
+   "summary": "Retail analytics firm Edited told Glossy (28 Dec) that Aritzia's discounted share fell from 64% to 51%, Ssense's from 68% to 57% and Asos's from 61% to 44%. Across US apparel 45% of products were discounted (47% in 2025), with premium down from 54% to 47% and luxury from 41% to 34%, while average discount depth barely moved (down one point to 45%). Edited's analyst says the discipline started at the buying stage; US homepage and email promotions fell 8% year on year.",
+   "why_it_matters": "Fewer markdowns means more full-price selling, which raises the value of product pages that convert, and of imagery that sells fit and quality without a discount.",
+   "influence_score": 6,
+   "engagement": {
+    "coverage": "Glossy (28 Dec); Glossy post on X (1 like, 1 reply)",
+    "x_post": "https://x.com/glossyco/status/2137519265976635822"
+   },
+   "entities": {
+    "brands": [
+     "Aritzia",
+     "Asos",
+     "Ssense",
+     "Derek Lam",
+     "Cuyana"
+    ],
+    "people": [
+     "Krista Corrigan",
+     "Raphael Estripeau"
+    ],
+    "companies": [
+     "Edited",
+     "Glossy"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://www.glossy.co/fashion/fashion-retailers-discounting-full-price-sales-2026/"
+   ],
+   "image": null,
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-romperjack-model-ai-ads-lawsuit",
+   "rank": 4,
+   "category": "Fashion tech & AI",
+   "headline": "A model sues clothing brand RomperJack, alleging it turned photos from an unpaid 2021 shoot into AI-generated ads and video without a release",
+   "summary": "Los Angeles model and actor Jeffrey S. Stanfield has filed a federal suit in the Central District of California against Cooper Street LLC, which runs RomperJack, PetaPixel reported (23 Dec, citing PPC Land). He says he was paid in clothing for a 2021 Santa Monica shoot, signed no release, and that after the brand changed hands it used AI to generate new images and a moving video of him for Instagram ads, altering his body, pose and setting while keeping his recognisable face. Not covered in earlier digests.",
+   "why_it_matters": "Likeness consent is the legal fault line for AI fashion imagery; synthetic or licensed identities and face anonymisation (EraseID) are the safe path for brands.",
+   "influence_score": 6,
+   "engagement": {
+    "coverage": "PetaPixel (23 Dec), PPC Land"
+   },
+   "entities": {
+    "brands": [
+     "RomperJack"
+    ],
+    "people": [
+     "Jeffrey S. Stanfield"
+    ],
+    "companies": [
+     "Cooper Street LLC"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://petapixel.com/2026/12/23/model-sues-fashion-company-for-allegedly-turning-his-photos-into-ai-generated-ads/"
+   ],
+   "image": null,
+   "published_at": "2026-12-23",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-tiktok-ai-fashion-show-trend",
+   "rank": 5,
+   "category": "Social trends (X/TikTok)",
+   "headline": "TikTok's 'AI fashion show' trend: CapCut templates turn a selfie into a runway walk with front-row reactions",
+   "summary": "Searching 'AI fashion' and 'ai fashion show trend' on TikTok surfaces a wave of near-identical clips posted 26-28 Dec using CapCut templates that put the creator on a catwalk, often captioned along the lines of 'as if AI made this so realistic'. The top-liked one seen (@pawandhanoa1, 27 Dec) had 20.9K likes and 777 shares; tutorials and template posts sit alongside it, and on X creators push the same 'front row at fashion week' AI video prompts. Engagement figures are from the posts as seen; no news outlet has written it up.",
+   "why_it_matters": "Consumers now expect to see themselves in fashion imagery; the same tech that powers a playful runway video powers on-model product shots, and brands can borrow the format.",
+   "influence_score": 5,
+   "engagement": {
+    "tiktok_top_post": "20.9K likes, 66 comments, 777 shares (@pawandhanoa1, 27 Dec)",
+    "tiktok_search": "'AI fashion' search dominated by CapCut fashion-show trend posts from the past 48h",
+    "x": "@claire44 / @keennyola AI front-row clips (no counts visible)"
+   },
+   "entities": {
+    "brands": [
+     "CapCut",
+     "TikTok"
+    ],
+    "people": [],
+    "companies": [
+     "ByteDance"
+    ],
+    "events": []
+   },
+   "source_urls": [
+    "https://www.tiktok.com/@pawandhanoa1/video/7723846163782192436",
+    "https://www.tiktok.com/@lyshaals/video/7724464511356308775",
+    "https://www.tiktok.com/@user2312450393252/video/7723442383198702862",
+    "https://x.com/keennyola/status/2137453748385464364"
+   ],
+   "image": null,
+   "published_at": "2026-12-27",
+   "verified": false,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-guest-in-residence-danny-coops",
+   "rank": 6,
+   "category": "Brands, launches & deals",
+   "headline": "Gigi Hadid's Guest in Residence and Bradley Cooper's Danny & Coop's cheesesteak shop drop a cashmere beanie capsule",
+   "summary": "Hadid's cashmere label and Cooper's East Village cheesesteak restaurant announced four embroidered 'Danny & Coop's' cashmere beanies (navy, red, ivory, camel) on Instagram, with 'very limited quantities' sold only in person at the restaurant, Page Six reported on 28 Dec. Cooper has long worn the brand and appeared in a 2023 Guest in Residence back-in-stock post. Prices were not given.",
+   "why_it_matters": "Celebrity-founder knitwear plus a restaurant drop is the small-batch merch model; tiny capsules still need full product imagery fast.",
+   "influence_score": 5,
+   "engagement": {
+    "coverage": "Page Six (28 Dec, 19:57 UTC); Instagram post by @dannyandcoops (counts not seen)"
+   },
+   "entities": {
+    "brands": [
+     "Guest in Residence",
+     "Danny & Coop's"
+    ],
+    "people": [
+     "Gigi Hadid",
+     "Bradley Cooper"
+    ],
+    "companies": [],
+    "events": []
+   },
+   "source_urls": [
+    "https://pagesix.com/2026/12/28/style/gigi-hadid-and-bradley-cooper-announce-fashion-collaboration/"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-29/guest-in-residence-danny-coops.jpg",
+    "drive_url": "https://drive.google.com/file/d/1VApjGMyj5IXasE_vVkFu00oZJ1lALxPB/view?usp=drivesdk",
+    "drive_file_id": "1VApjGMyj5IXasE_vVkFu00oZJ1lALxPB",
+    "original_url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/gigi-hadid-bradley-cooper-take-153210163.jpg",
+    "image_link": null,
+    "width": 2000,
+    "height": 3611,
+    "bytes": 1669515,
+    "caption": "Danny & Coop's x Guest in Residence announcement graphic: four embroidered cashmere beanies in navy, red, ivory and camel (dannyandcoops/Instagram via Page Six; no people)"
+   },
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-holiday-2026-wrap-returns-foot-traffic",
+   "rank": 7,
+   "category": "E-commerce & retail business",
+   "headline": "Update: US holiday wrap: sales up 5.4% to $883bn but apparel only +4%, apparel store visits down 8.6%, and a heavier returns season ahead",
+   "summary": "GhostCom Analytics puts US core retail sales at $883bn for 1 Nov-24 Dec, up 5.4% (3.2% after inflation), with online up roughly 10-14% and apparel up 4% as warm weather hurt coats and sweaters; Visa saw online spending up 9.8% against 3.2% in stores (Sourcing Journal, 28 Dec). MRI Software says apparel-store visits fell 8.6% and department stores 6.9% over the season, before a strong post-Christmas weekend (WWD, 28 Dec). Analysts and the NRF expect higher return rates than last year.",
+   "why_it_matters": "Online keeps taking the growth while returns rise; better fit and look information on product pages is the lever that reduces January returns.",
+   "influence_score": 5,
+   "engagement": {
+    "coverage": "Sourcing Journal on WWD (28 Dec), WWD (28 Dec)"
+   },
+   "entities": {
+    "brands": [],
+    "people": [
+     "Michael McNamara",
+     "Carla Hinson",
+     "Lisa Ellis"
+    ],
+    "companies": [
+     "GhostCom Analytics",
+     "Visa",
+     "MRI Software",
+     "Placer.ai",
+     "National Retail Federation"
+    ],
+    "events": [
+     "Holiday 2026"
+    ]
+   },
+   "source_urls": [
+    "https://wwd.com/sourcing-journal/industry-news/holiday-sales-rose-on-paper-but-inflation-and-returns-loom-1239513471/",
+    "https://wwd.com/business-news/real-estate/holiday-2026-foot-traffic-reports-1239513807/"
+   ],
+   "image": null,
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": true
+  },
+  {
+   "id": "2026-12-29-jennifer-lopez-christmas-16arlington",
+   "rank": 8,
+   "category": "Celebrity & red carpet",
+   "headline": "Update: Jennifer Lopez's Christmas look named: a sequinned 16Arlington gown, feathered Valentino heels and Cartier Panthère jewels",
+   "summary": "Lopez's Christmas Instagram posts show a long silver sequinned 16Arlington column gown with long sleeves, worn with sequin-and-feather Valentino heels and a Cartier Panthère ring and matching earrings, Page Six reported on 28 Dec; on Christmas morning she switched to wintry-print Dore & Rose silk pyjamas matching her family. The 27 Dec digest mentioned the silver dress without a designer.",
+   "why_it_matters": "A designer-tagged holiday look from a top celebrity is exactly the 'shop the look' content retailers rush to recreate on product pages.",
+   "influence_score": 4,
+   "engagement": {
+    "coverage": "Page Six (28 Dec, 18:40 UTC); Lopez Instagram posts (counts not seen)"
+   },
+   "entities": {
+    "brands": [
+     "16Arlington",
+     "Valentino",
+     "Cartier",
+     "Dore & Rose"
+    ],
+    "people": [
+     "Jennifer Lopez"
+    ],
+    "companies": [],
+    "events": [
+     "Christmas 2026"
+    ]
+   },
+   "source_urls": [
+    "https://pagesix.com/2026/12/28/style/jennifer-lopezs-glam-christmas-look-includes-cartier-jewelry-sequins-and-feathers/"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/jennifer-lopez-christmas-2026-153074800.jpg",
+    "image_link": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/jennifer-lopez-christmas-2026-153074800.jpg",
+    "width": null,
+    "height": null,
+    "bytes": null,
+    "caption": "Jennifer Lopez by her Christmas tree in a long-sleeved silver sequinned 16Arlington gown and embellished heels (Jennifer Lopez/Instagram via Page Six; public figure, link only)"
+   },
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": true
+  },
+  {
+   "id": "2026-12-29-pelle-pelle-knicks-champs-jacket",
+   "rank": 9,
+   "category": "Brands, launches & deals",
+   "headline": "Pelle Pelle releases a leather 'Finals Champs' jacket for the Knicks' 2026 NBA title in four colourways",
+   "summary": "After the 'For the City' Knicks jacket Alicia Keys wore at the parade, Pelle Pelle has a championship piece: plush leather with a pieced New York skyline, layered 'New York NBA Champs' lettering, a rhinestone-and-leather trophy on the back and sleeve tributes including the Statue of Liberty, Hypebeast reported on 28 Dec. Colourways include Royal/Black/Gold and Orange/Black/Royal; price was not given in the part read.",
+   "why_it_matters": "Event-driven merch has a short sales window; brands need product and on-model imagery the day the drop goes live.",
+   "influence_score": 3,
+   "engagement": {
+    "coverage": "Hypebeast (28 Dec)"
+   },
+   "entities": {
+    "brands": [
+     "Pelle Pelle",
+     "New York Knicks"
+    ],
+    "people": [
+     "Marc Buchanan",
+     "Alicia Keys"
+    ],
+    "companies": [],
+    "events": [
+     "2026 NBA Finals"
+    ]
+   },
+   "source_urls": [
+    "https://hypebeast.com/2026/12/pelle-pelle-finals-champs-jacket-knicks-release-info"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-29/pelle-pelle-knicks.jpg",
+    "drive_url": "https://drive.google.com/file/d/18QD2E0xXPHIvumbguokSFEow-JXIEc2L/view?usp=drivesdk",
+    "drive_file_id": "18QD2E0xXPHIvumbguokSFEow-JXIEc2L",
+    "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fpelle-pelle-finals-champs-jacket-knicks-release-info-tw.jpg",
+    "image_link": null,
+    "width": 800,
+    "height": 400,
+    "bytes": 34149,
+    "caption": "Back of the Pelle Pelle Finals Champs jacket in royal blue and black leather with a rhinestone trophy and Knicks crest (Hypebeast; product only)"
+   },
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-one-piece-uniqlo-kumamoto",
+   "rank": 10,
+   "category": "Brands, launches & deals",
+   "headline": "Eiichiro Oda draws the Straw Hats in Kumamoto for two charity UNIQLO UTme! tees sold only in the prefecture",
+   "summary": "The ONE PIECE x UNIQLO Kumamoto Recovery Project tees use a new Oda illustration of the crew exploring Kumamoto with mascot Kumamon, Hypebeast reported (27 Dec). They are made through UNIQLO's UTme! print service, sold at nine Kumamoto stores for ¥1,990 (adults) and ¥1,500 (kids), with sales supporting disaster recovery in the prefecture.",
+   "why_it_matters": "Hyper-local, print-led drops multiply SKUs and sizes; fast, consistent on-model shots of graphic tees are the bottleneck.",
+   "influence_score": 3,
+   "engagement": {
+    "coverage": "Hypebeast (27 Dec)"
+   },
+   "entities": {
+    "brands": [
+     "UNIQLO",
+     "ONE PIECE",
+     "UTme!"
+    ],
+    "people": [
+     "Eiichiro Oda"
+    ],
+    "companies": [
+     "Fast Retailing"
+    ],
+    "events": [
+     "Kumamoto Recovery Project"
+    ]
+   },
+   "source_urls": [
+    "https://hypebeast.com/2026/12/one-piece-uniqlo-collaboration-collection-release-info"
+   ],
+   "image": {
+    "preview_path": "images/2026/12-29/one-piece-uniqlo.jpg",
+    "drive_url": "https://drive.google.com/file/d/1Hh7VYpJtj033NqZVPj9-Wbac-avPGmZv/view?usp=drivesdk",
+    "drive_file_id": "1Hh7VYpJtj033NqZVPj9-Wbac-avPGmZv",
+    "original_url": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fone-piece-uniqlo-collaboration-collection-release-info-tw.jpg",
+    "image_link": null,
+    "width": 800,
+    "height": 400,
+    "bytes": 8549,
+    "caption": "White UNIQLO tee with Oda's Straw Hat crew and Kumamon illustration (Hypebeast; product only)"
+   },
+   "published_at": "2026-12-27",
+   "verified": true,
+   "is_update": false
+  },
+  {
+   "id": "2026-12-29-brooks-nader-ugg-aspen",
+   "rank": 11,
+   "category": "Celebrity & red carpet",
+   "headline": "Brooks Nader and her sisters do coordinated furs in Aspen, with Brooks in chestnut Uggs",
+   "summary": "Spotted in Aspen on 27 Dec, Brooks Nader wore a honey mid-thigh fur coat over a white sleeveless turtleneck crop top, grey-white low-rise lounge pants, chestnut Ugg boots, a taupe-brown leather mini bag and oversized sunglasses, FN reported (28 Dec); sister Sarah Jane wore a brown fur jacket and Mary Holland a black tailored coat with white trousers and a Western buckle belt. Nader recently won FN's Style Influencer of the Year.",
+   "why_it_matters": null,
+   "influence_score": 3,
+   "engagement": {
+    "coverage": "Footwear News on WWD (28 Dec)"
+   },
+   "entities": {
+    "brands": [
+     "Ugg"
+    ],
+    "people": [
+     "Brooks Nader",
+     "Sarah Jane Nader",
+     "Mary Holland Nader"
+    ],
+    "companies": [],
+    "events": []
+   },
+   "source_urls": [
+    "https://wwd.com/footwear-news/shoe-trends/brooks-nader-uggs-aspen-colorado-1239513845/"
+   ],
+   "image": {
+    "preview_path": null,
+    "drive_url": null,
+    "drive_file_id": null,
+    "original_url": "https://wwd.com/wp-content/uploads/2026/12/brooks-nader-aspen-colorado-UGG-boots-fur-coat.png",
+    "image_link": "https://wwd.com/wp-content/uploads/2026/12/brooks-nader-aspen-colorado-UGG-boots-fur-coat.png",
+    "width": null,
+    "height": null,
+    "bytes": null,
+    "caption": "Brooks Nader in Aspen in a honey fur coat over a white turtleneck, with a close-up of chestnut Ugg boots and white lounge pants (FN; public figure, link only)"
+   },
+   "published_at": "2026-12-28",
+   "verified": true,
+   "is_update": false
+  }
+ ]
 }
