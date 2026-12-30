@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-30](digests/2026/2026-12-30.md) – Update: a second leaked Gucci town-hall clip shows Kering CEO Luca de Meo saying top clients are 'milked like cows' · no Drive images tonight
 - [2026-12-29](digests/2026/2026-12-29.md) – Update: Gucci answers Codacons' antitrust complaint, saying the leaked Bellettini clips are out of context and it will cooperate with the regulator · [Drive images](https://drive.google.com/drive/folders/1dRXGemfM8GoA-2-LWollYu7xE4IF1He5)
 - [2026-12-28](digests/2026/2026-12-28.md) – Kiko Kostadinov puts his ASICS partnership on indefinite pause after about a decade of collaborations · no Drive images tonight
 - [2026-12-27](digests/2026/2026-12-27.md) – Update: Amazon is in early talks to let OpenAI's and Meta's shopping agents into its store, days after opening up to Instinct · no Drive images tonight

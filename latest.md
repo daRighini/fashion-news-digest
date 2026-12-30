@@ -1,183 +1,144 @@
-# Fashion news digest – 29 December 2026
+# Fashion news digest – 30 December 2026
 
-_11 items, 2 of them fashion tech & AI (the holiday week left little AI news worth ranking; plus an AI social trend). X and TikTok were checked signed in. Creator Search Insights still not available. 5 images stored, 2 link-only._
+_10 items, 2 of them fashion tech & AI (holiday week, little new AI news). **The home browser was offline**, so X, TikTok and Creator Search Insights were not checked and no images could be saved; 2 link-only images. Sources were read via web search and fetch._
 
 ## Top of the night
 
-1. Gucci answers Codacons: the Bellettini 'ripped off' clips are out of context, and it will cooperate with Italy's antitrust authority.
-2. US prosecutors sue resale platform What Goes Around Comes Around over $30m+ in alleged dodged duties and exotic-skin imports.
-3. Edited data: Asos, Aritzia and Ssense put far less of their ranges on sale in 2026; a model also sues RomperJack over AI ads made from his photos.
+1. Kering CEO Luca de Meo is caught on a leaked Gucci town-hall clip saying top clients are 'milked like cows'; Kering says it's out of context.
+2. Kim Bekker leaves Isabel Marant and the founder takes back the design studio; Bekker is tipped for Chloé.
+3. BHV Marais, the Paris store that hosted Shein's first permanent shop, closed for good on 27 Dec after 170 years.
 
 ## Fashion tech & AI
 
-### 4. A model sues clothing brand RomperJack, alleging it turned photos from an unpaid 2021 shoot into AI-generated ads and video without a release
+### 4. Shopify shares hit a record as analysts bet on agentic shopping; Scotiabank cites 5.8x AI-driven traffic growth over BFCM
 
-Los Angeles model and actor Jeffrey S. Stanfield has filed a federal suit in the Central District of California against Cooper Street LLC, which runs RomperJack, PetaPixel reported (23 Dec, citing PPC Land). He says he was paid in clothing for a 2021 Santa Monica shoot, signed no release, and that after the brand changed hands it used AI to generate new images and a moving video of him for Instagram ads, altering his body, pose and setting while keeping his recognisable face. Not covered in earlier digests.
+Bloomberg reported on 29 Dec that Shopify's Canadian shares closed at a record C$257.88 before the Christmas break, up more than 45% since late November. Analysts tie the rally to agentic commerce: Scotiabank's Kevin Krishnaratne cites 5.8x AI-driven traffic growth and $18.1bn in Black Friday-Cyber Monday merchant sales (+25% in constant currency), against roughly 11% online growth industry-wide per Adobe; Barclays says e-commerce may be near another agent-driven shift. Bloomberg also notes Shop Pay integrates with Meta's Muse shopping agent.
 
-**Why it matters for On-Model/PiktID:** Likeness consent is the legal fault line for AI fashion imagery; synthetic or licensed identities and face anonymisation (EraseID) are the safe path for brands.
+**Why it matters for On-Model/PiktID:** Investors now price in AI agents as a sales channel; for fashion merchants that means machine-readable catalogues with rich, consistent on-model imagery that agents can show and compare.
 
-Sources: [petapixel.com](https://petapixel.com/2026/12/23/model-sues-fashion-company-for-allegedly-turning-his-photos-into-ai-generated-ads/)
+Sources: [www.bloomberg.com](https://www.bloomberg.com/news/articles/2026-12-29/shopify-rebounds-to-fresh-record-high-on-ai-shopping-optimism), [emergent.sh](https://emergent.sh/news/shopify-shares-record-high-ai-shopping-optimism)
 
-Influence score: 6/10 · Engagement seen: PetaPixel (23 Dec), PPC Land · Published: 2026-12-23
+Influence score: 6/10 · Engagement seen: coverage: Bloomberg (29 Dec, 13:39 UTC), Emergent summary (29 Dec), PYMNTS · Published: 2026-12-29
+
+### 5. The Fashion Law's 10 defining US cases of 2026 put Amazon v. Perplexity's AI shopping agent at the top
+
+The Fashion Law's year-end review (28 Dec) leads with Amazon's bid to block Perplexity's shopping agent: the Ninth Circuit vacated the injunction, but a later ruling let part of Amazon's computer-access claim proceed, so the question of whether agents may shop a retailer's site uninvited is still open. The list also covers the Supreme Court's February IEEPA ruling that set off tariff-refund class actions against retailers such as Lululemon and Nike, the FTC's $100m judgment against Shein, Deckers v. Quince over UGG designs, and Chanel's counterfeit wins against WGACA and The RealReal.
+
+**Why it matters for On-Model/PiktID:** Who controls the shopping agent, and on what terms it reads a retailer's catalogue, is becoming law; brands that own clean product content keep leverage either way.
+
+Sources: [www.thefashionlaw.com](https://www.thefashionlaw.com/10-cases-that-shaped-u-s-fashion-retail-law-in-2026/)
+
+Influence score: 5/10 · Engagement seen: coverage: The Fashion Law (28 Dec) · Published: 2026-12-28
 
 ## E-commerce & retail business
 
-### 2. US government sues luxury resale platform What Goes Around Comes Around, alleging $30m+ in dodged duties and illegal exotic-skin imports
+### 3. Update: Paris department store BHV Marais has closed after 170 years, a year after its controversial Shein floor
 
-The US Attorney's Office for the Southern District of New York, CBP and the Fish and Wildlife Service filed a complaint last week in Manhattan federal court against WGACA and CEO Seth Weisser, Sourcing Journal reported on 28 Dec. They allege that from 2010 to at least 2023 the company avoided more than $30m in duties and fees and brought in over 1,000 crocodile, alligator, python and lizard items without wildlife paperwork, using staff luggage, undervalued labels, cowhide mislabelling and more than $100m of Japanese parcels sent without formal entry. WGACA did not respond to the outlet's request for comment.
+BHV Marais, opposite Paris City Hall, shut for good on 27 Dec, two hours early and with police at the doors (a cashier told AFP it was due to thefts by visitors). About 650 jobs at BHV Marais and its Parly 2 sister store are affected; a hearing on 18 Dec found no takeover bid met the court's conditions and a liquidation ruling is still pending. The store's November 2025 tie-up with Shein triggered brand exits (Dior, Sandro, Guerlain) and the loss of the Galeries Lafayette franchise; its current CEO has called the Shein experiment 'a strategic error', while Shein says the store had significant pre-existing difficulties.
 
-**Why it matters for On-Model/PiktID:** Resale platforms run on sourcing and provenance claims; enforcement pressure will push them toward better item documentation, including consistent product photography.
+**Why it matters for On-Model/PiktID:** Physical fashion retail is shrinking where it can't differentiate; the share of fashion discovery moving online keeps growing, and with it the weight of product imagery.
 
-![WGACA store window: two mannequins in black and denim looks with a Chanel surfboard and balls (no people)](images/2026/12-29/wgaca.jpg)
+Sources: [www.ajupress.com](https://www.ajupress.com/view/20261230034421527)
 
-[Full resolution (Drive)](https://drive.google.com/file/d/15oDHhUuJTtU9QpYaQ0Fv0mphf3Sa0wbP/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/12/wgaca.jpg)
+Influence score: 6/10 · Engagement seen: coverage: Aju Press (30 Dec) citing AFP, Bloomberg, Retail Gazette; Paris mayor's X post (counts not seen) · Published: 2026-12-30 · update
 
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/what-goes-around-comes-around-lawsuit-customs-fraud-exotic-skins-trade-duties-1239513805/)
+### 8. WSJ: top spenders are swapping new luxury for one-off vintage, with Christie's luxury sales up 22% this year
 
-Influence score: 6/10 · Engagement seen: Sourcing Journal on WWD (28 Dec, 19:13 UTC), WWD homepage lead · Published: 2026-12-28
+Citing a Wall Street Journal report of 27 Dec, Seoul Economic Daily says ultra-wealthy buyers are moving toward unique vintage pieces as LVMH, Kering and Hermès shares fall: Christie's luxury division grew 22% in 2026 and Sotheby's 7%, Princess Diana's 'revenge dress' set a clothing auction record at $7.2m, and Gen Z and millennial bidders made up close to half the hammer total at a recent Christie's New York handbag sale. Bain expects global luxury spending to grow only 2% this year.
 
-### 3. Edited data for Glossy: Asos cut the share of its range on sale from 61% to 44% in 2026, Aritzia and Ssense also discounted less
+**Why it matters for On-Model/PiktID:** Resale and auction growth reward high-quality, consistent item photography; that is where pre-owned platforms compete on trust.
 
-Retail analytics firm Edited told Glossy (28 Dec) that Aritzia's discounted share fell from 64% to 51%, Ssense's from 68% to 57% and Asos's from 61% to 44%. Across US apparel 45% of products were discounted (47% in 2025), with premium down from 54% to 47% and luxury from 41% to 34%, while average discount depth barely moved (down one point to 45%). Edited's analyst says the discipline started at the buying stage; US homepage and email promotions fell 8% year on year.
+Sources: [en.sedaily.com](https://en.sedaily.com/world/2026/12/29/super-rich-turn-from-new-luxury-to-one-of-a-kind-vintage)
 
-**Why it matters for On-Model/PiktID:** Fewer markdowns means more full-price selling, which raises the value of product pages that convert, and of imagery that sells fit and quality without a discount.
-
-Sources: [www.glossy.co](https://www.glossy.co/fashion/fashion-retailers-discounting-full-price-sales-2026/)
-
-Influence score: 6/10 · Engagement seen: Glossy (28 Dec); Glossy post on X (1 like, 1 reply) · Published: 2026-12-28
-
-### 7. Update: US holiday wrap: sales up 5.4% to $883bn but apparel only +4%, apparel store visits down 8.6%, and a heavier returns season ahead
-
-GhostCom Analytics puts US core retail sales at $883bn for 1 Nov-24 Dec, up 5.4% (3.2% after inflation), with online up roughly 10-14% and apparel up 4% as warm weather hurt coats and sweaters; Visa saw online spending up 9.8% against 3.2% in stores (Sourcing Journal, 28 Dec). MRI Software says apparel-store visits fell 8.6% and department stores 6.9% over the season, before a strong post-Christmas weekend (WWD, 28 Dec). Analysts and the NRF expect higher return rates than last year.
-
-**Why it matters for On-Model/PiktID:** Online keeps taking the growth while returns rise; better fit and look information on product pages is the lever that reduces January returns.
-
-Sources: [wwd.com](https://wwd.com/sourcing-journal/industry-news/holiday-sales-rose-on-paper-but-inflation-and-returns-loom-1239513471/), [wwd.com](https://wwd.com/business-news/real-estate/holiday-2026-foot-traffic-reports-1239513807/)
-
-Influence score: 5/10 · Engagement seen: Sourcing Journal on WWD (28 Dec), WWD (28 Dec) · Published: 2026-12-28 · update
+Influence score: 5/10 · Engagement seen: coverage: Wall Street Journal (27 Dec, not opened), Seoul Economic Daily (29 Dec) · Published: 2026-12-29
 
 ## Brands, launches & deals
 
-### 1. Update: Gucci answers Codacons' antitrust complaint, saying the leaked Bellettini clips are out of context and it will cooperate with the regulator
+### 1. Update: a second leaked Gucci town-hall clip shows Kering CEO Luca de Meo saying top clients are 'milked like cows'
 
-On 28 Dec Gucci responded to the complaint Italian consumer group Codacons filed on 24 Dec with the competition authority over GG Marmont bag pricing. A spokesperson said the circulating videos are selected excerpts from an internal town hall in Florence in early December that 'do not reflect the substance or spirit of the discussion', and that Gucci will provide any clarification the authority needs. In the clips CEO Francesca Bellettini traces the bag's price rising from about €1,700 to €2,300 while leather cost fell from about €80 to €40 per square foot; WWD notes a new-generation Marmont in lamb leather launched in mid-2025 without a price rise. Codacons argues buyers may have paid for quality that wasn't there, citing Italy's consumer code on misleading practices.
+A 46-second recording from Gucci's 4 December town hall near Florence, posted on Instagram on 29 Dec by former Kering manager Carmine Rotondaro (who is in a long legal dispute with the group), shows de Meo describing the 20-30 'very important clients' who spend €20,000-100,000 a year as people you 'milk like cows until exhaustion', after calling such spending a little pathological. It lands a day after Gucci said the earlier Bellettini clips on GG Marmont pricing were out of context. A Kering spokesperson did not dispute the remarks were reported accurately but said they 'do not reflect the substance or spirit of the discussion'; a source close to the group said de Meo was criticising over-reliance on a few big spenders. Kering shares are down almost 50% this year.
 
-**Why it matters for On-Model/PiktID:** Luxury's price-versus-quality gap is now a regulatory and reputational issue; accurate, detailed product imagery that shows materials honestly becomes part of the trust story.
+**Why it matters for On-Model/PiktID:** Luxury trust is now the story: brands that want to justify prices need product pages that show material and craft honestly, not just exclusivity.
 
-![Black quilted GG Marmont mini shoulder bag with gold GG hardware, product shot on white (WWD lead image, originally from a September 2026 pre-owned sale story)](images/2026/12-29/gucci-marmont.jpg)
+Sources: [www.tmz.com](https://www.tmz.com/2026/12/29/kering-ceo-calls-customers-cows/), [periskopi.com](https://periskopi.com/en/2026/12/gucci-recordings-capture-kering-chiefs-remarks-clients-handbag-prices), [www.express-gazette.com](https://www.express-gazette.com/business-markets/kering-ceo-described-top-customers-as-people-you-milk-like-cows-report-says-341010), [hypebeast.com](https://hypebeast.com/2026/12/kering-ceo-luca-de-meo-gucci-vip-clients-milk-like-cows-video)
 
-[Full resolution (Drive)](https://drive.google.com/file/d/1i9f3erPsdaiEalmCTffKZCJ2DCnaV1OP/view?usp=drivesdk) · [original](https://wwd.com/wp-content/uploads/2026/09/Gucci-preowned-mini-marmont-shoulder-bag-sale.jpeg)
+Influence score: 8/10 · Engagement seen: coverage: TMZ (29 Dec, 5pm PST), New York Post (29 Dec), Periskopi citing BILD (29 Dec), Hypebeast, Finimize; original clip on Instagram (counts not seen) · Published: 2026-12-29 · update
 
-Sources: [wwd.com](https://wwd.com/business-news/business-features/gucci-responds-antitrust-complaint-bellettini-video-1239513140/), [fashionunited.com](https://fashionunited.com/news/fashion/guccis-bellettini-says-we-ripped-off-the-consumer-as-codacons-files-antitrust-complaint/2026122876470)
+### 2. Kim Bekker leaves Isabel Marant and the founder takes back creative direction; Bekker is tipped for Chloé
 
-Influence score: 7/10 · Engagement seen: WWD (28 Dec, 15:27 UTC), FashionUnited (28 Dec), FashionUnited post on X (1 like) · Published: 2026-12-28 · update
+Isabel Marant said on 29 Dec that artistic director Kim Bekker is stepping down, with no reason or leaving date given, and that Marant herself returns to oversee design and creative direction; no successor was named. Bekker worked at the house from 2008 to 2018, came back in 2021 and had taken solo bows since spring/summer 2026. Per industry sources cited by WWD, she is the frontrunner for Chloé, where Chemena Kamali is expected to move to Saint Laurent after Anthony Vaccarello's exit. It caps a year of management change at the Montefiore-controlled label (new CEO Catherine Jacquet in June, CMO Therese Lundström in November).
 
-### 6. Gigi Hadid's Guest in Residence and Bradley Cooper's Danny & Coop's cheesesteak shop drop a cashmere beanie capsule
+**Why it matters for On-Model/PiktID:** Another round of designer musical chairs means new visual identities and campaign refreshes in 2027, which is when brands rebuild their imagery pipelines.
 
-Hadid's cashmere label and Cooper's East Village cheesesteak restaurant announced four embroidered 'Danny & Coop's' cashmere beanies (navy, red, ivory, camel) on Instagram, with 'very limited quantities' sold only in person at the restaurant, Page Six reported on 28 Dec. Cooper has long worn the brand and appeared in a 2023 Guest in Residence back-in-stock post. Prices were not given.
+Image (link only, public figure): [Portrait of Kim Bekker (credit Robin Galiegue / Isabel Marant), FashionUnited lead image](https://r.fashionunited.com/IY77OfANLsEE-tPzAE10vQ8nItsSbGuu1ShZ6TwJ5Zg/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTIvMjkva2ltLWJla2tlci1yb2Jpbi1nYWxpZWd1ZS1sNnpiMjJzeS0yMDI2LTEyLTI5Lmp4bA.jpeg)
 
-**Why it matters for On-Model/PiktID:** Celebrity-founder knitwear plus a restaurant drop is the small-batch merch model; tiny capsules still need full product imagery fast.
+Sources: [fashionunited.com](https://fashionunited.com/news/people/isabel-marant-parts-ways-with-kim-bekker/2026122976482), [www.theindustry.fashion](https://www.theindustry.fashion/isabel-marant-returns-creative-helm/), [wwd.com](https://wwd.com/fashion-news/designer-luxury/isabel-marant-designer-change-kim-bekker-leaves-1239514433/)
 
-![Danny & Coop's x Guest in Residence announcement graphic: four embroidered cashmere beanies in navy, red, ivory and camel (dannyandcoops/Instagram via Page Six; no people)](images/2026/12-29/guest-in-residence-danny-coops.jpg)
+Influence score: 7/10 · Engagement seen: coverage: WWD, FashionUnited (29 Dec, 11:07 UTC), TheIndustry.fashion (29 Dec) · Published: 2026-12-29
 
-[Full resolution (Drive)](https://drive.google.com/file/d/1VApjGMyj5IXasE_vVkFu00oZJ1lALxPB/view?usp=drivesdk) · [original](https://pagesix.com/wp-content/uploads/sites/3/2026/12/gigi-hadid-bradley-cooper-take-153210163.jpg)
+### 6. Pharrell's Billionaire Boys Club closes both US flagships in January, promising 'new retail plans for 2027'
 
-Sources: [pagesix.com](https://pagesix.com/2026/12/28/style/gigi-hadid-and-bradley-cooper-announce-fashion-collaboration/)
+Footwear News reported on 29 Dec that BBC's Miami Wynwood store (open four years) closes on 3 Jan and its 7 Mercer Street flagship in Manhattan (open a decade) on 10 Jan. The brand gave no reason; on Instagram it said the spaces will help shape its next chapter and that it will share new retail plans for 2027. BBC did not respond to the outlet's request for comment.
 
-Influence score: 5/10 · Engagement seen: Page Six (28 Dec, 19:57 UTC); Instagram post by @dannyandcoops (counts not seen) · Published: 2026-12-28
+**Why it matters for On-Model/PiktID:** Streetwear brands are trading permanent flagships for leaner formats, putting more of the brand experience on owned e-commerce and social.
 
-### 9. Pelle Pelle releases a leather 'Finals Champs' jacket for the Knicks' 2026 NBA title in four colourways
+Sources: [finance.yahoo.com](https://finance.yahoo.com/media-advertising/articles/pharrell-williams-billionaire-boys-club-204828986.html), [wwd.com](https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726/)
 
-After the 'For the City' Knicks jacket Alicia Keys wore at the parade, Pelle Pelle has a championship piece: plush leather with a pieced New York skyline, layered 'New York NBA Champs' lettering, a rhinestone-and-leather trophy on the back and sleeve tributes including the Statue of Liberty, Hypebeast reported on 28 Dec. Colourways include Royal/Black/Gold and Orange/Black/Royal; price was not given in the part read.
+Influence score: 5/10 · Engagement seen: coverage: Footwear News / WWD (29 Dec, 20:48 UTC), Yahoo Finance syndication, RetailBoss, Shredder · Published: 2026-12-29
 
-**Why it matters for On-Model/PiktID:** Event-driven merch has a short sales window; brands need product and on-model imagery the day the drop goes live.
+### 9. Arc'teryx opens a 'Try, Repair, Customize' ski-season pop-up in Niseko, with on-mountain test gear and ReBird customisation
 
-![Back of the Pelle Pelle Finals Champs jacket in royal blue and black leather with a rhinestone trophy and Knicks crest (Hypebeast; product only)](images/2026/12-29/pelle-pelle-knicks.jpg)
+FashionNetwork reports (29 Dec) that Arc'teryx's Niseko pop-up in Hokkaido runs until 28 February with a try-on area and gear library for testing outerwear on the slopes, the reissued 25th-anniversary Sidewinder Jacket, Postour boots due mid-January, a ReBird counter for heat-stamp customisation and temporary repairs, and a ¥13,200 local-artist T-shirt. About 50 people queued before opening, roughly 90% of them international visitors, per the brand.
 
-[Full resolution (Drive)](https://drive.google.com/file/d/18QD2E0xXPHIvumbguokSFEow-JXIEc2L/view?usp=drivesdk) · [original](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fpelle-pelle-finals-champs-jacket-knicks-release-info-tw.jpg)
+**Why it matters for On-Model/PiktID:** Outdoor brands sell on 'try it in context'; that's the same promise on-model and in-scene imagery has to deliver online.
 
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/pelle-pelle-finals-champs-jacket-knicks-release-info)
+Sources: [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Arc-teryx-opens-seasonal-pop-up-in-japan,1898374.html)
 
-Influence score: 3/10 · Engagement seen: Hypebeast (28 Dec) · Published: 2026-12-28
-
-### 10. Eiichiro Oda draws the Straw Hats in Kumamoto for two charity UNIQLO UTme! tees sold only in the prefecture
-
-The ONE PIECE x UNIQLO Kumamoto Recovery Project tees use a new Oda illustration of the crew exploring Kumamoto with mascot Kumamon, Hypebeast reported (27 Dec). They are made through UNIQLO's UTme! print service, sold at nine Kumamoto stores for ¥1,990 (adults) and ¥1,500 (kids), with sales supporting disaster recovery in the prefecture.
-
-**Why it matters for On-Model/PiktID:** Hyper-local, print-led drops multiply SKUs and sizes; fast, consistent on-model shots of graphic tees are the bottleneck.
-
-![White UNIQLO tee with Oda's Straw Hat crew and Kumamon illustration (Hypebeast; product only)](images/2026/12-29/one-piece-uniqlo.jpg)
-
-[Full resolution (Drive)](https://drive.google.com/file/d/1Hh7VYpJtj033NqZVPj9-Wbac-avPGmZv/view?usp=drivesdk) · [original](https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fone-piece-uniqlo-collaboration-collection-release-info-tw.jpg)
-
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/one-piece-uniqlo-collaboration-collection-release-info)
-
-Influence score: 3/10 · Engagement seen: Hypebeast (27 Dec) · Published: 2026-12-27
+Influence score: 4/10 · Engagement seen: coverage: FashionNetwork US (29 Dec, 00:32 CET) · Published: 2026-12-29
 
 ## Celebrity & red carpet
 
-### 8. Update: Jennifer Lopez's Christmas look named: a sequinned 16Arlington gown, feathered Valentino heels and Cartier Panthère jewels
+### 7. Lauren Sánchez Bezos in Aspen: olive-collared brown fur coat, Chanel flap bag and red-soled Louboutin boots
 
-Lopez's Christmas Instagram posts show a long silver sequinned 16Arlington column gown with long sleeves, worn with sequin-and-feather Valentino heels and a Cartier Panthère ring and matching earrings, Page Six reported on 28 Dec; on Christmas morning she switched to wintry-print Dore & Rose silk pyjamas matching her family. The 27 Dec digest mentioned the silver dress without a designer.
+Seen with Jeff Bezos in Aspen on 28 Dec, Sánchez Bezos wore a chocolate-brown fur coat with a shaggy olive-green shawl collar, matching belt and olive trim over a black turtleneck and light-wash wide-leg jeans, with a black quilted Chanel flap bag, Christian Louboutin stiletto boots, brown aviators and diamond studs (Harper's Bazaar). Bezos wore a boxy black suede workwear jacket, jeans, black snakeskin boots and a black cowboy hat. Hola framed it as a winter-style face-off with Mariah Carey, whose Aspen looks we covered on 28 Dec.
 
-**Why it matters for On-Model/PiktID:** A designer-tagged holiday look from a top celebrity is exactly the 'shop the look' content retailers rush to recreate on product pages.
+Image (link only, public figure): [Harper's Bazaar og:image for the Aspen story (article lead photo: Bezos and Sánchez Bezos in Aspen, 28 Dec, London Entertainment/GC Images)](https://s.yimg.com/lo/mysterio/api/3c19efb2acca6e379f39f20f429e1f5ca859b3b247a7123125c2e2a1c71db2be/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fharper_s_bazaar_391%2Fe2a55d7fe7d280f3a2eb8600779c7d81.jpg_up.jpg)
 
-Image (link only): [Jennifer Lopez by her Christmas tree in a long-sleeved silver sequinned 16Arlington gown and embellished heels (Jennifer Lopez/Instagram via Page Six; public figure, link only)](https://pagesix.com/wp-content/uploads/sites/3/2026/12/jennifer-lopez-christmas-2026-153074800.jpg)
+Sources: [www.yahoo.com](https://www.yahoo.com/entertainment/celebrity/fashion/articles/lauren-nchez-bezos-luxurious-apr-143157524.html), [www.hola.com](https://www.hola.com/us/fashion/20261229943524/lauren-sanchez-bezos-mariah-carey-winter-aspen-style-2026/)
 
-Sources: [pagesix.com](https://pagesix.com/2026/12/28/style/jennifer-lopezs-glam-christmas-look-includes-cartier-jewelry-sequins-and-feathers/)
-
-Influence score: 4/10 · Engagement seen: Page Six (28 Dec, 18:40 UTC); Lopez Instagram posts (counts not seen) · Published: 2026-12-28 · update
-
-### 11. Brooks Nader and her sisters do coordinated furs in Aspen, with Brooks in chestnut Uggs
-
-Spotted in Aspen on 27 Dec, Brooks Nader wore a honey mid-thigh fur coat over a white sleeveless turtleneck crop top, grey-white low-rise lounge pants, chestnut Ugg boots, a taupe-brown leather mini bag and oversized sunglasses, FN reported (28 Dec); sister Sarah Jane wore a brown fur jacket and Mary Holland a black tailored coat with white trousers and a Western buckle belt. Nader recently won FN's Style Influencer of the Year.
-
-Image (link only): [Brooks Nader in Aspen in a honey fur coat over a white turtleneck, with a close-up of chestnut Ugg boots and white lounge pants (FN; public figure, link only)](https://wwd.com/wp-content/uploads/2026/12/brooks-nader-aspen-colorado-UGG-boots-fur-coat.png)
-
-Sources: [wwd.com](https://wwd.com/footwear-news/shoe-trends/brooks-nader-uggs-aspen-colorado-1239513845/)
-
-Influence score: 3/10 · Engagement seen: Footwear News on WWD (28 Dec) · Published: 2026-12-28
+Influence score: 4/10 · Engagement seen: coverage: Harper's Bazaar via Yahoo (29 Dec, 14:31 UTC), Hola US (29 Dec) · Published: 2026-12-29
 
 ## Social trends (X/TikTok)
 
-### 5. TikTok's 'AI fashion show' trend: CapCut templates turn a selfie into a runway walk with front-row reactions
+### 10. Third-party ranking of the most-viewed fashion TikToks is led by Temu-tagged outfit posts flagged as likely paid promotion
 
-Searching 'AI fashion' and 'ai fashion show trend' on TikTok surfaces a wave of near-identical clips posted 26-28 Dec using CapCut templates that put the creator on a catwalk, often captioned along the lines of 'as if AI made this so realistic'. The top-liked one seen (@pawandhanoa1, 27 Dec) had 20.9K likes and 777 shares; tutorials and template posts sit alongside it, and on X creators push the same 'front row at fashion week' AI video prompts. Engagement figures are from the posts as seen; no news outlet has written it up.
+Revid's ranking (counts re-read on 27 Dec; videos tagged #fashion, #ootd, #outfit, #style or #outfitideas) puts a @styledivax couple-outfit post tagged #temu first at about 588m views and 1.26m likes, with another of the account's Temu outfit posts third at about 150m views. Revid flags both, plus a Visa-partnered #ad post, as 'low like rate' (under 5 likes per 1,000 views), a pattern it says usually signals paid reach; organic posts such as a gown video at about 126m views and 14.1m likes show far higher engagement. These are all-time counts, not last-24-hour posts.
 
-**Why it matters for On-Model/PiktID:** Consumers now expect to see themselves in fashion imagery; the same tech that powers a playful runway video powers on-model product shots, and brands can borrow the format.
+**Why it matters for On-Model/PiktID:** Paid reach buys views but not engagement; outfit content that looks real and shoppable still earns the likes, a useful benchmark for brand video.
 
-Sources: [www.tiktok.com](https://www.tiktok.com/@pawandhanoa1/video/7723846163782192436), [www.tiktok.com](https://www.tiktok.com/@lyshaals/video/7724464511356308775), [www.tiktok.com](https://www.tiktok.com/@user2312450393252/video/7723442383198702862), [x.com](https://x.com/keennyola/status/2137453748385464364)
+Sources: [www.revid.ai](https://www.revid.ai/viral-rankings/most-viewed-fashion-tiktoks), [www.tiktok.com](https://www.tiktok.com/@styledivax/video/7388724661514734891)
 
-Influence score: 5/10 · Engagement seen: tiktok top post: 20.9K likes, 66 comments, 777 shares (@pawandhanoa1, 27 Dec); tiktok search: 'AI fashion' search dominated by CapCut fashion-show trend posts from the past 48h; x: @claire44 / @keennyola AI front-row clips (no counts visible) · Published: 2026-12-27 · unverified social claim
+Influence score: 4/10 · Engagement seen: top post views: 588,265,389 (@styledivax, per Revid); top post likes: 1,260,615; organic example: @sagittariusxxqueen ~126.2M views, 14.1M likes · Published: 2026-12-27 · unverified social claim (third-party ranking, TikTok not opened)
 
 ## TikTok search insights
 
-_Creator Search Insights is still not available for the signed-in account. Stand-in: trending posts (TikTok Studio Inspiration > Trending > Beauty & Style, all regions), not search keywords. The category is mostly hair tonight; fashion-related and top posts:_
+_Not available tonight: the browser that reaches TikTok was offline, so neither Creator Search Insights nor the TikTok Studio stand-in could be checked. Item 10 (a third-party ranking of the most-viewed fashion TikToks) is the only TikTok signal._
 
-| Trending post | Views / likes |
-|---|---|
-| giant stocking sleeping bag, learned to sew for it (#giantstocking) | 3M views, 234K likes |
-| shoe repair: full soles, wood-grain bottoms, brass toe plates on wing tips (#shoerepair #asmr) | 445K views, 38K likes |
-| #hairstyle (top three trending posts in the category) | 3.7M / 2.5M / 741K views |
-
-Content gaps: not available (CSI not available).
-
-**Gap On-Model content could fill:** The 'AI fashion show' CapCut trend shows people want to see themselves on a runway; a short clip turning a flat-lay into a runway-style on-model walk rides the same format with real product.
+**Gap On-Model content could fill:** The most-viewed fashion TikToks are paid outfit posts with weak like rates; realistic, shoppable on-model outfit videos are where organic engagement still is.
 
 ## Sources checked
 
-- x.com: signed in; home timeline (For you), Explore (Trending, Entertainment: no fashion trends, Italy-heavy politics), searches since 27 Dec: fashion news, AI fashion, virtual try-on (Latest), "AI models" fashion, red carpet, fashion tech (Latest), fashion e-commerce, outfit viral
-- tiktok.com: signed in; For You feed (no posts rendered), searches: fashion news, red carpet outfit, AI fashion, ai fashion show trend, Creator Search Insights; no screen-time limit screen
-- TikTok Creator Search Insights: not found (search shows only the AI summary and creator videos, no official banner; not in sidebar; TikTok Studio Analytics still Overview/Content/Viewers/Followers; Inspiration still Trending/Recommended/My inspiration). Stand-in used: Studio Inspiration > Trending > Beauty & Style
-- theinterline.com (holiday break; newest pieces 23 Dec, all covered)
-- wwd.com incl. Sourcing Journal and Footwear News (read in the browser), glossy.co, pagesix.com/style, hypebeast.com/fashion, drapersonline.com, just-style.com, retaildive.com, modernretail.co, businessoffashion.com (news list; most pieces paywalled), vogue.com/business and celebrity style, harpersbazaar.com, elle.com, techcrunch.com/commerce, petapixel.com, fashionunited.com (article via WebFetch; list pages render empty)
-- Not useful: highsnobiety.com (homepage rendered no articles), voguebusiness.com/latest (404, now under vogue.com/business), FashionUnited list pages (empty in browser); WebFetch permission requests timed out, so articles were read in the browser
-- Images: 5 apparel/product images stored (Drive + repo previews); 2 link-only public-figure images (Jennifer Lopez, Brooks Nader); RomperJack item left without image (PetaPixel lead is a generic stock photo of a model)
-- Drive: day folder 2026/12-29 created and 5 originals uploaded: https://drive.google.com/drive/folders/1dRXGemfM8GoA-2-LWollYu7xE4IF1He5
-- Left out: Dior's Lady Dior 2027 post with Rihanna on X (2.4K likes; campaign covered 21 Dec), Burberry/Sun Qian X post (covered 28 Dec), McQueen SS27 pre-collection post on X, Kering-Valentino write-down, Arnault Dior tender offer, Foot Locker Fits, Glossy AI agents piece, Glossy 'Q5' sales week (all covered 22-25 Dec), Vogue Ireland launch (18 Dec), BoF 50-plus influencers and bargain-hunter pieces (paywalled), Lenskart Harry Potter frames (2024 launch resurfacing on X), our own @on_model_ai post
+- x.com: not checked - browser MCP offline (connection to the home browser refused on 3 attempts, 02:35-03:10 UTC)
+- tiktok.com: not checked - browser MCP offline
+- TikTok Creator Search Insights: not checked (browser offline); no stand-in data tonight
+- theinterline.com (newest pieces still 23 Dec, all covered)
+- fashionunited.com, theindustry.fashion, glossy.co, us.fashionnetwork.com, thefashionlaw.com, wwd.com/Footwear News (via Yahoo syndication; wwd.com itself blocked WebFetch), harpersbazaar.com (via Yahoo), hola.com, tmz.com, periskopi.com, en.sedaily.com, ajupress.com, emergent.sh/Bloomberg, retaildive.com, modernretail.co, just-style.com, drapersonline.com (blocked), businessoffashion.com (blocked), hypebeast.com (blocked), voguebusiness.com/vogue.com (nothing new found), techcrunch.com (nothing new)
+- Images: none downloaded - image hosts are unreachable from the workspace and the browser method needs the offline browser; 2 link-only public-figure images (Kim Bekker, Lauren Sánchez Bezos), not visually checked
+- Drive: folder reachable; no uploads and no day folder tonight
+- Left out: Asos AI-models/agency disclosure story (covered 20-27 Dec), Glossy AI shopping agents piece (covered 23 Dec), NRF/ReturnPro 18.6% returns (covered 18 and 25 Dec), Jefferies luxury target cuts (22 Dec), Snap AI-ad face patent (published 17 Dec), Lululemon 'terrible holiday' analyst view (opinion, no new data), Glossy's 6 biggest controversies of 2026 and FashionUnited's UK 2026 review (year-end roundups of covered stories), Future Snoops placement florals trend note
 
 ## Possible LinkedIn angles
 
-- Gucci's Marmont row shows luxury's new test: can your product page prove the quality you charge for?
-- A model is suing over AI ads built from his old photos. Consent and licensed or anonymised identities aren't optional in AI fashion imagery.
-- Asos cut its on-sale share from 61% to 44%. Full-price selling puts the weight back on imagery that converts without a discount.
+- Gucci's leaked town halls show luxury's trust gap: if clients feel 'milked', the product page has to prove the value, material by material.
+- Shopify is at a record on agentic-commerce bets. Agents can only sell what they can see: rich, consistent on-model imagery is now catalogue infrastructure.
+- BHV Marais closed after 170 years. Physical fashion retail keeps shrinking, and the shop window has moved to the product page.
