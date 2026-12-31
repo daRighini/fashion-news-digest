@@ -2,6 +2,7 @@
 
 Newest first. Full-resolution images: [Drive folder](https://drive.google.com/drive/folders/14geDgVbwkEN3mN51MtqKK1jYKNpevL5A).
 
+- [2026-12-31](digests/2026/2026-12-31.md) – Update: Kering CEO Luca de Meo apologises on LinkedIn for calling Gucci's top clients 'crazy people' to be milked; Kering's board backs him · [Drive images](https://drive.google.com/drive/folders/1GJxGBuK3fnF8oiSkckecxrcu8R4wIqz_)
 - [2026-12-30](digests/2026/2026-12-30.md) – Update: a second leaked Gucci town-hall clip shows Kering CEO Luca de Meo saying top clients are 'milked like cows' · no Drive images tonight
 - [2026-12-29](digests/2026/2026-12-29.md) – Update: Gucci answers Codacons' antitrust complaint, saying the leaked Bellettini clips are out of context and it will cooperate with the regulator · [Drive images](https://drive.google.com/drive/folders/1dRXGemfM8GoA-2-LWollYu7xE4IF1He5)
 - [2026-12-28](digests/2026/2026-12-28.md) – Kiko Kostadinov puts his ASICS partnership on indefinite pause after about a decade of collaborations · no Drive images tonight
