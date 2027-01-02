@@ -1,116 +1,131 @@
-# Fashion news digest – 1 January 2027
+# Fashion news digest – 2 January 2027
 
-_8 items on a thin New Year's Eve night, 2 of them fashion tech & AI. The home browser was offline all run, so X, TikTok, Creator Search Insights and Vogue were not checked and no images were saved._
+_9 items on a quiet New Year's Day, 2 of them fashion tech & AI. The home browser was offline again, so X, TikTok, Creator Search Insights and Vogue were not checked and no images were stored._
 
 ## Top of the night
 
-1. France's ban on advertising and influencer promotion of ultra-fast fashion starts today, with tougher textile recycling targets.
-2. Kering reveals it discarded 157,000 unsold products in 2025, its first disclosure under EU rules.
-3. Prada's hand-drawn holiday film beat every luxury rival on engagement, and fans cheered the absence of AI.
+1. German department-store chain Galeria entered formal insolvency on 1 January; about 45 stores may survive.
+2. Brunello Cucinelli got a ransom demand after a cyberattack it says partly used AI tools.
+3. Louis Vuitton relaunched its 1985 Épi leather with New Year's Day pop-ups in Shanghai and Chengdu.
 
 ## Fashion tech & AI
 
-### 3. Holiday campaign scorecard: Prada's hand-drawn animated film drew more engagement than any other luxury brand, with nearly a fifth of comments praising the lack of AI
+### 2. Brunello Cucinelli gets a payment demand from hackers who say they stole data; the company says some intrusion attempts appear to have used AI tools
 
-A Puck analysis of 367 holiday posts from 20 luxury brands, summarised by FashionUnited, found Prada's 13 posts for its hand-drawn winter fairy tale (animated by John Pomeroy's team) drew 2.7m likes and comments, more than three times runner-up Loewe, whose Nightmare Before Christmas capsule ran with Tim Burton and Disney. Nearly a fifth of the comments on Prada's posts mentioned the animation or the absence of AI. Other houses leaned on star films and photographers: Gucci with Harmony Korine and Mariah Carey, Burberry at Longleat, Bottega Veneta with Julianne Moore, Dior with a Sylvain Chomet short.
+Cucinelli said on 31 December that unidentified people demanded payment and threatened to publish corporate data they claim to have taken in the cyber incident it disclosed on 16 December. The stolen data could include personal details of customers, employees and others; the company is still assessing the breach and did not disclose the amount demanded. It said some attempted intrusions, which it believes involved artificial-intelligence tools, were partly contained. Missed last night because the browser was offline; published inside last night's window.
 
-**Why it matters for On-Model/PiktID:** Audiences are rewarding visibly human craft in hero campaigns; AI imagery's strongest case is product and catalogue work, used transparently, not the brand film.
+**Why it matters for On-Model/PiktID:** AI-assisted attacks on luxury houses raise the bar on data protection for any vendor handling brand assets or customer images, a point in favour of GDPR-first tools like EraseID.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/fashion/what-the-big-fashion-houses-marketed-for-the-2026-holiday-season/2026123176510)
+**Sources:** [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Italy-s-brunello-cucinelli-receives-payment-demand-after-cyberattack,1898864.html)
 
-Influence score: 6/10 · Engagement seen: coverage: Puck analysis, summarised by FashionUnited (31 Dec); prada posts: 13 posts, 2.7m likes and comments · Published: 2026-12-31
+**Influence score:** 7/10 · coverage: Reuters via FashionNetwork (31 Dec)
 
-### 6. Heuritech's first SS28 forecast: baseball tees (+85%), camouflage and turquoise lead EU womenswear; henleys and mule loafers for men
+### 4. Update: Fortune details the Amazon–Instinct deal, with sponsored listings only after click-through and agent fees of 20-30% per transaction
 
-Paris forecaster Heuritech's spring/summer 2028 edit, 'The Human Touch', sets out 12 themes built on consumer data and checked by experts against runway and cultural signals, projecting growth from Q2 2026 to Q2 2028 in the EU. For women it sees baseball tees up 85%, camouflage 64%, turquoise 49% and pearl-aqua dresses 41%, with fringe, calf-length shorts and plimsolls rising more slowly; for men, henley tops (+19%), mule loafers, speed-running sneakers and micro shorts (+12% each).
+Fortune reports that after opening its store to the texting shopping agent Instinct on 21 December, Amazon first said sponsored listings could show inside Instinct, then said shoppers see them only after clicking through to Amazon. Instinct founder Noah Shinn told Bloomberg its commercial partnerships could earn 20-30% per transaction; Amazon did not disclose terms. Walmart, by contrast, lets Meta's Muse build a basket and check out in chat since 24 November, while Muse still cannot check out at Amazon. An American Express survey cited shows 52% of US online shoppers comfortable letting an agent buy low-cost everyday items, against 15% for high-value ones.
 
-**Why it matters for On-Model/PiktID:** Data-led forecasts two years out are useful content hooks: On-Model can show what these items would look like on-model for a brand's own range before sampling.
+**Why it matters for On-Model/PiktID:** If agents take 20-30% and taste-led categories like clothing are the last shoppers will hand over, the product image shown in the agent's answer becomes the decisive sales asset.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/fashion/sport-craft-and-water-tones-shape-ss28-trends-in-heuritech-report/2026123176509)
+**Sources:** [fortune.com](https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/) · [fool.com](https://www.fool.com/investing/2027/01/01/1-reason-to-buy-amazon-stock-for-the-new-year/)
 
-Influence score: 4/10 · Engagement seen: coverage: FashionUnited (31 Dec) · Published: 2026-12-31
+**Influence score:** 6/10 · coverage: Fortune (1 Jan); Motley Fool (1 Jan) adds Amazon's figure of 400m+ Alexa for Shopping users in 12 months · _update_
 
 ## E-commerce & retail business
 
-### 1. France's ultra-fast-fashion ad and influencer ban starts today, alongside new textile EPR rules with much higher collection and recycling targets
+### 1. Germany's Galeria department-store chain entered formal insolvency proceedings on 1 January, its fourth insolvency in six years
 
-From 1 January 2027 France bans advertising for ultra-fast-fashion products and brands and bars commercial influencers from promoting them, paid or not, with fines up to €100,000; the implementing decree also has checkout pages selling such products show awareness messages. The new textile EPR framework (decree of 26 Dec, order of 23 Dec, published 30 Dec) sets Refashion collection targets of 330,000 t a year by 2029 and 460,000 t by 2031, and recycling of 165,000 t by 2031, against 911,500 t put on the market in 2025 and 31.6% collected. The ministry says the measures target large non-European platforms; the malus of up to 50% of the price has applied since September 2026, and retail federations had asked for the texts to be suspended.
+The Düsseldorf court confirmed proceedings open on 1 January 2027, with preliminary administrator Frank Kebekus due to be appointed administrator. About 12,000 staff are affected; the business is financed until the end of March, and several bids are in hand, including one from a strategic retail investor and one from a restructuring-focused financial investor. Store-by-store decisions come in January once a buyer is picked; Kebekus has said he sees around 45 stores continuing, and the Berlin Kurfürstendamm, Köln Hohe Straße and München Rotkreuzplatz leases end in spring 2027.
 
-**Why it matters for On-Model/PiktID:** Influencer reach gets harder for ultra-fast-fashion players in France, which pushes more of the selling job onto owned product imagery and content; it is also a talking point for European clients on compliant marketing.
+**Why it matters for On-Model/PiktID:** Another big European multi-brand outlet for fashion wholesale shrinks, pushing more brands towards their own e-commerce and marketplaces, where product imagery does the selling.
 
-Sources: [ouispeakfashion.com](https://ouispeakfashion.com/france-textile-epr-refashion-targets-ultra-fast-fashion-ad-ban-2027), [www.gossement-avocats.com](https://www.gossement-avocats.com/blog/fast-fashion-mode-ultra-express-le-gouvernement-consulte-le-public-sur-les-projets-de-decret-et-darrete-dapplication-de-la-loi-du-8-juillet-2026-pour-une-entree-en-vigueur-le-1e/)
+**Sources:** [channelpartner.de](https://www.channelpartner.de/article/4265653/galeria-insolvenzverfahren-eroffnet-am-1-januar.html) · [boersen-zeitung.de](https://www.boersen-zeitung.de/unternehmen-branchen/galeria-geht-zum-jahreswechsel-ins-insolvenzverfahren) · [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Galeria-s-insolvency-proceedings-scheduled-to-commence-at-beginning-of-2027,1898630.html)
 
-Influence score: 7/10 · Engagement seen: coverage: Oui Speak Fashion (31 Dec), Cabinet Gossement Avocats (10 Dec, on the draft texts); texts in the Journal officiel 30 Dec (not opened) · Published: 2026-12-31
-
-### 5. Colombia ends the VAT exemption on small foreign parcels from today and will make platforms like Shein and Temu collect it at checkout
-
-Colombia's tax agency DIAN said on 31 Dec that, under the 2026 'economic rescue' law, the IVA exemption for goods up to $200 arriving by post or courier is repealed from 1 January 2027. Foreign platforms and intermediaries will have to register and withhold the full VAT when the buyer pays, so it is not charged again at customs; until a DIAN resolution and a 12-month transition, VAT is collected at import. The government may also set tariffs above today's 0% for goods from countries without a trade deal, but no rate has been decided.
-
-**Why it matters for On-Model/PiktID:** Another market closing the low-value parcel route for cross-border fast fashion, after the EU; local and regional brands selling online gain room.
-
-Sources: [infobae.com](https://infobae.com/colombia/2027/01/01/la-dian-detallo-como-seran-los-cambios-para-compras-en-plataformas-digitales-como-shein-y-temu-a-partir-de-2027-dependeran-del-origen)
-
-Influence score: 5/10 · Engagement seen: coverage: Infobae Colombia (31 Dec 19:21 EST / 1 Jan 00:21 UTC) · Published: 2026-12-31
-
-### 7. Salomon has grown its own store network 63% in 21 months, to 369 stores, with direct sales now 41% of revenue
-
-Amer Sports filings compiled by FashionUnited show Salomon's company-owned stores rose from 227 at end-2024 to 369 at end of September 2026, with nearly 330 doors (including partners) in Greater China; the US count reached eight with a Beverly Hills opening on 16 Dec. Direct-to-consumer made up 41% of Salomon's 2025 revenue, up from 33%, and in Q3 the segment's direct sales rose 48% to $300.5m against 18% growth in wholesale.
-
-**Why it matters for On-Model/PiktID:** Brands taking more sales direct need their own full image sets per SKU and channel, instead of relying on wholesalers' photography.
-
-Sources: [fashionunited.com](https://fashionunited.com/news/business/salomon-grows-own-store-network-by-63-in-21-months/2026123176511)
-
-Influence score: 4/10 · Engagement seen: coverage: FashionUnited (31 Dec), based on Amer Sports annual and Q3 reports · Published: 2026-12-31
+**Influence score:** 7/10 · coverage: dpa via channelpartner.de (30 Dec), widely syndicated in German press; FashionNetwork
 
 ## Brands, launches & deals
 
-### 2. Kering discloses for the first time that it discarded and recycled 157,000 unsold products (88.4 tonnes) in 2025
+### 3. Louis Vuitton relaunches its 1985 Épi leather from 1 January, with pop-ups opening in Shanghai and Chengdu on New Year's Day
 
-Under new EU rules that make large companies report the unsold goods they discard, Kering said it got rid of 157,000 items in 2025: 67,500 pairs of shoes, 53,600 bags, wallets and other leather goods, and 21,500 garments, mostly pieces several seasons old or damaged. Reuters put the retail value at about $78.5m on an assumed $500 average, which Kering declined to comment on; the group calls recycling a last resort and says it is improving forecasting and inventory planning. Since 19 July, destroying unsold clothing and footwear is generally banned in the EU.
+The reissued Épi is a softer, unlined cowhide with a satin sheen, offered on five archive shapes (Noé, Alma, Papillon, Speedy, Neverfull) in black, Quartz and tan plus the archive Castilian Red and Ochre Yellow. Boutique windows with oversized wheat ears go up from 1 January; pop-ups open in Shanghai and Chengdu on 1 January and in Taipei and London on 8 January, with Seoul, New York and Paris to follow. Damien Bertrand also takes over as managing director on 1 January.
 
-**Why it matters for On-Model/PiktID:** Overproduction is now a disclosed number; tools that let brands test and sell from digital imagery before producing (and shoot fewer physical samples) fit the compliance story.
+**Why it matters for On-Model/PiktID:** A heritage relaunch across five bag shapes and five colours is exactly the kind of multi-SKU, multi-colour drop that needs fast, consistent on-model and packshot imagery.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/kering-discarded-157-000-unsold-products-in-2025/2026123176513)
+**Sources:** [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Louis-vuitton-is-banking-on-the-comeback-of-its-epi-leather-in-2027,1898620.html)
 
-Influence score: 6/10 · Engagement seen: coverage: Reuters, republished by FashionUnited (31 Dec) · Published: 2026-12-31
+**Influence score:** 7/10 · coverage: FashionNetwork (29 Dec, launch dated 1 Jan)
 
-### 4. Little-known Nexroc and SVCV send Capri a carve-out proposal for Jimmy Choo, with replies asked for by 25 January
+### 6. Nike's Germany kit deal starts on 1 January, ending about seven decades of Adidas; leaks point to an 11 January launch and six Women's World Cup designer capsules
 
-Nexroc Group and Tokyo-based SVCV say they have submitted an initial proposal and letter of intent to buy Jimmy Choo from Capri Holdings, and a second one for Japan's Infinity United (owner of World and TSI Holdings), as the start of a buyout programme from 2027. They ask the boards to answer by 25 January and expect formal acceptance or rejection by 15 February; no price was given and Capri has not commented. FashionUnited notes that Nexroc SVCV's SEC filing lists annual revenue of only $1-5m and that its earlier tender talk for K-pop agency JYP Entertainment was never finalised, with Korea's regulator calling the approach highly unusual.
+Nike became the DFB's supplier from 2027, as announced by the federation in 2024. Footy Headlines reports a full collection leak (white home shirt with black-red-gold taping, a 'Green Spark' men's away, a 'Hyper Pink' women's away for the Women's World Cup, plus Tech Fleece and an Air Force 1 'Germany DFB') and a launch event in Mainz on 11 January. Separately, Hypebeast and Footy Headlines report six Nike x designer capsules for the 2027 Women's World Cup in Brazil: Cactus Plant Flea Market (USA), CDG PLAY (France), POP MART (China), Martine Rose (England), Ottolinger (Germany) and PIET (Brazil). Nike has not confirmed the collections or dates.
 
-Sources: [fashionunited.com](https://fashionunited.com/news/business/jimmy-choo-targeted-for-potential-buyout-by-nexroc-group-and-svcv/2026123176505), [fashionunited.uk](https://fashionunited.uk/news/business/who-is-nexroc-jimmy-choo-bidder-previously-set-its-sights-on-a-k-pop-label/2026123192032), [www.theretailbulletin.com](https://www.theretailbulletin.com/fashion/capri-holdings-approached-with-initial-buyout-proposal-for-jimmy-choo-31-12-2026/)
+**Why it matters for On-Model/PiktID:** A federation switch plus six designer capsules means a wave of new kit and lifestyle SKUs to shoot for retailers across many markets by summer.
 
-Influence score: 5/10 · Engagement seen: coverage: FashionUnited (2 pieces, 31 Dec), The Retail Bulletin (31 Dec); statement on Nexroc's website · Published: 2026-12-31
+**Sources:** [dfb.de](https://www.dfb.de/en/news/detail/nike-to-be-new-dfb-kit-supplier-from-2027-259901/) · [footyheadlines.com](https://www.footyheadlines.com/0108504858/mega-leak-complete-nike-germany-2027-collection-leaked-11-january-2027-launch.html) · [hypebeast.com](https://hypebeast.com/?post=6841441) · [footyheadlines.com](https://www.footyheadlines.com/3735940765/leaked-nike-to-launch-six-x2-collaborations-for-2027-women-s-world-cup.html)
 
-### 8. New Balance drops a 10-pair 'Year of the Goat' Lunar New Year capsule today, only in Japan through atmos
+**Influence score:** 6/10 · coverage: DFB (2024 announcement), Footy Headlines (28-29 Dec), Hypebeast · _unverified: leak, not confirmed by Nike_
 
-The capsule spans the 1890 and 1890A in black, the 204L in red or grey-and-navy suede, brown and grey suede 574 and 880R, and black and white leather MT10s, with earth tones, crimson tongue-tag stitching and red-envelope insoles. It releases on 1 January at select atmos stores and atmos' webstore, priced $90-180.
+### 7. Vivienne Westwood's 2025 sales fell 12.5% to £136m, its first drop since 2020, as China and South Korea sales each shrank by about a third
 
-Sources: [hypebeast.com](https://hypebeast.com/2026/12/new-balance-lunar-new-year-2027-collection-release-info)
+Company filings reported by Bloomberg show the first decline in five years, blamed on weaker demand in China and South Korea and lower wholesale orders. Despite that, the company paid a £32m dividend in 2026 after none the year before. Missed last night because the browser was offline; published inside last night's window.
 
-Influence score: 3/10 · Engagement seen: coverage: Hypebeast (late Dec; exact date not visible) · Published: date not visible
+**Why it matters for On-Model/PiktID:** Mid-sized luxury labels squeezed by China and wholesale need cheaper ways to keep direct channels stocked with fresh imagery.
+
+**Sources:** [us.fashionnetwork.com](https://us.fashionnetwork.com/news/Vivienne-westwood-sales-slump-as-china-luxury-market-falters,1898892.html)
+
+**Influence score:** 6/10 · coverage: Bloomberg via FashionNetwork (31 Dec)
+
+## Celebrity & red carpet
+
+### 5. New Year's Rockin' Eve 2027 looks: Olandria Carthen in black feathers, Chaka Khan in gold-studded leather, Ashanti in silver beading
+
+On ABC's Times Square broadcast, co-host Olandria Carthen wore an all-black high-neck mini dress with a crisscross hem and feather details, a long black coat and black tights (styled by Matthew and Reginald Reisman). Chaka Khan performed in a cropped gold-studded black leather jacket with black gloves and a gold microphone (stylist Zerina Akers); Ashanti wore a sheer silver-beaded gown under a floor-length white coat, Ne-Yo a white tuxedo jacket with fedora, and Lizzo hosted at Caesars Palace in a sheer-sleeved black bodysuit and pointed leather boots. In Las Vegas, Hilary Duff performed in a long fuzzy pink knit duster with matching bottoms, fishnets and lace socks. No designers are named in the coverage.
+
+**Sources:** [hellobeautiful.com](https://hellobeautiful.com/4611642/2027-new-years/) · [boredpanda.com](https://www.boredpanda.com/celebrities-whose-fashion-choices-nye-were-brutally-roasted/) · [wwd.com](https://wwd.com/footwear-news/shoe-trends/best-of-new-years-eve-footwear-dick-clark-1239517683/)
+
+**Influence score:** 6/10 · coverage: HelloBeautiful (1 Jan), Bored Panda with Getty photos (1 Jan); WWD/Footwear News shoe roundup found but blocked
+
+### 8. How stars dressed for New Year 2027 on Instagram: Mariah Carey's Aspen faux furs, Amanda Holden's gold foil mini, Alexa Chung's statement earrings
+
+Hello!'s roundup of celebrity New Year posts shows Mariah Carey in Aspen with family in oversized sunglasses, ski suits and huge faux furs, Amanda Holden in a gold foil mini dress at Alan Carr's Scottish mansion, Alexa Chung out with friends in statement earrings, and Kourtney Kardashian in '2027' glasses; Paris Hilton (Seychelles) and Heidi Klum (beach holiday) posted from the sun. No designers are named.
+
+**Image (link only, public figure):** [Mariah Carey in Aspen, credited @mariahcarey (Hello!); not visually checked tonight](https://images.hellomagazine.com/horizon/original_aspect_ratio/971547c70335-snapinstato95833229317018831743427846577077741096717772n.png)
+
+**Sources:** [hellomagazine.com](https://www.hellomagazine.com/celebrities/943949/best-celebrity-new-year-photos-2027/)
+
+**Influence score:** 5/10 · coverage: Hello! (1 Jan, 14:40 UTC), from the stars' own Instagram posts
+
+## Social trends (X/TikTok)
+
+### 9. New Year's Eve outfits get roasted online: Hilary Duff's pink knit duster, Lara Trump's Clio Peppiatt ombre mesh gown and Kelly Osbourne's cat ears
+
+A Bored Panda roundup collects social-media reaction to seven New Year's Eve looks: Hilary Duff's fuzzy pink knit set was likened to Dolores Umbridge, Lara Trump's two-tone ombre mesh gown by Clio Peppiatt (listed at $5,175) drew both criticism and praise, Melania Trump's white shirt, black cummerbund and silver brocade trousers at Mar-a-Lago were called too casual for black tie, and Kelly Osbourne's sequined black dress, fur stole and cat-ear headpiece drew Catwoman jokes. Karol G, Ivanka Trump and Lizzo also feature. Reactions are anonymous social comments; no view counts are given.
+
+**Sources:** [boredpanda.com](https://www.boredpanda.com/celebrities-whose-fashion-choices-nye-were-brutally-roasted/) · [ca.style.yahoo.com](https://ca.style.yahoo.com/worst-outfit-date-7-celebrities-214028316.html)
+
+**Influence score:** 5/10 · coverage: Bored Panda (1 Jan), also on Yahoo Style Canada
 
 ## TikTok search insights
 
 _Not available tonight: the browser that reaches TikTok was offline, so neither Creator Search Insights nor the TikTok Studio stand-in could be checked._
 
-**Gap On-Model content could fill:** With influencer promotion of ultra-fast fashion now banned in France, brands that stay compliant need their own on-model outfit content to fill social feeds.
+**Gap On-Model content could fill:** New Year's Eve looks are being picked apart online with few designer credits; brands that post clear, credited on-model outfit shots of party pieces can own the 'where is it from' search.
 
 ## Sources checked
 
-- x.com: not checked - browser MCP offline (connection to the home browser refused on 6 attempts, 02:36-02:57 UTC)
+- x.com: not checked - browser MCP offline (failed to connect, 502, at start of run; retried via tool search twice)
 - tiktok.com: not checked - browser MCP offline
 - TikTok Creator Search Insights: not checked (browser offline); no stand-in data tonight
 - Vogue / Vogue Business: not checked - browser MCP offline (the subscription is only in that browser)
-- theinterline.com, modernretail.co, retaildive.com, hypebeast.com: homepages refused by WebFetch tonight; searched instead (nothing new inside the window from The Interline, Modern Retail or Retail Dive)
-- fashionunited.com (news list and 6 articles), fashionunited.uk, theretailbulletin.com, theindustry.fashion, ouispeakfashion.com, gossement-avocats.com, infobae.com, hypebeast.com (via search), bwlegalworld.com, fluf.io, marketscreener.com, aktiencheck.de, blog.google, businessoffashion.com (blocked), wwd.com (blocked by WebFetch, incl. Footwear News), drapersonline.com (stale cached page), us.fashionnetwork.com (blocked)
-- Images: none tonight - image hosts are unreachable from the workspace and the browser method needs the offline browser; no public-figure items, so no link-only images
+- theinterline.com and fashionunited.com/.uk news lists: WebFetch refused (permission not granted); searched instead, nothing new found from The Interline
+- us.fashionnetwork.com (news list and 5 articles), channelpartner.de (dpa), fortune.com, fool.com via primexbt.com, hellobeautiful.com, hellomagazine.com, boredpanda.com, footyheadlines.com, hypebeast.com (latest + 1 article), semana.com, iprofesional.com, thecooldown.com, scayle.com, theindustry.fashion
+- Blocked by WebFetch: wwd.com (incl. Footwear News Rockin' Eve shoe roundup and Ferragamo Chinese New Year exclusive), variety.com, deadline.com; Business of Fashion, Drapers, Retail Dive, Modern Retail, TechCrunch, The Verge: nothing new found via search
+- Images: none stored - image hosts unreachable from the workspace (media.fashionnetwork.com refused, 403) and the browser method needs the offline browser; 1 link-only public-figure image (Mariah Carey, Hello!), not visually checked
 - Drive: folder reachable; no uploads and no day folder tonight
-- Thin night: New Year's Eve, so 8 items rather than 10-15; US New Year's Eve red carpets (Rockin' Eve, Aspen parties) happen after this run, expect them tomorrow
-- Left out: Kering/LVMH-Puech settlement and Christian Dior -> Agache (covered 31 Dec), Destination XL/FullBeauty (covered 31 Dec), Shein India T-Series music order (24 Dec, outside window), Google Nano Banana 3 and Gentle Monster/Warby Parker glasses (covered 11-13 Dec), German textile EPR cost estimates (28 Dec, site's own estimates), Barclays UK card spending +0.9% in 2026 (no fashion figure), Bibhu Mohapatra Ritz Paris couture salon, year-end 'in review' roundups, evergreen NYE outfit guides and last year's NYE celebrity galleries resurfacing in search
+- Thin night: New Year's Day, 9 items; 2 fashion tech & AI items, no padding
+- Left out: Colombia DIAN clarification on the new parcel VAT (covered 1 Jan, no real change), Argentina courier quota renewal (covered 10 Dec), The Cool Down rewrite of Modern Retail's AI-models/Botika story (covered 31 Dec), TJ Maxx/Ross rural expansion (29 Dec, outside window), Bloomberg Opinion on On and Mbappé (opinion, 30 Dec), Poundstretcher (not fashion), SCAYLE/YouGov agentic-commerce survey (page updated 29 Dec, fieldwork October), 2027 trend and resolution lists, sneaker release calendars
 
 ## Possible LinkedIn angles
 
-- France bans influencer promotion of ultra-fast fashion from today: when borrowed reach goes, owned product imagery has to carry the sale.
-- Kering discarded 157,000 unsold products in 2025. Digital-first imagery lets brands test demand before they produce.
-- Prada won holiday engagement with a hand-drawn film and 'no AI' comments. The lesson for AI imagery: be transparent and use it where it helps shoppers, on the product page.
+- Galeria's fourth insolvency in six years: as department-store shelf space shrinks, a brand's own product imagery becomes its store window.
+- AI shopping agents may take 20-30% per sale, and shoppers still won't hand them taste purchases like clothes: the image in the agent's answer has to do the persuading.
+- Louis Vuitton relaunches one leather across five bags and five colours. That is 25 product looks to shoot, and a strong case for generating on-model variants.
